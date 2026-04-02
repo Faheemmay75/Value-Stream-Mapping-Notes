@@ -1,0 +1,578 @@
+﻿Value Stream Mapping
+by
+IIT Roorkee July 2018
+
+
+https://www.youtube.com/watch?v=gica03_y8XM&list=WL&index=11
+
+
+
+
+0:24
+So welcome friends. This is going to be the last session of week 7.
+0:30
+In our this week, we were mainly focusing about lead time, we were focusing about lean
+0:42
+culture and in the last session, we were discussing about that value stream mapping is going to
+0:50
+help us in achieving the lead time analysis. We devoted 2 full sessions on issues related to lead time.
+1:03
+That how lead time can provide you competitiveness, customers are looking that you should provide
+1:10
+them products of good quality at low cost and at the same time faster deliveries are
+1:18
+also very important. So the issues related to lead time reduction are concerned with primarily with faster deliveries,
+1:30
+but we last time discussed that time is money.
+1:36
+So if you are able to reduce lead time, it is also going to save you lot of money.
+1:43
+It is going to give you the advantage of low cost and therefore the additional competitiveness
+1:51
+will be developed and for that purpose, we in our last session focused on some of the
+1:59
+visual tools where we will divide our activities in value added activities and non-value added
+2:06
+activities and for doing that analysis, this value stream mapping is a very handy tool.
+2:14
+We can do value stream mapping for any process, anything which you are doing.
+2:22
+You get up in the morning, and from that time to the time you go back to bed in the night,
+2:30
+you can make a value stream mapping for your entire day’s activity and then on your own,
+2:38
+you will understand that how much time in a day you are using for some kind of value
+2:44
+added activities and how much time you are wasting for non-value added activities.
+2:51
+Once you do this value stream mapping for yourself, there may be a tremendous increase
+3:00
+in your output. You may be a totally different personality and therefore we say that you may be a very
+3:09
+good doctor, but how you can become a more organized efficient doctor, you need to do
+3:17
+your value stream mapping for that purpose. So just knowing something is not enough, but how to do things in a more efficient manner,
+3:29
+that is more important and involving those efficiency elements is the basic purpose of
+3:38
+value stream mapping. So in this session, we are going to focus on this value stream mapping aspect of our
+3:46
+Toyota Production System. Now when we talk of this value stream mapping, so it helps us where is value created because
+3:59
+you have a system, you have various activities in your process, various events which are
+4:07
+taking place in your process. So all those events are not value generating events.
+4:15
+So with the help of value stream mapping, the first thing which you are going to do
+4:21
+that it will help you in identifying and locating those events, where value is created and where
+4:30
+waste is existing. So value and waste, these are the 2 important output of this value stream mapping.
+4:40
+1 is value and waste is also important thing, because unless until you know where is the
+4:49
+waste, how will you target it. So knowing the places of waste, knowing the events which are resulting into waste, that
+4:59
+is also very important, then only you can target them, then only you can eliminate them.
+5:05
+So as our values are important, non-values are also equally important.
+5:13
+Therefore, it is the first important output of the value stream mapping.
+5:22
+This value stream mapping, this is if I am talking purely from the shop floor the manufacturing,
+5:31
+it is developed by product family. Now what is a product family?
+5:37
+We can go to the class of cellular manufacturing. In cellular manufacturing, we develop the layout, we develop our entire manufacturing
+5:47
+activity on the basis of this product family. And the meaning is that those parts, those products, which require almost similar type
+5:59
+of operations these are known as product family. So in our shop floor, there are different types of processes, which can take place,
+6:09
+but all products may not require same type of operations or all machines may not be used
+6:16
+for all the processes. Some group of products 1, 2, 3, this group of product requires operations on machines.
+6:29
+These are machines, these are products. So 1, 2, 3 they require operations on machine A, D, and G. There are other group of products
+6:42
+4 and 5. These are requiring operations on A and C. Then there is another product 6, which require
+6:54
+operation on A and B, so you can have 3 product families in your organization.
+7:01
+1 product family is 1, 2, 3, another product family is 4 and 5 and another product family
+7:08
+is six. So these are the different product families, because 1, 2, 3 require operations on similar
+7:15
+type of machines 4 and 5 require operation on similar type of machine and 6 requires
+7:22
+operation on one group of machines. So based on their requirement of operations, you call it a product family.
+7:32
+So this is developed by product family concept.
+7:38
+Another important thing, it is not only showing you the flow of WIP, flow of material from
+7:46
+raw material to various stages of process. But it is also showing you the flow of information.
+7:55
+So the flow of information and the flow of material both these flows are included in
+8:01
+your value stream mapping. So that is also important thing.
+8:07
+Then it helps us see where and how a specific lean tools can be used to improve flow and
+8:16
+to eliminate waste. When you have a detailed idea about value and waste, it can help you that which type
+8:27
+of lean tool whether 5s is used. If you are taking too much of time in identifying the particular tool or raw material to be
+8:39
+used for the next stage, 5s can be used. If you are repeatedly doing some king of mistake and/or you can say repeatedly some kind of
+8:53
+defect is generated, then you will do a 5y analysis.
+8:59
+So depending upon what type of problem is there, what type of situation is there, what
+9:05
+type of waste is being generated, accordingly you will have a choice of lean tool.
+9:11
+So we have already discussed different types of lean tools in our previous sessions, so
+9:17
+which type of lean tool is required that is depending upon the type of waste.
+9:24
+So because value stream mapping will give you the idea of waste where it is being generated,
+9:33
+what type of waste is generated, what is the quantity of that waste and based on all these
+9:38
+input, you will have the choice of selection of a particular lean tool.
+9:45
+The important thing is that where are you right now. So that is your present status.
+9:52
+So how it is, what is your current state, how much time you are taking, how much waste
+9:58
+you are generating, what is the percentage of value added time out of the total time you are taking in making that product and then what should be the ideal stage.
+10:12
+The future stage means the ideal stage if you eliminate the entire waste out of your
+10:19
+system, then what will be the future state. So you have 2 you can say comparative statements, 1 is this is your current state and then you
+10:30
+make another diagram where no waste is there, only value added activities are there and
+10:37
+in that also we have discussed in our previous session that we try to squeeze our value added
+10:44
+activities also. So that value added activities also consume minimum amount of resources, maybe material,
+10:51
+maybe time, maybe money, so they should also be more efficient. So how with minimum input, you generate maximum value, that is the ultimate purpose of this
+11:03
+value stream mapping. So it is not just elimination of waste, but waste elimination is one part and how with
+11:11
+minimum resource input, you can generate more value that is also very important. So you need to have the ideal space, the benchmark state that how it should.
+11:24
+So present and future are also the output of your value stream mapping.
+11:31
+So this is, you can say primary understanding that what value stream mapping is going to
+11:37
+do us, how are we going to prepare it and what should be the output of a value stream
+11:43
+mapping. Now when we are talking that it has two components, one is the present state value stream map
+11:52
+and then you see we have a future state value stream map, so these are the 2 maps which
+11:58
+we create in the value stream mapping. Let us first see this present status of value stream map, in which you can see that lot
+12:09
+of time is taking there and out of this entire process, starting from this particular point,
+12:17
+this is the start and here you are going out of that, these points are representing some
+12:28
+kind of value added activities and these are NVS, non-value added activities.
+12:36
+So when you are making the total of all these time, which is being taken in the present
+12:45
+status, it is taking 23.5 days. That is the total time production lead time of this particular product from start to finish,
+12:58
+the shipping and out of that, the interesting thing is that the value added time, these
+13:06
+seconds, 1 second 38 seconds, 45 seconds, 51 seconds and 39 seconds, the value added
+13:13
+time is just 184 seconds. Your total delivery time is 23.5 days and out of that the value added time is just 184
+13:26
+seconds. So can you imagine how much waste you have generated, how much waste?
+13:33
+It is just around 3 minutes time in which you can produce this product, but you are
+13:41
+delivering this product in 23 days. So if you are able to eliminate all that waste, it is more like product is available off the
+13:55
+shelf. The customer may not even understand whether the product was readily available or it came
+14:02
+after my order. If you can eliminate all that waste of so many hours, so many days, if you are only
+14:12
+able to produce product in 3 minutes time, the customer will be excited like anything.
+14:19
+He will be delighted, so that is what happening because you see everywhere you are putting
+14:29
+lot of time in movement and in waiting.
+14:35
+Everywhere you have some kind of weekly production schedule and because of weekly production
+14:42
+schedule, you have so many these Is everywhere.
+14:48
+So everywhere wherever it is reaching to some machine, or it is reaching to some kind of
+14:54
+fabrication activity, it is reaching to some kind of assembly shop, there is a queue.
+15:00
+And there is lot of waiting time before any kind of machine and as a result of that, this
+15:07
+product is taking so much of time right from the day of receiving the order when a coil
+15:14
+is received from this Michigan steel company to finally the product is being shipped to
+15:20
+the customer. So it is such an interesting thing that 3 minutes work is actually being done in 23
+15:31
+days. Now we will go back to the analysis of that present work also.
+15:37
+But now you see, in our future state, we are because there are certain limitations, you
+15:45
+cannot do that elimination of waste 100%.
+15:50
+So there will always be some scope of improvement, but to some extent you can do that and this
+15:59
+diagram explains you that particular phenomena that from 23.5 days, we are able to come to
+16:09
+4.5 days. So you have reduced this 19 days period.
+16:16
+How dramatically you have improved your performance. It is again looking like magic.
+16:23
+In our previous session, we discussed that how that oil change was done in a traditional
+16:31
+workshop in 8 hours, and in that new system it was possible in just 10 minutes.
+16:39
+So that type of magic is possible, that is a magic that is possible if we follow the
+16:47
+proper scientific way of doing the things. So from 23.5 days, we are now able to reduce this lead time to 4.5 days and obviously it
+17:01
+is not 100% only the value added activities. There are still certain non-value added activities, but as a part of ideal situation, you may
+17:12
+still improve this particular situation and earlier, this value added time was taking
+17:20
+184 seconds. So we have excused some value added activities also, wherever possible we have reduced the
+17:29
+time taken by value added activities also, so therefore this 184 seconds is reduced to
+17:36
+166 seconds. So not only you are targeting, not only you are targeting your waste activities, you may
+17:44
+target your value added activities also. And you will see that 184 became 166, so reduction in value added activities will not be very
+17:55
+much because already these things are adding value, but some reduction is possible.
+18:03
+Now you can see this diagram that how we are able to reduce this time, because you are
+18:11
+doing many things parallel and when you are doing many things parallel, you see earlier
+18:18
+what has happened by changing your process, we were doing many processes, 45, 61, 39 and
+18:27
+38. These different processes we were doing, but after another.
+18:34
+So in between, for all these processes, we were spending enough time for these non-value
+18:41
+added activities. Now in the new situation, we have combined all these different processes and if you remember
+18:51
+our discussions of previous class, when we were discussing about the reduction in lead
+18:57
+time strategies, one was the idea of combination of various value added activities.
+19:05
+So this shows you the combination of various value added activities that we have combined
+19:12
+all those value added activities into a single activity of 165 seconds.
+19:18
+So here the intermediate waiting time is eliminated, because now all value added activities you
+19:24
+are doing are a machining center. So therefore, if we go for modern system of machining, where we have the machining center,
+19:33
+so the time for movement from one particular machine to another particular machine, that
+19:40
+can be minimized. And various activities can be done simultaneously and therefore those organizations, which are
+19:49
+using CNC and C machines, their productivity level is much higher than the productivity
+19:56
+level of our conventional lathe machines, conventional engine machines, etc., because
+20:01
+you are able to do many things simultaneously without any change over, etc.
+20:06
+So that is how we can achieve a future state of value stream map.
+20:12
+Since now this background is clear in our mind that what is the present value stream
+20:20
+map and what is the future value stream map, with this we can have a detailed analysis
+20:27
+of our current state mapping and future state mapping. Now in this current state mapping, you have completed the task in days performed by a
+20:42
+cross functional team of middle managers responsible for implementing new ideas and resulting in
+20:49
+a picture and team observations of what we see when following the product.
+20:55
+So how the product is moving? You see the most important thing in this particular discussion is that we follow the movement
+21:05
+of product and just now we will see that we will follow the movement of value addition
+21:13
+in our future state mapping. So from this idea of following the product, we will have a different outlook for future
+21:23
+state mapping and therefore in the future state mapping,
+21:28
+Again we will say that same team will be there and there is no need to change the team.
+21:35
+Now our focus has moved from that product based approach to creating a flexible reactive
+21:45
+system that quickly adapts to changing customer needs. So our focus is not one product.
+21:53
+Our focus is on developing a flexible and reactive system.
+21:58
+So the orientation has changed. Orientation has changed to elimination of waste in the processes.
+22:06
+That how my processes are, so I am again not focusing on product, that product is looking
+22:12
+good or not, but what process I am following in making this product, that is more important.
+22:18
+For an example, there may be a lot of issues. We have two years MBA.
+22:29
+We have four years B.Tech.
+22:34
+Then we have various other courses of different durations.
+22:39
+Now I propose that we can do value stream mapping of these courses also that if a course
+22:50
+is taking two years time. If a course is taking four years time, so how much value are we adding in that two years
+22:58
+time and four years time. You will realize that by value stream mapping, you may at least save six months to nine months
+23:08
+duration of these courses. In just two years’ period maybe you can find that we can deliver almost similar content
+23:19
+in 1 and half years. So actually you can be more competitive if you offer similar level of delivery to your
+23:30
+students in one semester less time. Therefore, students would like to come to your institution because they get same knowledge,
+23:40
+same degree in less time and obviously less time means less money.
+23:46
+So the value stream mapping of academic courses will also help you in improving the competitiveness
+23:54
+of your courses. Similarly, this value stream mapping will create more flexible, more demand driven systems
+24:05
+in the organization and this will eliminate the waste. It will create that continuous flow, which is one very important aspect of Toyota Production
+24:16
+System and you will not be creating inventory.
+24:22
+You will be producing on demand. Whenever there is a demand, you will only produce for that.
+24:29
+So this is the pull system, which we are continuously talking that with the help of lead manufacturing,
+24:39
+with the help of this kind of value stream mapping concepts, we will be able to achieve
+24:45
+the objective of pull based manufacturing. Now during this entire process, that is what is happening?
+24:54
+Now you see the various process boxes are there and here you have the transportation.
+25:02
+So these Is are representing transportation that from one production process to another production process, you are moving.
+25:09
+Now there are production processes, one works for each major material flow, not for each
+25:17
+processing step. So wherever there is a major material flow, you are representing that into.
+25:25
+And process disconnection and inventory accumulation are indicators of where processes are separated.
+25:32
+So wherever you are writing these things, it means some kind of inventory accumulation,
+25:43
+and some kind of discontinuity is there and by removing those discontinuities, bringing
+25:52
+those discontinuities in a more synchronized cohesive manner, you will eliminate the waste.
+25:59
+So this is the various process box which was there in our map and now you can understand
+26:06
+that stumping is a process. So stumping is done for 200 tonnes.
+26:13
+Now when you are moving this I is representing that you are moving this stemmed coils to
+26:22
+the welding section and then in the welding section, it is taking some time and that data
+26:30
+is available here. That in 2 shifts you have total 27,000 seconds available.
+26:38
+The up time is 100%. It is available all the time, which are available and the welding is being done.
+26:48
+Then, again it is having some kind of movement from this welding section to another welding
+26:55
+section. So 2 types of welding are required, maybe one internal welding, one outer welding.
+27:01
+So we do not have the much detail of the process, but there are 2 welding available, but here
+27:07
+you see the uptime here it is 100% and now uptime has reduced to 80% in the second welding.
+27:17
+So here comes the role of your maintenance department that how we can increase this uptime.
+27:27
+If you can increase the uptime, that means this 45 second, which is being taken, you
+27:35
+see whenever some process is taking place, like stumping 1 second, on welding first 38
+27:44
+second, so all these things wherever you have some kind of production process, these are
+27:49
+value added activities wherever there is some process happening.
+27:58
+And when the process is not happening, it is simply the transportation from one space
+28:03
+to another space, like if I represent with this way.
+28:09
+So these are non-value added activities where you are just transporting products or WIPs,
+28:17
+we say, from one space to another space, then you take it to first assembly section and
+28:24
+it takes 61 seconds for getting it assembled. Then, you take it to second assembly section where it is taking 39 seconds.
+28:32
+And then finally you are taking it to shipping area, where it takes some kind of loading
+28:40
+on this vehicle and then it goes to out of your factory. So that is how this entire process is taking place and in this case, we saw that whenever
+28:54
+some production process, it is there, but in that also you have issues related to this
+29:01
+stumping, because here the uptime is 85%. So there is a scope to increase the uptime at the stumping.
+29:10
+Here the uptime is 80%. So here also there is a scope to improve the uptime.
+29:15
+So even in your value added activities also, there is a scope of improving the uptime and
+29:22
+improving the uptime, you can say it can reduce the lead time and that will increase the output
+29:28
+rate. So that is one thing. Another thing which we have not included in this because that is traditionally not seen,
+29:36
+but in our latest discussions, we also need to include that particular aspect.
+29:42
+That what is the output particularly with respect to quality.
+29:49
+How much rejection these production processes are producing. So depending upon that also you can find that whether these outputs, which are being generated
+30:02
+by these production process, how much defect these are generating.
+30:08
+So that will be the additional indicator of, because sometime it may happen that in order
+30:15
+to do things, or a faster rate, you may generate more defect.
+30:20
+So that is very obvious, because sometimes we only consider time as a criteria.
+30:27
+So it is very much likely to generate more defect. So we need to make a balance between time and our quality of output.
+30:37
+So additional criteria of quality also need to be incorporated and then we will go to
+30:44
+that idea, because when you are having uptime that is the availability, the quality and
+30:49
+at what rate you are producing the output. So the issue related to OEE can also be discussed for each of these stages.
+30:58
+So what is the equipment efficiency, overall equipment efficiency coming for these different
+31:04
+production processes. So that indicator can also be added into these discussion.
+31:10
+So as we have just discussed that there are various type of information, we have at the
+31:18
+bottom of this graph and in that we have this cycle time, the important thing, rate at which
+31:26
+a part of product is completed by a process. So as in the first slide, we discussed this is not only about material flow.
+31:36
+This is also about the information flow. So therefore, we need to see that what type of information you are flowing.
+31:43
+Because if you generate too much of data, if you generate too much of information, your
+31:48
+time is wasted in understanding that information. So you need to be very careful that what data you are producing.
+31:58
+What data you are writing in this value stream maps, so that it can directly help you in
+32:04
+taking some decisions. So one important information we write that is about the cycle time.
+32:10
+That is rate at which a part of product is completed by a process.
+32:16
+The second information we write for the change over time. Amount of time to switch from one product type to another.
+32:23
+So that is the second. This is the first, this is the second. The third is uptime.
+32:29
+Measure of machine use, so means whether the machine is or whatever the machine is available
+32:36
+whether it is running continuously or not running continuously. So this is the third important thing, that is how much is the uptime.
+32:44
+Then every part every, EPE that is coming in the last of this table that is measure
+32:52
+of batch sizes and change over cycles. So what is the measure of your batch size and change over cycles, so that is like it
+33:00
+is mentioned two weeks here, it is mentioned only here that is the two week is the measure
+33:10
+of batch sizes and your change over cycle. Then, available work time that how much time is available per shift of a process maybe
+33:18
+in seconds minus break, meeting and cleanup time. So let us say, you are working for 8 hours.
+33:28
+So in 8 hours you have these many seconds out of that you may say let us say 30 minutes
+33:38
+for your lunch break, then 10-10 minutes for two tea breaks, so 30+10+10 is 50 and you
+33:46
+have another 10 minutes for some kind of meeting and discussion, so in fact you are consuming
+33:54
+one hour in a day for all these other activities. So 1 into 60 into 60, so that much time is available per shift, so that is this fifth
+34:06
+point. That is 27,000 seconds are available per shift.
+34:11
+Then the quality level as I was mentioning, that how much is the quality level.
+34:18
+What is the rate of defect you are generating? So this is also an important item we need to be careful and number of operators that
+34:28
+how many personals are involved in this particular operation at different stages.
+34:34
+So it is also very important that in order to reduce your lead time, we should not increase
+34:42
+our number of personals. So how many people are involved, if you are reducing lead time, but you are increasing
+34:51
+the person, so the benefit of cost will be neutralized.
+34:56
+So you ideally should not increase the people for reducing the waste out of that purpose.
+35:04
+So we have just discussed that how you have calculated various things and these lead time
+35:13
+indicates total time for a process on series of processes. So because of various activities either or processing or of transportation, you get these
+35:27
+various lead time and the calculation is given here that 7000 pieces and how many pieces
+35:37
+you are making per month that is 28,400 pieces and in a month you have 20 work days.
+35:45
+So on the basis of that, this calculation has emerged. So what does this value state map features?
+35:55
+One is it documents the customer demand and on the basis of that we will see that we can
+36:03
+calculate the TAT time. It defines processes without operation data.
+36:11
+It shows material flow and also information flow. So both these things are there and it also helps us in computing the lead time.
+36:21
+So we already discussed that what is lead time and how to reduce the lead time, so no
+36:26
+need to go again in detail of that lead time. Now if I see this diagram, this value stream map improvement versus process improvement.
+36:38
+So there is a slight difference between value stream improvement versus process improvement.
+36:45
+Now what is it? That value stream is actually a series of processes where just we discussed that there
+36:56
+are 3 processes stumping, welding, and assembly.
+37:02
+So start with stumping, that is taking only one second, then welding is there and then
+37:08
+finally 2 cells are there where you are doing the assembly operation. So these are the various processes and total of those processes is known as your value
+37:20
+stream. Now in that, we have moved this raw material from this stage, from where we are receiving
+37:29
+the coils and finally we are making the finished product. Now when we are focusing only on processes, we will not be able to focus on these aspects.
+37:40
+So therefore it is important to focus on value stream, so that our focus is not limited only
+37:48
+to these processes, but to those things also, which are not part of your contributing processes.
+37:56
+That is what we discussed value and waste, both and for that purpose, we have this very
+38:05
+common, you can say, process map which is known as SIPOC. Under SIPOC, we take the 5 important considerations, the supplier, input, processes, outputs, and
+38:23
+customers. So that is the combination of 5 things.
+38:29
+We will discuss this SIPOC map in little bit more detail in our next session and with the
+38:37
+help of this SIPOC map, you can actually play, you can make your value stream diagram more
+38:44
+attractive, which is visually appealing and these are some of the symbols, the icons when
+38:51
+we use when we are making a value stream map for showing different activities on the map.
+38:59
+So there are some standard icons which are used. We will discuss that also in our coming session and this is about the calculation of tact
+39:09
+time

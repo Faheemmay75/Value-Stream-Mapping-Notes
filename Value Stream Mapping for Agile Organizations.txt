@@ -1,0 +1,1723 @@
+all right everyone thank you so much for all right everyone thank you so much for
+joining us for today's program which is joining us for today's program which is joining us for today's program which is
+value stream mapping for agile value stream mapping for agile value stream mapping for agile
+organizations my name is marcus scrim organizations my name is marcus scrim organizations my name is marcus scrim
+with assemble and i am thrilled to have with assemble and i am thrilled to have with assemble and i am thrilled to have
+all of you on this program today this all of you on this program today this all of you on this program today this
+has been a super super fun one for the has been a super super fun one for the has been a super super fun one for the
+team to work on and i i can't wait to team to work on and i i can't wait to team to work on and i i can't wait to
+share what our panelists have to to share what our panelists have to to share what our panelists have to to
+share with you today on this particular share with you today on this particular share with you today on this particular
+program many of you have attended program many of you have attended program many of you have attended
+previous webinars from ascendal um i previous webinars from ascendal um i previous webinars from ascendal um i
+want to remind you as always we're want to remind you as always we're want to remind you as always we're
+running a live q a here so feel free to running a live q a here so feel free to running a live q a here so feel free to
+keep those questions on keep those questions on keep those questions on
+um and we will do everything in fact um and we will do everything in fact um and we will do everything in fact
+that we can to to get things um to get that we can to to get things um to get that we can to to get things um to get
+things going here i did just get a things going here i did just get a things going here i did just get a
+question here can we enable question here can we enable question here can we enable
+transcriptions on this particular one transcriptions on this particular one transcriptions on this particular one
+and at this point it appears that we and at this point it appears that we and at this point it appears that we
+cannot however uh we will make sure that cannot however uh we will make sure that cannot however uh we will make sure that
+we have a transcription in the recording we have a transcription in the recording we have a transcription in the recording
+that comes out after today's program that comes out after today's program that comes out after today's program
+please keep those q's and a's in those q please keep those q's and a's in those q please keep those q's and a's in those q
+a is coming in questions and answers a is coming in questions and answers a is coming in questions and answers
+remember uh you've got the ability to remember uh you've got the ability to remember uh you've got the ability to
+upvote those questions as well there's a upvote those questions as well there's a upvote those questions as well there's a
+question in there that you really really question in there that you really really question in there that you really really
+like so feel free to get those questions like so feel free to get those questions like so feel free to get those questions
+in as well in as well in as well
+and if you miss anything in today's and if you miss anything in today's and if you miss anything in today's
+presentation we presentation we presentation we
+will email you a link to this webinar will email you a link to this webinar will email you a link to this webinar
+recording along with a slide deck as recording along with a slide deck as recording along with a slide deck as
+well as a copy of um a template that well as a copy of um a template that well as a copy of um a template that
+we're going to be discussing with you we're going to be discussing with you we're going to be discussing with you
+today today today
+we see right here um that you won't be we see right here um that you won't be we see right here um that you won't be
+able to see those questions coming in able to see those questions coming in able to see those questions coming in
+in this particular webinar so please in this particular webinar so please in this particular webinar so please
+just keep those questions coming in just keep those questions coming in just keep those questions coming in
+we'll stack them up on our end here we'll stack them up on our end here we'll stack them up on our end here
+we'll be able to to move forward so we'll be able to to move forward so we'll be able to to move forward so
+let's get moving let's get moving let's get moving
+i do want to take just a minute to i do want to take just a minute to i do want to take just a minute to
+introduce you to assemble for those of introduce you to assemble for those of introduce you to assemble for those of
+you that don't know ascendel is a leader you that don't know ascendel is a leader you that don't know ascendel is a leader
+in custom software development we in custom software development we in custom software development we
+partner with companies as their full partner with companies as their full partner with companies as their full
+service development team to create service development team to create service development team to create
+mobile and web applications to drive mobile and web applications to drive mobile and web applications to drive
+their business goals we offer web app their business goals we offer web app their business goals we offer web app
+and platform development along with and platform development along with and platform development along with
+product strategy and product design and product strategy and product design and product strategy and product design and
+we are fortunate to do this with some of we are fortunate to do this with some of we are fortunate to do this with some of
+the world's top brands so the world's top brands so the world's top brands so
+we're super thrilled to be working with we're super thrilled to be working with we're super thrilled to be working with
+those brands many of whom are on the those brands many of whom are on the those brands many of whom are on the
+call today which we certainly really call today which we certainly really call today which we certainly really
+really appreciate really appreciate really appreciate
+let's take a look at this agenda here let's take a look at this agenda here let's take a look at this agenda here
+this is what we're going to be talking this is what we're going to be talking this is what we're going to be talking
+about today and as i go through the about today and as i go through the about today and as i go through the
+agenda i'm going to welcome our agenda i'm going to welcome our agenda i'm going to welcome our
+panelists to please turn on their panelists to please turn on their panelists to please turn on their
+cameras and unmute themselves so we can cameras and unmute themselves so we can cameras and unmute themselves so we can
+get ready for this content that we have get ready for this content that we have get ready for this content that we have
+for you we're going to be talking about for you we're going to be talking about for you we're going to be talking about
+some introductions today make sure some introductions today make sure some introductions today make sure
+you're aware of who these experts are on you're aware of who these experts are on you're aware of who these experts are on
+the call we'll be talking about the the call we'll be talking about the the call we'll be talking about the
+purpose why in the world do you even do purpose why in the world do you even do purpose why in the world do you even do
+value stream mapping and and how do value stream mapping and and how do value stream mapping and and how do
+agile organizations work with value agile organizations work with value agile organizations work with value
+stream marketing and particularly in stream marketing and particularly in stream marketing and particularly in
+context with scrum which with which many context with scrum which with which many context with scrum which with which many
+of you are i'm absolutely familiar with of you are i'm absolutely familiar with of you are i'm absolutely familiar with
+as well as well as well
+then we'll get into the nitty-gritty of then we'll get into the nitty-gritty of then we'll get into the nitty-gritty of
+it how do we actually build a value it how do we actually build a value it how do we actually build a value
+stream how do we analyze a value stream stream how do we analyze a value stream stream how do we analyze a value stream
+how do we optimize a value stream and how do we optimize a value stream and how do we optimize a value stream and
+finally at the end of all that it's finally at the end of all that it's finally at the end of all that it's
+questions and answers questions and answers questions and answers
+which again keep those questions coming which again keep those questions coming which again keep those questions coming
+in we will get to in we will get to in we will get to
+every one of them as well and that last every one of them as well and that last every one of them as well and that last
+question came in will a recording be question came in will a recording be question came in will a recording be
+shared absolutely if you miss that one shared absolutely if you miss that one shared absolutely if you miss that one
+you'll get the slides you'll get the you'll get the slides you'll get the you'll get the slides you'll get the
+recording and you know what uh we'll recording and you know what uh we'll recording and you know what uh we'll
+also give you the template that the also give you the template that the also give you the template that the
+ascendant team uses when they do value ascendant team uses when they do value ascendant team uses when they do value
+stream mapping is all there is a lot to stream mapping is all there is a lot to stream mapping is all there is a lot to
+pack into this program we only have pack into this program we only have pack into this program we only have
+about an hour so i really hope you have about an hour so i really hope you have about an hour so i really hope you have
+all hacked a lunch pail for this one if all hacked a lunch pail for this one if all hacked a lunch pail for this one if
+we take a look at this uh on our panel we take a look at this uh on our panel we take a look at this uh on our panel
+here leading off this panel a lot of you here leading off this panel a lot of you here leading off this panel a lot of you
+know her susannah partner mitchell she's know her susannah partner mitchell she's know her susannah partner mitchell she's
+a product lead here for assemble at a product lead here for assemble at a product lead here for assemble at
+ascendal she works with clients to ascendal she works with clients to ascendal she works with clients to
+strategize evaluate align and manage strategize evaluate align and manage strategize evaluate align and manage
+complex software builds via the proven complex software builds via the proven complex software builds via the proven
+agile process agile process agile process
+all right let's take a look at who else all right let's take a look at who else all right let's take a look at who else
+is on this panel hey um unless you came is on this panel hey um unless you came is on this panel hey um unless you came
+to our last webinar you don't know this to our last webinar you don't know this to our last webinar you don't know this
+guy matt studley joined ascendant last guy matt studley joined ascendant last guy matt studley joined ascendant last
+year year year
+as a scrum master on linkedin he refers as a scrum master on linkedin he refers as a scrum master on linkedin he refers
+to himself as a team multiplier that to himself as a team multiplier that to himself as a team multiplier that
+hones a mix of technical and leadership hones a mix of technical and leadership hones a mix of technical and leadership
+skills to bring out the best in people skills to bring out the best in people skills to bring out the best in people
+organizations folks organizations folks organizations folks
+this entire team from ascendal is just a this entire team from ascendal is just a this entire team from ascendal is just a
+team made up of superstars we've got two team made up of superstars we've got two team made up of superstars we've got two
+and the brightest here on this program and the brightest here on this program and the brightest here on this program
+so i want to start with um um with it so i want to start with um um with it so i want to start with um um with it
+with a question to kind of to set the with a question to kind of to set the with a question to kind of to set the
+set the stage for here we came out of set the stage for here we came out of set the stage for here we came out of
+our last webinar matt our last webinar matt our last webinar matt
+and we talked about the fact um in our and we talked about the fact um in our and we talked about the fact um in our
+last webinar feel free to go to our last webinar feel free to go to our last webinar feel free to go to our
+website and pull it up out of the website and pull it up out of the website and pull it up out of the
+archives we talked about how to do agile archives we talked about how to do agile archives we talked about how to do agile
+assessments on your team but it was very assessments on your team but it was very assessments on your team but it was very
+very focused in on that actual scrum very focused in on that actual scrum very focused in on that actual scrum
+process and coming out of our last uh process and coming out of our last uh process and coming out of our last uh
+webinar i said to matt hey matt if we're webinar i said to matt hey matt if we're webinar i said to matt hey matt if we're
+doing all this right does that mean doing all this right does that mean doing all this right does that mean
+we're we're hitting on all cylinders we're we're hitting on all cylinders we're we're hitting on all cylinders
+we're shipping software as fast as we're shipping software as fast as we're shipping software as fast as
+possible and he said no because if we possible and he said no because if we possible and he said no because if we
+want to be truly agile organizations we want to be truly agile organizations we want to be truly agile organizations we
+need to look beyond scrum to optimize need to look beyond scrum to optimize need to look beyond scrum to optimize
+our business so here's a simple question our business so here's a simple question our business so here's a simple question
+matt why is that the case matt why is that the case matt why is that the case
+yeah so when you have the scrum yeah so when you have the scrum yeah so when you have the scrum
+framework implemented into your framework implemented into your framework implemented into your
+development teams right development teams right development teams right
+your development team is only a small your development team is only a small your development team is only a small
+portion of your business right so portion of your business right so portion of your business right so
+there's activities that happen before it there's activities that happen before it there's activities that happen before it
+gets to your development team and after gets to your development team and after gets to your development team and after
+it gets to your development team it gets to your development team it gets to your development team
+and and and
+if you're the middle of your process is if you're the middle of your process is if you're the middle of your process is
+fast using scrum but the beginning and fast using scrum but the beginning and fast using scrum but the beginning and
+end are slow the net result is that end are slow the net result is that end are slow the net result is that
+you're still going to be slow right or you're still going to be slow right or you're still going to be slow right or
+slower than you want to be slower than you want to be slower than you want to be
+so if we want to be truly agile and get so if we want to be truly agile and get so if we want to be truly agile and get
+the quality that was promised right what the quality that was promised right what the quality that was promised right what
+we'd like to do is look at the entire we'd like to do is look at the entire we'd like to do is look at the entire
+flow of work from start to finish that's flow of work from start to finish that's flow of work from start to finish that's
+a great answer so we'll be talking about a great answer so we'll be talking about a great answer so we'll be talking about
+a lot of things today that are outside a lot of things today that are outside a lot of things today that are outside
+of scrum which is which is super of scrum which is which is super of scrum which is which is super
+exciting now susanna when we when we exciting now susanna when we when we exciting now susanna when we when we
+talk about value stream mapping or or talk about value stream mapping or or talk about value stream mapping or or
+scrum or any process improvements we scrum or any process improvements we scrum or any process improvements we
+always we always tend to focus on always we always tend to focus on always we always tend to focus on
+different things different gotchas that different things different gotchas that different things different gotchas that
+we're looking for in the organization we're looking for in the organization we're looking for in the organization
+talk to me about what we're looking for talk to me about what we're looking for talk to me about what we're looking for
+when we do any types of assessments like when we do any types of assessments like when we do any types of assessments like
+this this this
+so in agile we're always on the lookout so in agile we're always on the lookout so in agile we're always on the lookout
+for the seven primary types of waste for the seven primary types of waste for the seven primary types of waste
+when we're talking about scrum as you when we're talking about scrum as you when we're talking about scrum as you
+were mentioning we tend to focus really were mentioning we tend to focus really were mentioning we tend to focus really
+hard on things like extra features or hard on things like extra features or hard on things like extra features or
+partial work partial work partial work
+both of those types of wastes are things both of those types of wastes are things both of those types of wastes are things
+that disciplined agile that disciplined agile that disciplined agile
+teams are just constantly on the lookout teams are just constantly on the lookout teams are just constantly on the lookout
+for for for
+but for value stream mapping we're but for value stream mapping we're but for value stream mapping we're
+actually zeroing in on actually zeroing in on actually zeroing in on
+two other types of waste two other types of waste two other types of waste
+namely wait time namely wait time namely wait time
+prior to starting work prior to starting work prior to starting work
+and then any failures that might send us and then any failures that might send us and then any failures that might send us
+back a step or send us back multiple back a step or send us back multiple back a step or send us back multiple
+steps steps steps
+now before we move on here susannah now before we move on here susannah now before we move on here susannah
+let's talk about wait time a little bit let's talk about wait time a little bit let's talk about wait time a little bit
+because it is a word that it's really because it is a word that it's really because it is a word that it's really
+easy to very quickly be be negative easy to very quickly be be negative easy to very quickly be be negative
+about and say well waiting is bad i know about and say well waiting is bad i know about and say well waiting is bad i know
+i hate to wait in line for anything i hate to wait in line for anything i hate to wait in line for anything
+is all weight bad susanna is all weight bad susanna is all weight bad susanna
+um that's a really good point so um that's a really good point so um that's a really good point so
+no not all weight is bad sometimes wait no not all weight is bad sometimes wait no not all weight is bad sometimes wait
+time is just an expected part or a time is just an expected part or a time is just an expected part or a
+purposeful part of a process um purposeful part of a process um purposeful part of a process um
+you know you might be bundling multiple you know you might be bundling multiple you know you might be bundling multiple
+things before things before things before
+you know tackling it or you might be you know tackling it or you might be you know tackling it or you might be
+wanting to protect a certain amount of wanting to protect a certain amount of wanting to protect a certain amount of
+time before you get to something um you time before you get to something um you time before you get to something um you
+know again this can all be valid in your know again this can all be valid in your know again this can all be valid in your
+various processes various processes various processes
+i have an example a little later on that i have an example a little later on that i have an example a little later on that
+i can point out um i can point out um i can point out um
+one instance of this but one instance of this but one instance of this but
+the point here that i think we're trying the point here that i think we're trying the point here that i think we're trying
+to make is that wait time in isolation to make is that wait time in isolation to make is that wait time in isolation
+is not inherently bad but coupled with is not inherently bad but coupled with is not inherently bad but coupled with
+some of the other gotchas that we'll be some of the other gotchas that we'll be some of the other gotchas that we'll be
+looking out for looking out for looking out for
+it can be an indicator of problems it can be an indicator of problems it can be an indicator of problems
+outstanding it's a great answer so today outstanding it's a great answer so today outstanding it's a great answer so today
+we're going to be looking for wait time we're going to be looking for wait time we're going to be looking for wait time
+and failures within our organization and failures within our organization and failures within our organization
+and and we're going to learn how to and and we're going to learn how to and and we're going to learn how to
+identify those now so we we've talked identify those now so we we've talked identify those now so we we've talked
+about what we're looking for and we're about what we're looking for and we're about what we're looking for and we're
+going to talk now about how to build a going to talk now about how to build a going to talk now about how to build a
+value stream matt probably before we value stream matt probably before we value stream matt probably before we
+start building one we should actually start building one we should actually start building one we should actually
+define as so how do you tell people what define as so how do you tell people what define as so how do you tell people what
+a value stream is and where it fits in a value stream is and where it fits in a value stream is and where it fits in
+yeah sure so a value stream map is the yeah sure so a value stream map is the yeah sure so a value stream map is the
+basically basically basically
+where we go from is from idea to in the where we go from is from idea to in the where we go from is from idea to in the
+customer's hands right so we really want customer's hands right so we really want customer's hands right so we really want
+to go from to go from to go from
+when we first understand that the when we first understand that the when we first understand that the
+business needs to do something right at business needs to do something right at business needs to do something right at
+that very beginning that very beginning that very beginning
+and then walk it all the way through and then walk it all the way through and then walk it all the way through
+follow the work all the way through all follow the work all the way through all follow the work all the way through all
+of the steps through the organization of the steps through the organization of the steps through the organization
+across all of the different departments across all of the different departments across all of the different departments
+across all the different areas of the across all the different areas of the across all the different areas of the
+business until it's back into the business until it's back into the business until it's back into the
+customer's hands customer's hands customer's hands
+outstanding now so we know what we're outstanding now so we know what we're outstanding now so we know what we're
+looking for we know what the definition looking for we know what the definition looking for we know what the definition
+is is is
+one more thing and then i promise we can one more thing and then i promise we can one more thing and then i promise we can
+get started on building a value stream get started on building a value stream get started on building a value stream
+which is why you're all here which is we which is why you're all here which is we which is why you're all here which is we
+need to take a look at some of those need to take a look at some of those need to take a look at some of those
+house rules because some of the things house rules because some of the things house rules because some of the things
+that we do within value stream mapping that we do within value stream mapping that we do within value stream mapping
+are a little bit different than some of are a little bit different than some of are a little bit different than some of
+us might might be used to in our us might might be used to in our us might might be used to in our
+organizations so organizations so organizations so
+matt you've got six house rules that we matt you've got six house rules that we matt you've got six house rules that we
+need to be aware of before we do this need to be aware of before we do this need to be aware of before we do this
+within our own organization walk us within our own organization walk us within our own organization walk us
+through the first three please through the first three please through the first three please
+sure yeah so sure yeah so sure yeah so
+essentially there's a lot of different essentially there's a lot of different essentially there's a lot of different
+material on value maps if you go out material on value maps if you go out material on value maps if you go out
+into google and look for it um there's a into google and look for it um there's a into google and look for it um there's a
+lot of ones that are pretty prescriptive lot of ones that are pretty prescriptive lot of ones that are pretty prescriptive
+and others that are more intense um what and others that are more intense um what and others that are more intense um what
+i've found is that if your businesses i've found is that if your businesses i've found is that if your businesses
+and your organization's reality and your organization's reality and your organization's reality
+uh breaks a rule go with reality because uh breaks a rule go with reality because uh breaks a rule go with reality because
+that's the whole point of this to that's the whole point of this to that's the whole point of this to
+reflect what is going on right now um reflect what is going on right now um reflect what is going on right now um
+when you're looking through and you're when you're looking through and you're when you're looking through and you're
+following a piece of work through and following a piece of work through and following a piece of work through and
+you might ask questions like how long you might ask questions like how long you might ask questions like how long
+does this take or why is this waiting a does this take or why is this waiting a does this take or why is this waiting a
+lot of times it'll come up as it depends lot of times it'll come up as it depends lot of times it'll come up as it depends
+right and that's expected so right and that's expected so right and that's expected so
+um um um
+part of value stream should account for part of value stream should account for part of value stream should account for
+the variability in it and that's the variability in it and that's the variability in it and that's
+actually part of what you can look at is actually part of what you can look at is actually part of what you can look at is
+how variable the work is um speaking of how variable the work is um speaking of how variable the work is um speaking of
+the work following the work right we're the work following the work right we're the work following the work right we're
+not following people not following people not following people
+right we're following a piece of work right we're following a piece of work right we're following a piece of work
+one unit of work one valuable thing as one unit of work one valuable thing as one unit of work one valuable thing as
+it travels all the way through it can it travels all the way through it can it travels all the way through it can
+get bundled up with other valuable get bundled up with other valuable get bundled up with other valuable
+things it can get broken down into an things it can get broken down into an things it can get broken down into an
+individual individual individual
+typically what it goes through as a typically what it goes through as a typically what it goes through as a
+story through a scrum team story through a scrum team story through a scrum team
+and then it can get bundled back again and then it can get bundled back again and then it can get bundled back again
+and then move all the way through and to and then move all the way through and to and then move all the way through and to
+be released somehow right but it's be released somehow right but it's be released somehow right but it's
+important to follow that one piece now what we've got here is um when we now what we've got here is um when we
+say nobody isn't working right so say nobody isn't working right so say nobody isn't working right so
+when we talk about weight um some other when we talk about weight um some other when we talk about weight um some other
+people call it waste time and people can people call it waste time and people can people call it waste time and people can
+get defensive about that because they get defensive about that because they get defensive about that because they
+think that it applies that they're not think that it applies that they're not think that it applies that they're not
+working especially if there's a really working especially if there's a really working especially if there's a really
+long wait period in front of a stage in long wait period in front of a stage in long wait period in front of a stage in
+the work where there's one person that the work where there's one person that the work where there's one person that
+might be doing that work they may get might be doing that work they may get might be doing that work they may get
+defensive about it it's not that they're defensive about it it's not that they're defensive about it it's not that they're
+not working they're working on other not working they're working on other not working they're working on other
+pieces that are moving through things pieces that are moving through things pieces that are moving through things
+are sitting in a line waiting right so are sitting in a line waiting right so are sitting in a line waiting right so
+it's never about somebody not working a it's never about somebody not working a it's never about somebody not working a
+long wait time does not mean people long wait time does not mean people long wait time does not mean people
+aren't reading aren't reading aren't reading
+um avoid anchoring and other cognitive um avoid anchoring and other cognitive um avoid anchoring and other cognitive
+biases so biases so biases so
+when you have a value stream map it's when you have a value stream map it's when you have a value stream map it's
+important to have representation from important to have representation from important to have representation from
+your entire business so that you can get your entire business so that you can get your entire business so that you can get
+it from the horse's mouth basically of it from the horse's mouth basically of it from the horse's mouth basically of
+exactly what's going on exactly what's going on exactly what's going on
+um um um
+this means that there will probably be this means that there will probably be this means that there will probably be
+individual contributors and managers in individual contributors and managers in individual contributors and managers in
+the same room and what can happen is if the same room and what can happen is if the same room and what can happen is if
+the manager says oh well this is just the manager says oh well this is just the manager says oh well this is just
+one step the one step the one step the
+person who's the individual contributor person who's the individual contributor person who's the individual contributor
+who says oh this is actually three steps who says oh this is actually three steps who says oh this is actually three steps
+may not say anything because their may not say anything because their may not say anything because their
+manager just did what's called anchoring manager just did what's called anchoring manager just did what's called anchoring
+they anchored the employee so you want they anchored the employee so you want they anchored the employee so you want
+to watch out for that and make sure that to watch out for that and make sure that to watch out for that and make sure that
+everybody in the room is safe to speak everybody in the room is safe to speak everybody in the room is safe to speak
+up so that you can get to reality up so that you can get to reality up so that you can get to reality
+and finally and finally and finally
+this isn't a small undertaking this isn't a small undertaking this isn't a small undertaking
+these value maps take a good amount of these value maps take a good amount of these value maps take a good amount of
+time to get put together from a lot of time to get put together from a lot of time to get put together from a lot of
+different people different people different people
+um and um and um and
+it's continuous which we'll get into it's continuous which we'll get into it's continuous which we'll get into
+so so so
+um um um
+realize that this is going to take some realize that this is going to take some realize that this is going to take some
+work to do but the return on investment work to do but the return on investment work to do but the return on investment
+is worth it 10 times over is worth it 10 times over is worth it 10 times over
+outstanding that very very well said outstanding that very very well said outstanding that very very well said
+okay so we know what we're looking for okay so we know what we're looking for okay so we know what we're looking for
+we're we're looking for waste we know we're we're looking for waste we know we're we're looking for waste we know
+we're going to look uh we're going to be we're going to look uh we're going to be we're going to look uh we're going to be
+looking for failures as well and we also looking for failures as well and we also looking for failures as well and we also
+understand that this is a pretty pretty understand that this is a pretty pretty understand that this is a pretty pretty
+big project so the question becomes if big project so the question becomes if big project so the question becomes if
+you take a look at that picture there you take a look at that picture there you take a look at that picture there
+it's an elephant how do we all eat an it's an elephant how do we all eat an it's an elephant how do we all eat an
+elephant well it's it's simply one bite elephant well it's it's simply one bite elephant well it's it's simply one bite
+at a time so we're going to go through a at a time so we're going to go through a at a time so we're going to go through a
+step-by-step process of exactly what step-by-step process of exactly what step-by-step process of exactly what
+that what that looks like here um so that what that looks like here um so that what that looks like here um so
+what is in fact the the first step of what is in fact the the first step of what is in fact the the first step of
+our uh of our of creating that value our uh of our of creating that value our uh of our of creating that value
+stream stream stream
+who's got that one matt is that yeah who's got that one matt is that yeah who's got that one matt is that yeah
+that's me and um so essentially what that's me and um so essentially what that's me and um so essentially what
+we've got here is we've got here is we've got here is
+when you when you when you
+are first getting everyone together it are first getting everyone together it are first getting everyone together it
+really helps to frame really helps to frame really helps to frame
+what you're looking at right so what's what you're looking at right so what's what you're looking at right so what's
+our goal and determine what elements are our goal and determine what elements are our goal and determine what elements are
+are not within scopes the thing with the are not within scopes the thing with the are not within scopes the thing with the
+value map when you start to look at this value map when you start to look at this value map when you start to look at this
+as an entire system as an entire system as an entire system
+is that systems are boundless right they is that systems are boundless right they is that systems are boundless right they
+can stretch all the way into infinity can stretch all the way into infinity can stretch all the way into infinity
+or not so it's good to get a start and or not so it's good to get a start and or not so it's good to get a start and
+end basically when does our problem end basically when does our problem end basically when does our problem
+space know that it needs to do something space know that it needs to do something space know that it needs to do something
+and when does it deliver that thing and and when does it deliver that thing and and when does it deliver that thing and
+it all creates basically a circle it all creates basically a circle it all creates basically a circle
+um and then essentially it's um and then essentially it's um and then essentially it's
+always having in mind what's the problem always having in mind what's the problem always having in mind what's the problem
+we're trying to solve is it that we're we're trying to solve is it that we're we're trying to solve is it that we're
+too slow is it that we have too many too slow is it that we have too many too slow is it that we have too many
+defects it's what is the business defects it's what is the business defects it's what is the business
+problem we're trying to solve problem we're trying to solve problem we're trying to solve
+outstanding now can we build a value outstanding now can we build a value outstanding now can we build a value
+stream matt please stream matt please stream matt please
+yeah yeah yeah
+all right all right all right
+let's have at it let's have some fun on let's have at it let's have some fun on let's have at it let's have some fun on
+this one now matt also explained to you this one now matt also explained to you this one now matt also explained to you
+systems are boundless they can be as big systems are boundless they can be as big systems are boundless they can be as big
+as we want them to be um but we do need as we want them to be um but we do need as we want them to be um but we do need
+to set the stage what is our goal what to set the stage what is our goal what to set the stage what is our goal what
+is our scope so susannah you've built is our scope so susannah you've built is our scope so susannah you've built
+one for us here you put together a one for us here you put together a one for us here you put together a
+diagram that looks at some of the diagram that looks at some of the diagram that looks at some of the
+fundamental processes of our business fundamental processes of our business fundamental processes of our business
+besides but yet also including scrum besides but yet also including scrum besides but yet also including scrum
+walk us through the sample value stream walk us through the sample value stream walk us through the sample value stream
+components that you put together that components that you put together that components that you put together that
+we'll be talking about here for the next we'll be talking about here for the next we'll be talking about here for the next
+several minutes several minutes several minutes
+sure um first i just want to mention sure um first i just want to mention sure um first i just want to mention
+that this example is super that this example is super that this example is super
+high level in reality when you're doing high level in reality when you're doing high level in reality when you're doing
+one of these you're going to see one of these you're going to see one of these you're going to see
+significantly more detail than what we significantly more detail than what we significantly more detail than what we
+have here have here have here
+what we're doing is just what matt was what we're doing is just what matt was what we're doing is just what matt was
+describing describing describing
+it's a it's a it's a
+first step at capturing the work within first step at capturing the work within first step at capturing the work within
+the scope that you've decided so here in the scope that you've decided so here in the scope that you've decided so here in
+this example it is this example it is this example it is
+a need or an idea from a customer as a a need or an idea from a customer as a a need or an idea from a customer as a
+starting trigger and it is um starting trigger and it is um starting trigger and it is um
+that that that
+that work that's been run through the that work that's been run through the that work that's been run through the
+machine of your business and delivered machine of your business and delivered machine of your business and delivered
+to the to the to the
+customer on the other end um customer on the other end um customer on the other end um
+and as matt mentioned we're we're and as matt mentioned we're we're and as matt mentioned we're we're
+tracking every single step so when tracking every single step so when tracking every single step so when
+you're doing one of these you're doing one of these you're doing one of these
+what that means is anytime work is done what that means is anytime work is done what that means is anytime work is done
+not just code being written but anytime not just code being written but anytime not just code being written but anytime
+something is worked on or processed something is worked on or processed something is worked on or processed
+by by by
+any any any
+organization member or system organization member or system organization member or system
+again starting with that customer and again starting with that customer and again starting with that customer and
+then then then
+all the way through any of the touch all the way through any of the touch all the way through any of the touch
+points i'm talking anytime it's entered points i'm talking anytime it's entered points i'm talking anytime it's entered
+into a system or anytime the work gets into a system or anytime the work gets into a system or anytime the work gets
+evaluated when it changes hands or it evaluated when it changes hands or it evaluated when it changes hands or it
+changes state changes state changes state
+anytime it's translated or broken down anytime it's translated or broken down anytime it's translated or broken down
+through through through
+kind of approval or prioritization kind of approval or prioritization kind of approval or prioritization
+processes or or processes or or processes or or
+kind of kind of kind of
+detail flushing um all of these things detail flushing um all of these things detail flushing um all of these things
+are what you would capture in your map are what you would capture in your map are what you would capture in your map
+basically anything that's a distinct basically anything that's a distinct basically anything that's a distinct
+step is what you're after step is what you're after step is what you're after
+and the way you get here is by pulling and the way you get here is by pulling and the way you get here is by pulling
+together as matt said the knowledgeable together as matt said the knowledgeable together as matt said the knowledgeable
+um folks in all areas of your um folks in all areas of your um folks in all areas of your
+organization and it's key to have the organization and it's key to have the organization and it's key to have the
+people who are doing the work who people who are doing the work who people who are doing the work who
+understand the ins and outs of the understand the ins and outs of the understand the ins and outs of the
+system system system
+and then you talk it through and you and then you talk it through and you and then you talk it through and you
+capture each of these points capture each of these points capture each of these points
+it is no small task as we said and um it is no small task as we said and um it is no small task as we said and um
+it's also important to note that there's it's also important to note that there's it's also important to note that there's
+probably no one person in the probably no one person in the probably no one person in the
+organization organization organization
+that knows it all to get a valid map you that knows it all to get a valid map you that knows it all to get a valid map you
+really need to know what all the parts really need to know what all the parts really need to know what all the parts
+are so you can get to that sum are so you can get to that sum are so you can get to that sum
+i've seen this take you know several i've seen this take you know several i've seen this take you know several
+sessions to get fully captured in a sessions to get fully captured in a sessions to get fully captured in a
+complex organization for the sake of complex organization for the sake of complex organization for the sake of
+this we kept it really really simple so this we kept it really really simple so this we kept it really really simple so
+what we have here is an idea from a what we have here is an idea from a what we have here is an idea from a
+customer customer customer
+captured into step one added into us captured into step one added into us captured into step one added into us
+issues list within um some tracking issues list within um some tracking issues list within um some tracking
+system system system
+step two the community voting uh this step two the community voting uh this step two the community voting uh this
+you know expose it to your community you know expose it to your community you know expose it to your community
+have them upvote much like we're doing have them upvote much like we're doing have them upvote much like we're doing
+with our questions here with our questions here with our questions here
+and um and um and um
+that way that way that way
+they can be preliminarily prioritized they can be preliminarily prioritized they can be preliminarily prioritized
+then that's translated into then that's translated into then that's translated into
+executable executable executable
+backlog next step is prioritization backlog next step is prioritization backlog next step is prioritization
+there's always prioritization within an there's always prioritization within an there's always prioritization within an
+organization you can't do everything for organization you can't do everything for organization you can't do everything for
+everybody everybody everybody
+after that we have the iterative after that we have the iterative after that we have the iterative
+development this is where your sprints development this is where your sprints development this is where your sprints
+are happening where the work is being are happening where the work is being are happening where the work is being
+coded coded coded
+where oftentimes we're narrowed in and where oftentimes we're narrowed in and where oftentimes we're narrowed in and
+focusing on our agile practice focusing on our agile practice focusing on our agile practice
+next we've got some typical market next we've got some typical market next we've got some typical market
+readiness activities going on here so readiness activities going on here so readiness activities going on here so
+internal trainings that might happen internal trainings that might happen internal trainings that might happen
+then support um delivery systems prep or then support um delivery systems prep or then support um delivery systems prep or
+and even sales enablement you're and even sales enablement you're and even sales enablement you're
+probably gonna have a lot more here too probably gonna have a lot more here too probably gonna have a lot more here too
+you know how do you build how do you you know how do you build how do you you know how do you build how do you
+turn it on all of those items um turn it on all of those items um turn it on all of those items um
+somewhere in your map but for the sake somewhere in your map but for the sake somewhere in your map but for the sake
+of this we have these the short stream of this we have these the short stream of this we have these the short stream
+outstanding thank you susannah that's outstanding thank you susannah that's outstanding thank you susannah that's
+that's a it's a great stage that we have that's a it's a great stage that we have that's a it's a great stage that we have
+set here and and so now we matt we've set here and and so now we matt we've set here and and so now we matt we've
+got our scope to find susannah did a got our scope to find susannah did a got our scope to find susannah did a
+great job of showing us this is what great job of showing us this is what great job of showing us this is what
+we're looking at she took on a big we're looking at she took on a big we're looking at she took on a big
+project but hey i got you know she's got project but hey i got you know she's got project but hey i got you know she's got
+a good team behind her so we've got a a good team behind her so we've got a a good team behind her so we've got a
+good project that's defined here and good project that's defined here and good project that's defined here and
+we're not just looking at development we're not just looking at development we're not just looking at development
+we're looking for waste in the process we're looking for waste in the process we're looking for waste in the process
+so now we understand what the steps are so now we understand what the steps are so now we understand what the steps are
+matt take us through we're look we're matt take us through we're look we're matt take us through we're look we're
+looking for time and we're looking for looking for time and we're looking for looking for time and we're looking for
+failures walk us through the timepiece failures walk us through the timepiece failures walk us through the timepiece
+yeah sure so with time right we want to yeah sure so with time right we want to yeah sure so with time right we want to
+know a couple of different things about know a couple of different things about know a couple of different things about
+the time right there's work time which the time right there's work time which the time right there's work time which
+is time on the keyboard or actually is time on the keyboard or actually is time on the keyboard or actually
+building the whatever that step produces building the whatever that step produces building the whatever that step produces
+as part of the work and then we have the as part of the work and then we have the as part of the work and then we have the
+wait time which is how much time that it wait time which is how much time that it wait time which is how much time that it
+waits so a great example of this and waits so a great example of this and waits so a great example of this and
+i'll get into the minimum average i'll get into the minimum average i'll get into the minimum average
+maximum in a moment a great example of maximum in a moment a great example of maximum in a moment a great example of
+this will be an approval meeting right this will be an approval meeting right this will be an approval meeting right
+so the work is one hour it's at one hour so the work is one hour it's at one hour so the work is one hour it's at one hour
+approval meeting the wait is that this approval meeting the wait is that this approval meeting the wait is that this
+is a weekly meeting so it can wait is a weekly meeting so it can wait is a weekly meeting so it can wait
+up to 40 hours up to 40 hours up to 40 hours
+but wait you say it depends if i submit but wait you say it depends if i submit but wait you say it depends if i submit
+this this this
+on the day before the meeting it's only on the day before the meeting it's only on the day before the meeting it's only
+an eight hour work an eight hour work an eight hour work
+wait time and that's why we capture the wait time and that's why we capture the wait time and that's why we capture the
+minimum the average and the maximum we minimum the average and the maximum we minimum the average and the maximum we
+want to know in the best case what's the want to know in the best case what's the want to know in the best case what's the
+best we've ever seen we want to know best we've ever seen we want to know best we've ever seen we want to know
+what the worst case is what's the worst what the worst case is what's the worst what the worst case is what's the worst
+we've ever seen and what is it usually we've ever seen and what is it usually we've ever seen and what is it usually
+and they usually will not be just the and they usually will not be just the and they usually will not be just the
+average between the maximum and the average between the maximum and the average between the maximum and the
+minimum it'll actually be offset towards minimum it'll actually be offset towards minimum it'll actually be offset towards
+one or the other one or the other one or the other
+um now matt when when you look at the um now matt when when you look at the um now matt when when you look at the
+these timepieces a couple things come to these timepieces a couple things come to these timepieces a couple things come to
+mind which is mind which is mind which is
+when you talk about things like getting when you talk about things like getting when you talk about things like getting
+approvals for this or getting buy-in on approvals for this or getting buy-in on approvals for this or getting buy-in on
+that here's where we see some of the that here's where we see some of the that here's where we see some of the
+complexities that our own businesses complexities that our own businesses complexities that our own businesses
+have probably put into the process and have probably put into the process and have probably put into the process and
+in many cases with very very good in many cases with very very good in many cases with very very good
+intentions to do so correct intentions to do so correct intentions to do so correct
+yeah right and it could be that um yeah right and it could be that um yeah right and it could be that um
+you know you know you know
+some of these things some of these things some of these things
+especially with weight right it could be especially with weight right it could be especially with weight right it could be
+that um for a moment here for a moment here
+it could just be that there's it could just be that there's it could just be that there's
+things need to wait for a moment right things need to wait for a moment right things need to wait for a moment right
+so and it could be that weight is is not so and it could be that weight is is not so and it could be that weight is is not
+a terrible thing right so for example a terrible thing right so for example a terrible thing right so for example
+the um when we have in the diagram the um when we have in the diagram the um when we have in the diagram
+before the um waiting for it to be voted before the um waiting for it to be voted before the um waiting for it to be voted
+on right that's a good example of it on right that's a good example of it on right that's a good example of it
+being actually being actually being actually
+this is wait time that we need to have this is wait time that we need to have this is wait time that we need to have
+this is time being spent that we need to this is time being spent that we need to this is time being spent that we need to
+have have have
+right so if we think about this right so if we think about this right so if we think about this
+particular project what we're saying is particular project what we're saying is particular project what we're saying is
+is if we've determined that we're going is if we've determined that we're going is if we've determined that we're going
+to let it be in community voting for for to let it be in community voting for for to let it be in community voting for for
+x number of days that's a process that x number of days that's a process that x number of days that's a process that
+we've decided to put into our business we've decided to put into our business we've decided to put into our business
+and the whole point here is that we're and the whole point here is that we're and the whole point here is that we're
+just capturing that information correct just capturing that information correct just capturing that information correct
+exactly wonderful so that's how we exactly wonderful so that's how we exactly wonderful so that's how we
+that's how we look at doing the time that's how we look at doing the time that's how we look at doing the time
+it's the minimum the average the maximum it's the minimum the average the maximum it's the minimum the average the maximum
+so that's how we're going to do the the so that's how we're going to do the the so that's how we're going to do the the
+time required for each task but now we time required for each task but now we time required for each task but now we
+also talked about the fact that we're also talked about the fact that we're also talked about the fact that we're
+not just tracking time for a value not just tracking time for a value not just tracking time for a value
+stream suzanna what else are we tracking stream suzanna what else are we tracking stream suzanna what else are we tracking
+so in addition to the wait time you're so in addition to the wait time you're so in addition to the wait time you're
+going to also be pulling your going to also be pulling your going to also be pulling your
+execution experts that you're working execution experts that you're working execution experts that you're working
+with on with on with on
+those exceptions that happen those those exceptions that happen those those exceptions that happen those
+failures you're going gonna dig in on failures you're going gonna dig in on failures you're going gonna dig in on
+what matt mentioned um what matt mentioned um what matt mentioned um
+as those as those as those
+well sometimes or you know the the well sometimes or you know the the well sometimes or you know the the
+variance of these things and you're variance of these things and you're variance of these things and you're
+gonna try and figure out gonna try and figure out gonna try and figure out
+how often a piece of work fails at a how often a piece of work fails at a how often a piece of work fails at a
+particular step so failure might be qa particular step so failure might be qa particular step so failure might be qa
+catches a bug that's one we all know catches a bug that's one we all know catches a bug that's one we all know
+right so it gets sent back into dev right so it gets sent back into dev right so it gets sent back into dev
+but it can actually happen at any stage but it can actually happen at any stage but it can actually happen at any stage
+so you're going to look at each stage so you're going to look at each stage so you're going to look at each stage
+how often the work how often the work how often the work
+does not progress through that stage so does not progress through that stage so does not progress through that stage so
+um for example if the dev team gets to a um for example if the dev team gets to a um for example if the dev team gets to a
+story and the goal of the story isn't story and the goal of the story isn't story and the goal of the story isn't
+clear they can't execute on it that goes clear they can't execute on it that goes clear they can't execute on it that goes
+back to the beginning of back to the beginning of back to the beginning of
+that goes back to po breakdown if you that goes back to po breakdown if you that goes back to po breakdown if you
+will or if a prioritization exercise will or if a prioritization exercise will or if a prioritization exercise
+fails because fails because fails because
+some enablement work was missed and and some enablement work was missed and and some enablement work was missed and and
+the priority is therefore the priority is therefore the priority is therefore
+not feasible or valid because you can't not feasible or valid because you can't not feasible or valid because you can't
+execute according to the priority that execute according to the priority that execute according to the priority that
+would send it back um another example i would send it back um another example i would send it back um another example i
+can think of that i see i've seen before can think of that i see i've seen before can think of that i see i've seen before
+is is is
+maybe something will get all the way maybe something will get all the way maybe something will get all the way
+through through through
+and you're trying to get your and you're trying to get your and you're trying to get your
+organization ready alongside the organization ready alongside the organization ready alongside the
+completed development work and completed development work and completed development work and
+it's determined that support doesn't it's determined that support doesn't it's determined that support doesn't
+have access to what was built that you have access to what was built that you have access to what was built that you
+know they don't have the new tooling know they don't have the new tooling know they don't have the new tooling
+they haven't been trained on it so that they haven't been trained on it so that they haven't been trained on it so that
+needs to go back into development for needs to go back into development for needs to go back into development for
+you know provisioning and you know provisioning and you know provisioning and
+access etc and maybe even training so access etc and maybe even training so access etc and maybe even training so
+that they can actually support a that they can actually support a that they can actually support a
+customer um these are all the types of customer um these are all the types of customer um these are all the types of
+things that we would be looking for with things that we would be looking for with things that we would be looking for with
+failure failure failure
+and you know there's infinite points of and you know there's infinite points of and you know there's infinite points of
+failure that might happen what you're failure that might happen what you're failure that might happen what you're
+looking for is the average amount of looking for is the average amount of looking for is the average amount of
+time that something fails within that time that something fails within that time that something fails within that
+step step step
+matt what would you add to that that was matt what would you add to that that was matt what would you add to that that was
+a great answer suzanna matt you can feel a great answer suzanna matt you can feel a great answer suzanna matt you can feel
+free to say pass but but anything to add free to say pass but but anything to add free to say pass but but anything to add
+to that to that to that
+oh i mean yeah i mean a big thing to oh i mean yeah i mean a big thing to oh i mean yeah i mean a big thing to
+look at is you know this is an look at is you know this is an look at is you know this is an
+incredibly all businesses are an incredibly all businesses are an incredibly all businesses are an
+incredibly complex system and failures incredibly complex system and failures incredibly complex system and failures
+are going to happen right are going to happen right are going to happen right
+so so so
+um it's not that um you're never going um it's not that um you're never going um it's not that um you're never going
+to have a zero percent failure rate all to have a zero percent failure rate all to have a zero percent failure rate all
+the way through your process it's just the way through your process it's just the way through your process it's just
+not there's too much there not there's too much there not there's too much there
+so so so
+one of the other things that you can one of the other things that you can one of the other things that you can
+start to look at as well is um not only start to look at as well is um not only start to look at as well is um not only
+um how these failures where do these um how these failures where do these um how these failures where do these
+failures occur and what can we do about failures occur and what can we do about failures occur and what can we do about
+it but how do we deal with those it but how do we deal with those it but how do we deal with those
+failures failures failures
+yep absolutely very very well said so yep absolutely very very well said so yep absolutely very very well said so
+now we understand what we're doing we're now we understand what we're doing we're now we understand what we're doing we're
+actually figuring out what is our actually figuring out what is our actually figuring out what is our
+failure rate we're also figuring out the failure rate we're also figuring out the failure rate we're also figuring out the
+time that goes into things and so time that goes into things and so time that goes into things and so
+now finally is when we actually get to now finally is when we actually get to now finally is when we actually get to
+put pencil to paper or or mouse to pixel put pencil to paper or or mouse to pixel put pencil to paper or or mouse to pixel
+and get at it suzanna how do we do this needed to unmute there um the next step needed to unmute there um the next step
+is to to map the data that you've is to to map the data that you've is to to map the data that you've
+gathered to put it on paper you're gathered to put it on paper you're gathered to put it on paper you're
+looking to understand your cycle times looking to understand your cycle times looking to understand your cycle times
+here how much time you spend working how here how much time you spend working how here how much time you spend working how
+much time you spend waiting how much much time you spend waiting how much much time you spend waiting how much
+time you spend working and waiting and time you spend working and waiting and time you spend working and waiting and
+kind of see how these metrics hang kind of see how these metrics hang kind of see how these metrics hang
+together in the full flow this is going together in the full flow this is going together in the full flow this is going
+to allow you to to allow you to to allow you to
+analyze the issues and uncover that analyze the issues and uncover that analyze the issues and uncover that
+waste that we were looking for waste that we were looking for waste that we were looking for
+outstanding outstanding outstanding
+so susannah at this point uh we know so susannah at this point uh we know so susannah at this point uh we know
+what we wanted to look at and we've what we wanted to look at and we've what we wanted to look at and we've
+measured all these things so um you've measured all these things so um you've measured all these things so um you've
+built a value map for us so let's walk built a value map for us so let's walk built a value map for us so let's walk
+us through what we're looking at here us through what we're looking at here us through what we're looking at here
+sure so um what we're seeing here is all sure so um what we're seeing here is all sure so um what we're seeing here is all
+the pieces that are plotted together um the pieces that are plotted together um the pieces that are plotted together um
+again this lets us see again this lets us see again this lets us see
+the efficiency kind of in the whole the efficiency kind of in the whole the efficiency kind of in the whole
+system so system so system so
+without getting too detailed i'll just without getting too detailed i'll just without getting too detailed i'll just
+explain the major components so we've explain the major components so we've explain the major components so we've
+got our idea as our start got our idea as our start got our idea as our start
+same items here from our original same items here from our original same items here from our original
+valuement but just with our data plotted valuement but just with our data plotted valuement but just with our data plotted
+on here so you can see um on here so you can see um on here so you can see um
+you know it takes about 10 days for the you know it takes about 10 days for the you know it takes about 10 days for the
+issues over time to get added to the issues over time to get added to the issues over time to get added to the
+system system system
+a day in the queue before they get maybe a day in the queue before they get maybe a day in the queue before they get maybe
+put in for community voting there's that put in for community voting there's that put in for community voting there's that
+long wait time for community voting um long wait time for community voting um long wait time for community voting um
+it's going to be about 30 days of um it's going to be about 30 days of um it's going to be about 30 days of um
+well 30 days that we have them working well 30 days that we have them working well 30 days that we have them working
+on it in 20 days of weight to make sure on it in 20 days of weight to make sure on it in 20 days of weight to make sure
+that it's properly gathered here that it's properly gathered here that it's properly gathered here
+um um um
+five days of work for creating that five days of work for creating that five days of work for creating that
+backlog five days of weight again these backlog five days of weight again these backlog five days of weight again these
+are normal things that made up numbers are normal things that made up numbers are normal things that made up numbers
+here so here so here so
+to illustrate our point but that's what to illustrate our point but that's what to illustrate our point but that's what
+you see you see sort of this weight and you see you see sort of this weight and you see you see sort of this weight and
+work ladder at the bottom work ladder at the bottom work ladder at the bottom
+what you also see is a is a triangle what you also see is a is a triangle what you also see is a is a triangle
+indicated in between each step these indicated in between each step these indicated in between each step these
+indicate cues so there's always a cue in indicate cues so there's always a cue in indicate cues so there's always a cue in
+between those that can be a simple between those that can be a simple between those that can be a simple
+handoff between one person or truly a handoff between one person or truly a handoff between one person or truly a
+backlog type structure where things backlog type structure where things backlog type structure where things
+stack up and stack up and stack up and
+again wait for that next processing step again wait for that next processing step again wait for that next processing step
+indicated in red these little dotted indicated in red these little dotted indicated in red these little dotted
+arrows pointing back those are your arrows pointing back those are your arrows pointing back those are your
+failure rates when you have something failure rates when you have something failure rates when you have something
+that generally goes back that generally goes back that generally goes back
+a portion of the time to the previous or a portion of the time to the previous or a portion of the time to the previous or
+multiple previous steps or multiple previous steps or multiple previous steps or
+a few steps back i mean a few steps back i mean a few steps back i mean
+um indicated with a percent of times um indicated with a percent of times um indicated with a percent of times
+that it does fail so we've got a 10 that it does fail so we've got a 10 that it does fail so we've got a 10
+failure rate up front here failure rate up front here failure rate up front here
+um in between dev and prioritization um in between dev and prioritization um in between dev and prioritization
+we've got a 25 documented and then we we've got a 25 documented and then we we've got a 25 documented and then we
+have a long gap over here between the have a long gap over here between the have a long gap over here between the
+delivery systems being ready and having delivery systems being ready and having delivery systems being ready and having
+to go back into dev so just indicating to go back into dev so just indicating to go back into dev so just indicating
+all of the different all of the different all of the different
+data that we've gathered data that we've gathered data that we've gathered
+averaged and plotted with the steps on averaged and plotted with the steps on averaged and plotted with the steps on
+the map the map the map
+outstanding so on your screen is that outstanding so on your screen is that outstanding so on your screen is that
+same value stream app if you go to same value stream app if you go to same value stream app if you go to
+google right now and google value stream google right now and google value stream google right now and google value stream
+app don't do it right now you're going app don't do it right now you're going app don't do it right now you're going
+to find that your value stream diagram to find that your value stream diagram to find that your value stream diagram
+that you get looks very very similar to that you get looks very very similar to that you get looks very very similar to
+this and yet um when we were working on this and yet um when we were working on this and yet um when we were working on
+this presentation um matt said yeah i this presentation um matt said yeah i this presentation um matt said yeah i
+don't i actually don't like to show the don't i actually don't like to show the don't i actually don't like to show the
+data that way um so um matt my first data that way um so um matt my first data that way um so um matt my first
+question for you is um why not and question for you is um why not and question for you is um why not and
+secondly show us what you do prefer to secondly show us what you do prefer to secondly show us what you do prefer to
+do so take that first question first do so take that first question first do so take that first question first
+then we'll flip slides and take a look then we'll flip slides and take a look then we'll flip slides and take a look
+at your way of doing it sure absolutely at your way of doing it sure absolutely at your way of doing it sure absolutely
+so yeah so when you look at this right so yeah so when you look at this right so yeah so when you look at this right
+and i mean the human nature is to read and i mean the human nature is to read and i mean the human nature is to read
+um you know in the direction of our um you know in the direction of our um you know in the direction of our
+language right so we're usually going language right so we're usually going language right so we're usually going
+this way we might be going this way um this way we might be going this way um this way we might be going this way um
+but the but the but the
+the diagram it can get a little the diagram it can get a little the diagram it can get a little
+difficult especially with the time difficult especially with the time difficult especially with the time
+ladder that's along the bottom to ladder that's along the bottom to ladder that's along the bottom to
+actually see actually see actually see
+where the delay is right now i mean if where the delay is right now i mean if where the delay is right now i mean if
+we look at it long enough we can see it we look at it long enough we can see it we look at it long enough we can see it
+right you can see a 30 day over here we right you can see a 30 day over here we right you can see a 30 day over here we
+can see a 25 day over there so we can can see a 25 day over there so we can can see a 25 day over there so we can
+start to see some of it but we really start to see some of it but we really start to see some of it but we really
+got to look at it and if i just glance got to look at it and if i just glance got to look at it and if i just glance
+at it i can't really see what this is at it i can't really see what this is at it i can't really see what this is
+telling me telling me telling me
+um so um so um so
+that's what i don't like about it and that's what i don't like about it and that's what i don't like about it and
+this is what i suggest as an alternative this is what i suggest as an alternative this is what i suggest as an alternative
+and by the way excel does this readily and by the way excel does this readily and by the way excel does this readily
+this is a stacked bar chart um this is a stacked bar chart um this is a stacked bar chart um
+and and and
+it now becomes it now becomes it now becomes
+very easy to see exactly where your time very easy to see exactly where your time very easy to see exactly where your time
+is going and where in the process you is going and where in the process you is going and where in the process you
+have good ratios of wait time versus have good ratios of wait time versus have good ratios of wait time versus
+work time and it allows you to just skim work time and it allows you to just skim work time and it allows you to just skim
+across and immediately you can zero across and immediately you can zero across and immediately you can zero
+right in on it and say okay that spot right in on it and say okay that spot right in on it and say okay that spot
+right there what's up with that right there what's up with that right there what's up with that
+outstanding well well thank you well outstanding well well thank you well outstanding well well thank you well
+thank you and we already got a comment thank you and we already got a comment thank you and we already got a comment
+in the chat that somebody else says aha in the chat that somebody else says aha in the chat that somebody else says aha
+yeah that that that's a pretty cool yeah that that that's a pretty cool yeah that that that's a pretty cool
+visualization and uh and and and we we visualization and uh and and and we we visualization and uh and and and we we
+we all agree as well so that's an we all agree as well so that's an we all agree as well so that's an
+interesting way to to view this data now interesting way to to view this data now interesting way to to view this data now
+in the very next slide where we're going in the very next slide where we're going in the very next slide where we're going
+to spend um a lot of energy here to spend um a lot of energy here to spend um a lot of energy here
+uh we're going to talk about some of the uh we're going to talk about some of the uh we're going to talk about some of the
+ahas or the insights however i do have a ahas or the insights however i do have a ahas or the insights however i do have a
+general one that i want to talk about general one that i want to talk about general one that i want to talk about
+that has gone into this process matt that has gone into this process matt that has gone into this process matt
+which it which is the idea that what which it which is the idea that what which it which is the idea that what
+we've come up with here uh it kind of if we've come up with here uh it kind of if we've come up with here uh it kind of if
+i'm a little bit creative looks a bit i'm a little bit creative looks a bit i'm a little bit creative looks a bit
+like a u-shaped figure like a u-shaped figure like a u-shaped figure
+is that typical and and talk to me about is that typical and and talk to me about is that typical and and talk to me about
+why that tends to happen in our why that tends to happen in our why that tends to happen in our
+businesses if it does in fact tend to businesses if it does in fact tend to businesses if it does in fact tend to
+happen happen happen
+yeah so there's a couple of things that yeah so there's a couple of things that yeah so there's a couple of things that
+are going on here so this u-shape that are going on here so this u-shape that are going on here so this u-shape that
+you usually see if you notice it's the you usually see if you notice it's the you usually see if you notice it's the
+where we actually build it is where the where we actually build it is where the where we actually build it is where the
+time gets the shortest time gets the shortest time gets the shortest
+and it actually gets and it actually gets and it actually gets
+longer longer longer
+towards the beginning of the process and towards the beginning of the process and towards the beginning of the process and
+towards the end of the process that's towards the end of the process that's towards the end of the process that's
+what makes that usually and usually what makes that usually and usually what makes that usually and usually
+what's happening there is work is what's happening there is work is what's happening there is work is
+getting batched up right so like are we getting batched up right so like are we getting batched up right so like are we
+actually going to do this think about actually going to do this think about actually going to do this think about
+quarterly approvals right right there quarterly approvals right right there quarterly approvals right right there
+that's a 90 day wait time to approve a that's a 90 day wait time to approve a that's a 90 day wait time to approve a
+quarterly plan quarterly plan quarterly plan
+and then once the quarterly plan gets and then once the quarterly plan gets and then once the quarterly plan gets
+approved work starts to get broken down approved work starts to get broken down approved work starts to get broken down
+starts to flow really quickly cool cool starts to flow really quickly cool cool starts to flow really quickly cool cool
+let's move let's move let's move right let's move let's move let's move right let's move let's move let's move right
+you get into your screen process you're you get into your screen process you're you get into your screen process you're
+moving stories you're doing great and moving stories you're doing great and moving stories you're doing great and
+then it comes time to release we release then it comes time to release we release then it comes time to release we release
+quarterly quarterly quarterly
+right right right
+or we release monthly or we release monthly or we release monthly
+because we have calendar dependent because we have calendar dependent because we have calendar dependent
+deployments or something like that so deployments or something like that so deployments or something like that so
+now we're batching things up again and now we're batching things up again and now we're batching things up again and
+once you batch up the story right that's once you batch up the story right that's once you batch up the story right that's
+where it kind of parks think about like where it kind of parks think about like where it kind of parks think about like
+getting put on a container ship that getting put on a container ship that getting put on a container ship that
+container ship isn't going to leave yet container ship isn't going to leave yet container ship isn't going to leave yet
+and that's where and that's where and that's where
+it'll just sit there and that's your it'll just sit there and that's your it'll just sit there and that's your
+wait times going up going up going up wait times going up going up going up wait times going up going up going up
+and then finally the ship is allowed to and then finally the ship is allowed to and then finally the ship is allowed to
+leave and it actually gets delivered leave and it actually gets delivered leave and it actually gets delivered
+and so yeah it's very typical when we and so yeah it's very typical when we and so yeah it's very typical when we
+see that u-shape is that we're actually see that u-shape is that we're actually see that u-shape is that we're actually
+it's taking time to get work to the it's taking time to get work to the it's taking time to get work to the
+teams and then once the team is done teams and then once the team is done teams and then once the team is done
+it's taking time to get the work from it's taking time to get the work from it's taking time to get the work from
+the teams to the customer the teams to the customer the teams to the customer
+and we always want to strive to flatten and we always want to strive to flatten and we always want to strive to flatten
+that you out to optimize that you out to optimize that you out to optimize
+suzanna i i'm going to put you on the suzanna i i'm going to put you on the suzanna i i'm going to put you on the
+spot here with it with a question that spot here with it with a question that spot here with it with a question that
+that i promise you isn't in your notes that i promise you isn't in your notes that i promise you isn't in your notes
+um and my i try not to do that but i'm um and my i try not to do that but i'm um and my i try not to do that but i'm
+going to do it this time suzanna you do going to do it this time suzanna you do going to do it this time suzanna you do
+a lot of work um on on with large a lot of work um on on with large a lot of work um on on with large
+enterprise organizations enterprise organizations enterprise organizations
+cross-functional teams that may not cross-functional teams that may not cross-functional teams that may not
+interact quite so much interact quite so much interact quite so much
+how does that inform some of that wait how does that inform some of that wait how does that inform some of that wait
+time we see at the end of the value time we see at the end of the value time we see at the end of the value
+stream stream stream
+i've seen i've seen examples of this i i've seen i've seen examples of this i i've seen i've seen examples of this i
+won't go into won't go into won't go into
+explicit detail here but um explicit detail here but um explicit detail here but um
+i think often times when you see a wait i think often times when you see a wait i think often times when you see a wait
+time at the end teams are waiting for time at the end teams are waiting for time at the end teams are waiting for
+work to be totally complete work to be totally complete work to be totally complete
+and and and
+not only is it a higher wait time but not only is it a higher wait time but not only is it a higher wait time but
+you might also see you might also see you might also see
+higher rates of failure when when you're higher rates of failure when when you're higher rates of failure when when you're
+not talking amongst your team and and not talking amongst your team and and not talking amongst your team and and
+the work is very siloed and kind of this the work is very siloed and kind of this the work is very siloed and kind of this
+over the fence when one department is over the fence when one department is over the fence when one department is
+done thrown over done thrown over done thrown over
+type of setup type of setup type of setup
+which is kind of where where you see which is kind of where where you see which is kind of where where you see
+these use shapes these use shapes these use shapes
+and so it typically does get flushed out and so it typically does get flushed out and so it typically does get flushed out
+in these types of exercises in these types of exercises in these types of exercises
+and becomes a point of focus for and becomes a point of focus for and becomes a point of focus for
+improvement and you know of course one improvement and you know of course one improvement and you know of course one
+of the things we would automatically of the things we would automatically of the things we would automatically
+recommend is expose recommend is expose recommend is expose
+the full organization the full organization the full organization
+to the work that's coming the work as to the work that's coming the work as to the work that's coming the work as
+it's being done and it's being done and it's being done and
+try and create parallel work streams try and create parallel work streams try and create parallel work streams
+here instead of do that over the fence here instead of do that over the fence here instead of do that over the fence
+work weight work weight type of um work weight work weight type of um work weight work weight type of um
+type of structure type of structure type of structure
+i think that answered your question i think that answered your question i think that answered your question
+absolutely this is a great answer thank absolutely this is a great answer thank absolutely this is a great answer thank
+you so and and speaking of of which you so and and speaking of of which you so and and speaking of of which
+susanna so so we've done it we we we've susanna so so we've done it we we we've susanna so so we've done it we we we've
+got our scope together we have our we got our scope together we have our we got our scope together we have our we
+have our our times very well recorded we have our our times very well recorded we have our our times very well recorded we
+have our failure rates there um however have our failure rates there um however have our failure rates there um however
+um if you're new to value stream mapping um if you're new to value stream mapping um if you're new to value stream mapping
+there's a lot of information here so now there's a lot of information here so now there's a lot of information here so now
+we're going to talk about um we're going to talk about um we're going to talk about um
+we've we've got we've even got matt's we've we've got we've even got matt's we've we've got we've even got matt's
+amazing graphing system here what in the amazing graphing system here what in the amazing graphing system here what in the
+world do we do with something like this world do we do with something like this world do we do with something like this
+where would you start susanna sure um so i just want to say this is sure um so i just want to say this is
+where you're really going to start where you're really going to start where you're really going to start
+gleaning the value from this process um gleaning the value from this process um gleaning the value from this process um
+as mentioned we're looking for waste as mentioned we're looking for waste as mentioned we're looking for waste
+here here here
+and not just weight but waste where and not just weight but waste where and not just weight but waste where
+we're looking for anomalies in the map we're looking for anomalies in the map we're looking for anomalies in the map
+times of high weight and low work that's times of high weight and low work that's times of high weight and low work that's
+when we're probably going to find waste when we're probably going to find waste when we're probably going to find waste
+or steps with high failure rates again or steps with high failure rates again or steps with high failure rates again
+you can't expect everything to go you can't expect everything to go you can't expect everything to go
+perfectly all the time but when it's perfectly all the time but when it's perfectly all the time but when it's
+really high these are the things that really high these are the things that really high these are the things that
+you would find in your value stream map you would find in your value stream map you would find in your value stream map
+that might provide clues to where you that might provide clues to where you that might provide clues to where you
+can narrow in on potential issues can narrow in on potential issues can narrow in on potential issues
+and what you said about the elephant and what you said about the elephant and what you said about the elephant
+before it's not feasible to focus before it's not feasible to focus before it's not feasible to focus
+everything at once everything at once everything at once
+it provides a starting point for digging it provides a starting point for digging it provides a starting point for digging
+into the most impactful areas into the most impactful areas into the most impactful areas
+so here what we're seeing specifically so here what we're seeing specifically so here what we're seeing specifically
+in this example is a couple of things in this example is a couple of things in this example is a couple of things
+stand out first you have your high stand out first you have your high stand out first you have your high
+failure rates um failure rates um failure rates um
+it's and it's when you see something it's and it's when you see something it's and it's when you see something
+like this that you can dig in and ask like this that you can dig in and ask like this that you can dig in and ask
+the questions well why why is this the questions well why why is this the questions well why why is this
+failing so much what can we change in failing so much what can we change in failing so much what can we change in
+our process people program to reduce our process people program to reduce our process people program to reduce
+those instances how can we you know those instances how can we you know those instances how can we you know
+you're trying to get to the root cause you're trying to get to the root cause you're trying to get to the root cause
+of that failure issue of that failure issue of that failure issue
+to really understand it to really understand it to really understand it
+we're also seeing some we're also seeing some we're also seeing some
+uh inst an instance here of big step uh inst an instance here of big step uh inst an instance here of big step
+backs in organizational readiness backs in organizational readiness backs in organizational readiness
+so that might be so that might be so that might be
+my prior example um where support's my prior example um where support's my prior example um where support's
+trying to be ready to support a customer trying to be ready to support a customer trying to be ready to support a customer
+they get in there to support it and they they get in there to support it and they they get in there to support it and they
+don't know how to use the tool that was don't know how to use the tool that was don't know how to use the tool that was
+built into the new technology or they built into the new technology or they built into the new technology or they
+don't have access to that tool and don't have access to that tool and don't have access to that tool and
+training on it or um they haven't had training on it or um they haven't had training on it or um they haven't had
+licenses provisions that's one i've seen licenses provisions that's one i've seen licenses provisions that's one i've seen
+before too just very um before too just very um before too just very um
+very very very
+very disruptive behavior that would send very disruptive behavior that would send very disruptive behavior that would send
+it all the way back to dev and then it'd it all the way back to dev and then it'd it all the way back to dev and then it'd
+have to be cycled back through after have to be cycled back through after have to be cycled back through after
+changes um changes um changes um
+so those are the types of things you're so those are the types of things you're so those are the types of things you're
+looking out for as well again you're looking out for as well again you're looking out for as well again you're
+trying to see it on the map and then dig trying to see it on the map and then dig trying to see it on the map and then dig
+in and explore the root cause of it in and explore the root cause of it in and explore the root cause of it
+also anytime you see that high imbalance also anytime you see that high imbalance also anytime you see that high imbalance
+between weight and work that's a flag between weight and work that's a flag between weight and work that's a flag
+we had already said many times weight we had already said many times weight we had already said many times weight
+isn't inherently bad but that high ratio isn't inherently bad but that high ratio isn't inherently bad but that high ratio
+generally generally generally
+is associated with a bottleneck of some is associated with a bottleneck of some is associated with a bottleneck of some
+sort sort sort
+perhaps that's resourcing perhaps that's perhaps that's resourcing perhaps that's perhaps that's resourcing perhaps that's
+process um process um process um
+again you know you're going to evaluate again you know you're going to evaluate again you know you're going to evaluate
+it it it
+to see is that weight something that we to see is that weight something that we to see is that weight something that we
+want to do are we bundling at this point want to do are we bundling at this point want to do are we bundling at this point
+for efficiency as matt said or do we for efficiency as matt said or do we for efficiency as matt said or do we
+just not have enough people to process a just not have enough people to process a just not have enough people to process a
+very high q very high q very high q
+these are again a point to dig in but these are again a point to dig in but these are again a point to dig in but
+the last piece i want to point on here the last piece i want to point on here the last piece i want to point on here
+point out here is it's not just about point out here is it's not just about point out here is it's not just about
+finding the waste you can also find finding the waste you can also find finding the waste you can also find
+clues of efficiency here i think one of clues of efficiency here i think one of clues of efficiency here i think one of
+our our our
+attendees already commented on this sort attendees already commented on this sort attendees already commented on this sort
+of of of
+there are indications of of high there are indications of of high there are indications of of high
+efficiency here in this map when the efficiency here in this map when the efficiency here in this map when the
+work time is really high but the wait work time is really high but the wait work time is really high but the wait
+time is really low so there's time is really low so there's time is really low so there's
+opportunities to learn from that one as opportunities to learn from that one as opportunities to learn from that one as
+well well well
+and each map will be different for your and each map will be different for your and each map will be different for your
+organization and the in the steps that organization and the in the steps that organization and the in the steps that
+work flows through work flows through work flows through
+um and it'll also evolve over time as um and it'll also evolve over time as um and it'll also evolve over time as
+you zero in on these areas and make you zero in on these areas and make you zero in on these areas and make
+improvements improvements improvements
+it'll continue to fluctuate and it'll continue to fluctuate and it'll continue to fluctuate and
+hopefully flatten out hopefully flatten out hopefully flatten out
+in today's program um as you can see in today's program um as you can see in today's program um as you can see
+value stream mapping is is a pretty big value stream mapping is is a pretty big value stream mapping is is a pretty big
+concept and so we focused in on concept and so we focused in on concept and so we focused in on
+identifying these challenges or identifying these challenges or identifying these challenges or
+opportunities opportunities opportunities
+not necessarily prioritizing or solving not necessarily prioritizing or solving not necessarily prioritizing or solving
+them and in fact talking to this team we them and in fact talking to this team we them and in fact talking to this team we
+realize there's an entire program that realize there's an entire program that realize there's an entire program that
+we're planning on doing on prioritizing we're planning on doing on prioritizing we're planning on doing on prioritizing
+addressing these issues however matt addressing these issues however matt addressing these issues however matt
+help help us out here susanna already help help us out here susanna already help help us out here susanna already
+said it i said it earlier you eat an said it i said it earlier you eat an said it i said it earlier you eat an
+elephant one bite at a time at a really elephant one bite at a time at a really elephant one bite at a time at a really
+high level how would you maybe think high level how would you maybe think high level how would you maybe think
+about prioritizing within your own about prioritizing within your own about prioritizing within your own
+organization organization organization
+yeah um and this is why i like the graph yeah um and this is why i like the graph yeah um and this is why i like the graph
+so much is that you look for your so much is that you look for your so much is that you look for your
+biggest constraint right and essentially biggest constraint right and essentially biggest constraint right and essentially
+um you really examined that one closely um you really examined that one closely um you really examined that one closely
+first first first
+and the reason why you do that is if you and the reason why you do that is if you and the reason why you do that is if you
+have all of these different have all of these different have all of these different
+areas that take all of these different areas that take all of these different areas that take all of these different
+times right times right times right
+if you if you if you
+have one that's taller than the rest have one that's taller than the rest have one that's taller than the rest
+that takes the most time out of the rest that takes the most time out of the rest that takes the most time out of the rest
+when you improve things upstream what when you improve things upstream what when you improve things upstream what
+you're going to do is that queue we've you're going to do is that queue we've you're going to do is that queue we've
+been talking about is going to start been talking about is going to start been talking about is going to start
+just overflowing as you're getting just overflowing as you're getting just overflowing as you're getting
+worked to that station worked to that station worked to that station
+to so much faster than it can handle to so much faster than it can handle to so much faster than it can handle
+it's just going to flood it's just going to flood it's just going to flood
+also if you work downstream and you also if you work downstream and you also if you work downstream and you
+start improving downstream from that start improving downstream from that start improving downstream from that
+longest task what's going to happen is longest task what's going to happen is longest task what's going to happen is
+all of these downstream areas are going all of these downstream areas are going all of these downstream areas are going
+to starve because the work in this one to starve because the work in this one to starve because the work in this one
+step that we haven't improved that's the step that we haven't improved that's the step that we haven't improved that's the
+longest step of the whole process cannot longest step of the whole process cannot longest step of the whole process cannot
+supply the work fast enough downstream supply the work fast enough downstream supply the work fast enough downstream
+so you always want to look at where the so you always want to look at where the so you always want to look at where the
+slowest part of your process is first slowest part of your process is first slowest part of your process is first
+so that you don't create a traffic jam so that you don't create a traffic jam so that you don't create a traffic jam
+or no traffic at all somewhere else or no traffic at all somewhere else or no traffic at all somewhere else
+that is extremely well said and i think that is extremely well said and i think that is extremely well said and i think
+you also summed up really why really you also summed up really why really you also summed up really why really
+well why would we've already said well why would we've already said well why would we've already said
+there's going to be a webinar coming up there's going to be a webinar coming up there's going to be a webinar coming up
+about prioritization and focusing on about prioritization and focusing on about prioritization and focusing on
+these because there's a whole science these because there's a whole science these because there's a whole science
+about a theory of constraints etc about a theory of constraints etc about a theory of constraints etc
+susanna at the risk of being a little susanna at the risk of being a little susanna at the risk of being a little
+flippant though now the real work begins flippant though now the real work begins flippant though now the real work begins
+right as we explore these barriers in right as we explore these barriers in right as we explore these barriers in
+our value stream our value stream our value stream
+at a high level how would you suggest at a high level how would you suggest at a high level how would you suggest
+addressing these items that we that we addressing these items that we that we addressing these items that we that we
+have now i identified so this will take have now i identified so this will take have now i identified so this will take
+us to our last step here us to our last step here us to our last step here
+once you've gotten to the root cause of once you've gotten to the root cause of once you've gotten to the root cause of
+your issues you're ready to chart your your issues you're ready to chart your your issues you're ready to chart your
+path forward essentially path forward essentially path forward essentially
+and that entails and that entails and that entails
+envisioning your future state and i envisioning your future state and i envisioning your future state and i
+think very imperatively should be think very imperatively should be think very imperatively should be
+mentioned here um setting measurable mentioned here um setting measurable mentioned here um setting measurable
+goals goals goals
+then prioritizing which areas to tackle then prioritizing which areas to tackle then prioritizing which areas to tackle
+first as matt was just describing kind first as matt was just describing kind first as matt was just describing kind
+of figuring out which areas won't flood of figuring out which areas won't flood of figuring out which areas won't flood
+or stop work within your system or stop work within your system or stop work within your system
+then then then
+it's it's it's
+developing a plan for those areas after developing a plan for those areas after developing a plan for those areas after
+you've dug in getting buy-in for that you've dug in getting buy-in for that you've dug in getting buy-in for that
+plan aligning on the goals plan aligning on the goals plan aligning on the goals
+making sure everybody's marching to the making sure everybody's marching to the making sure everybody's marching to the
+same tune and the approach for it that's same tune and the approach for it that's same tune and the approach for it that's
+developed in that plan and then developed in that plan and then developed in that plan and then
+implementing implementing implementing
+and i know we're going to go into this and i know we're going to go into this and i know we're going to go into this
+in the next webinar in the next webinar in the next webinar
+i'll also mention here that i think i'll also mention here that i think i'll also mention here that i think
+a step in implementation is continuing a step in implementation is continuing a step in implementation is continuing
+to measure to measure to measure
+as we've mentioned these maps do evolve as we've mentioned these maps do evolve as we've mentioned these maps do evolve
+over time and every time you make a over time and every time you make a over time and every time you make a
+change it'll adjust your map change it'll adjust your map change it'll adjust your map
+so so so
+continuing to keep an updated continuing to keep an updated continuing to keep an updated
+value stream map and then measure value stream map and then measure value stream map and then measure
+against the goals that you set for your against the goals that you set for your against the goals that you set for your
+changes is an important piece of this um changes is an important piece of this um changes is an important piece of this um
+i think that's that sums it up i think that's that sums it up i think that's that sums it up
+outstanding outstanding outstanding
+hey that that's a lot of information a hey that that's a lot of information a hey that that's a lot of information a
+ton about value stream mapping uh about ton about value stream mapping uh about ton about value stream mapping uh about
+how to identify these these wastes that how to identify these these wastes that how to identify these these wastes that
+we have as well as time we've got a lot we have as well as time we've got a lot we have as well as time we've got a lot
+of questions coming please keep those of questions coming please keep those of questions coming please keep those
+questions coming in as a matter of fact questions coming in as a matter of fact questions coming in as a matter of fact
+i'm going to i'm going to call an i'm going to i'm going to call an i'm going to i'm going to call an
+audible right here this is actually our audible right here this is actually our audible right here this is actually our
+our last slide that we have which is qa our last slide that we have which is qa our last slide that we have which is qa
+discussion but a lot of the questions discussion but a lot of the questions discussion but a lot of the questions
+that are coming in um i think actually that are coming in um i think actually that are coming in um i think actually
+for the benefit of the room this is the for the benefit of the room this is the for the benefit of the room this is the
+chart we i i just prefer to have on the chart we i i just prefer to have on the chart we i i just prefer to have on the
+on the screen uh because i think it on the screen uh because i think it on the screen uh because i think it
+allows us to refer to some of these allows us to refer to some of these allows us to refer to some of these
+questions that are coming in um and questions that are coming in um and questions that are coming in um and
+i i will mention um as as we've already i i will mention um as as we've already i i will mention um as as we've already
+said we're going to be talking about said we're going to be talking about said we're going to be talking about
+prioritization and facilitation more as prioritization and facilitation more as prioritization and facilitation more as
+we move forward we move forward we move forward
+but but but
+i'm sure our speakers will be glad to i'm sure our speakers will be glad to i'm sure our speakers will be glad to
+speak to those points as well so keep speak to those points as well so keep speak to those points as well so keep
+those q and a's coming in um and i'm those q and a's coming in um and i'm those q and a's coming in um and i'm
+going to start ripping down right going to start ripping down right going to start ripping down right
+through them right now i thought this through them right now i thought this through them right now i thought this
+question was an outstanding one does the question was an outstanding one does the question was an outstanding one does the
+math need to be created as a team effort math need to be created as a team effort math need to be created as a team effort
+or can it be created by a knowledge or can it be created by a knowledge or can it be created by a knowledge
+person and refine that by those that do person and refine that by those that do person and refine that by those that do
+it so so we we we've kind of uh set this it so so we we we've kind of uh set this it so so we we we've kind of uh set this
+up and almost made it seem like one up and almost made it seem like one up and almost made it seem like one
+person can go and down and tick the person can go and down and tick the person can go and down and tick the
+boxes but uh but matt you've done a ton boxes but uh but matt you've done a ton boxes but uh but matt you've done a ton
+of this um uh do you want to walk us of this um uh do you want to walk us of this um uh do you want to walk us
+through this one through this one through this one
+yeah sure so there's always a temptation yeah sure so there's always a temptation yeah sure so there's always a temptation
+to have really knowledgeable people to have really knowledgeable people to have really knowledgeable people
+um go through and make the map for um go through and make the map for um go through and make the map for
+everybody else to try to minimize how everybody else to try to minimize how everybody else to try to minimize how
+much disruption you're doing by going much disruption you're doing by going much disruption you're doing by going
+through the exercise through the exercise through the exercise
+what i've usually found is that there's what i've usually found is that there's what i've usually found is that there's
+drift in the system and so this comes drift in the system and so this comes drift in the system and so this comes
+back to the anchoring that we talked back to the anchoring that we talked back to the anchoring that we talked
+about before in the cognitive bias right about before in the cognitive bias right about before in the cognitive bias right
+is we assume that these are these things is we assume that these are these things is we assume that these are these things
+but unless we really go and check and but unless we really go and check and but unless we really go and check and
+really follow it through really follow it through really follow it through
+i have never had i have never had i have never had
+one time where we've gone through and one time where we've gone through and one time where we've gone through and
+said okay we think this is the map and said okay we think this is the map and said okay we think this is the map and
+what will either happen is we'll show it what will either happen is we'll show it what will either happen is we'll show it
+and everyone will say yep that looks and everyone will say yep that looks and everyone will say yep that looks
+good good good
+or or or
+we'll show it and everyone will be like we'll show it and everyone will be like we'll show it and everyone will be like
+well no that's not what happens at all well no that's not what happens at all well no that's not what happens at all
+that that is that was what we did two that that is that was what we did two that that is that was what we did two
+weeks ago weeks ago weeks ago
+so it's really really important to have so it's really really important to have so it's really really important to have
+the people that actually are doing the the people that actually are doing the the people that actually are doing the
+work at all of the stages as part of work at all of the stages as part of work at all of the stages as part of
+this process because they are the ones this process because they are the ones this process because they are the ones
+who are getting the live updates because who are getting the live updates because who are getting the live updates because
+they're the ones doing it they're the ones doing it they're the ones doing it
+the dynamite answers suzanne anything to the dynamite answers suzanne anything to the dynamite answers suzanne anything to
+add to that add to that add to that
+yeah i mean i'll just i'll just add my yeah i mean i'll just i'll just add my yeah i mean i'll just i'll just add my
+own experience as well what i've seen is own experience as well what i've seen is own experience as well what i've seen is
+actually actually actually
+um um um
+more often than not when you get folks more often than not when you get folks more often than not when you get folks
+in the room you see the reaction of wow in the room you see the reaction of wow in the room you see the reaction of wow
+i didn't know you guys did all of that i didn't know you guys did all of that i didn't know you guys did all of that
+before it got to me um you know i didn't before it got to me um you know i didn't before it got to me um you know i didn't
+know that it was entered into the sales know that it was entered into the sales know that it was entered into the sales
+system and then run to our billing and system and then run to our billing and system and then run to our billing and
+then created into an order you know then created into an order you know then created into an order you know
+all of these little steps that the all of these little steps that the all of these little steps that the
+different departments are doing in silos different departments are doing in silos different departments are doing in silos
+get exposed um get exposed um get exposed um
+and and and
+i think that becomes an aha for i think that becomes an aha for i think that becomes an aha for
+everybody and it's really powerful when everybody and it's really powerful when everybody and it's really powerful when
+the organization understands the organization understands the organization understands
+how something moves all the way through how something moves all the way through how something moves all the way through
+that's what sets you up to truly that's what sets you up to truly that's what sets you up to truly
+evaluate evaluate evaluate
+outstanding uh outstanding uh outstanding uh
+there's a question which um there's a question which um there's a question which um
+you know we we we definitely made it you know we we we definitely made it you know we we we definitely made it
+made an assumption with some terms here made an assumption with some terms here made an assumption with some terms here
+um we we talked about the idea of um we we talked about the idea of um we we talked about the idea of
+imbalances when we look at this slide imbalances when we look at this slide imbalances when we look at this slide
+susannah susannah susannah
+define imbalance as we're speaking about define imbalance as we're speaking about define imbalance as we're speaking about
+it here it here it here
+sure i might not have been real sure i might not have been real sure i might not have been real
+articulate here so a good example of articulate here so a good example of articulate here so a good example of
+imbalance um imbalance um imbalance um
+is that last step that we're pointing at is that last step that we're pointing at is that last step that we're pointing at
+question imbalances so you have a very question imbalances so you have a very question imbalances so you have a very
+very long wait time for a very short very long wait time for a very short very long wait time for a very short
+amount of work time so we have this one amount of work time so we have this one amount of work time so we have this one
+listed under sales enablement and this listed under sales enablement and this listed under sales enablement and this
+might be might be might be
+for some reason or another maybe it's for some reason or another maybe it's for some reason or another maybe it's
+because the sales team doesn't have time because the sales team doesn't have time because the sales team doesn't have time
+they're busy taking orders or maybe it's they're busy taking orders or maybe it's they're busy taking orders or maybe it's
+because i mean this is obviously a because i mean this is obviously a because i mean this is obviously a
+theoretical example maybe it's because theoretical example maybe it's because theoretical example maybe it's because
+um they're only getting together um they're only getting together um they're only getting together
+quarterly even though things are being quarterly even though things are being quarterly even though things are being
+released released released
+bi-weekly or month monthly and um bi-weekly or month monthly and um bi-weekly or month monthly and um
+so the time between so the time between so the time between
+everything else being ready and sale everything else being ready and sale everything else being ready and sale
+being sales being able to sell it is being sales being able to sell it is being sales being able to sell it is
+imbalanced here um imbalanced here um imbalanced here um
+i think that answers the question when i think that answers the question when i think that answers the question when
+you have very high weight and low work you have very high weight and low work you have very high weight and low work
+that that's what we would call an that that's what we would call an that that's what we would call an
+imbalance speak to us about the inverse imbalance speak to us about the inverse imbalance speak to us about the inverse
+um what's an efficiency um what's an efficiency um what's an efficiency
+yep so uh i think we're pointing at one yep so uh i think we're pointing at one yep so uh i think we're pointing at one
+here when the work time is high and i here when the work time is high and i here when the work time is high and i
+think you actually see this a lot think you actually see this a lot think you actually see this a lot
+um um um
+when when when
+in the in the part of your process that in the in the part of your process that in the in the part of your process that
+is purely using agile so i think we've is purely using agile so i think we've is purely using agile so i think we've
+said in a couple of our different said in a couple of our different said in a couple of our different
+webinars it's always the inputs and webinars it's always the inputs and webinars it's always the inputs and
+outputs that can can bog it down when outputs that can can bog it down when outputs that can can bog it down when
+your whole organization is not rowing in your whole organization is not rowing in your whole organization is not rowing in
+exactly the same way exactly the same way exactly the same way
+the efficiency is when it doesn't take a the efficiency is when it doesn't take a the efficiency is when it doesn't take a
+long time to get into long time to get into long time to get into
+into a work state but the work takes a into a work state but the work takes a into a work state but the work takes a
+long time that's an efficiency long time that's an efficiency long time that's an efficiency
+not necessarily the work takes a long not necessarily the work takes a long not necessarily the work takes a long
+time but that time but that time but that
+the work takes significantly longer than the work takes significantly longer than the work takes significantly longer than
+the weight that's a sign of an efficient the weight that's a sign of an efficient the weight that's a sign of an efficient
+team and what we've seen team and what we've seen team and what we've seen
+oftentimes is that efficiency is oftentimes is that efficiency is oftentimes is that efficiency is
+actually when the devs are doing the actually when the devs are doing the actually when the devs are doing the
+work um work um work um
+not so much when the work is queuing up not so much when the work is queuing up not so much when the work is queuing up
+to go to the development teams or when to go to the development teams or when to go to the development teams or when
+it's sort of out of development ready it's sort of out of development ready it's sort of out of development ready
+for a customer's hands for a customer's hands for a customer's hands
+outstanding great question here from outstanding great question here from outstanding great question here from
+from jim and and jim the first thing i from jim and and jim the first thing i from jim and and jim the first thing i
+would say is i don't think you're alone would say is i don't think you're alone would say is i don't think you're alone
+and matt matt can speak to this jim says and matt matt can speak to this jim says and matt matt can speak to this jim says
+my value stream maps have almost always my value stream maps have almost always my value stream maps have almost always
+highlighted the work intake portion is highlighted the work intake portion is highlighted the work intake portion is
+having the most waste um any any tips on having the most waste um any any tips on having the most waste um any any tips on
+what to tackle first in this intake what to tackle first in this intake what to tackle first in this intake
+portfolio and and how to tackle these um portfolio and and how to tackle these um portfolio and and how to tackle these um
+typically involves talking to decision typically involves talking to decision typically involves talking to decision
+makers having some difficult makers having some difficult makers having some difficult
+conversations um yeah i i guess at the conversations um yeah i i guess at the conversations um yeah i i guess at the
+beginning of the value stream it's a lot beginning of the value stream it's a lot beginning of the value stream it's a lot
+of work who want who wants to fix jim yes so yes so
+um um um
+i i also i i also i i also
+seen that i mean you can have multiple seen that i mean you can have multiple seen that i mean you can have multiple
+stages um before the team gets their stages um before the team gets their stages um before the team gets their
+hands on it right you can have an hands on it right you can have an hands on it right you can have an
+architectural approval board you can architectural approval board you can architectural approval board you can
+have a portfolio have a portfolio have a portfolio
+uh process in front of it there's a lot uh process in front of it there's a lot uh process in front of it there's a lot
+of things that that can take place there of things that that can take place there of things that that can take place there
+um and the um and the um and the
+the tips that i have is um usually the tips that i have is um usually the tips that i have is um usually
+when when when
+the entire business is working on a the entire business is working on a the entire business is working on a
+larger cadence than the team is working larger cadence than the team is working larger cadence than the team is working
+on right these long up front markers in on right these long up front markers in on right these long up front markers in
+the portfolio area and in the intake the portfolio area and in the intake the portfolio area and in the intake
+area are because the bets are so big area are because the bets are so big area are because the bets are so big
+that everybody has to make sure they're that everybody has to make sure they're that everybody has to make sure they're
+100 correct 100 correct 100 correct
+before they approve them for the teams before they approve them for the teams before they approve them for the teams
+to work on but if you think about that to work on but if you think about that to work on but if you think about that
+that's an anti-pattern right and the that's an anti-pattern right and the that's an anti-pattern right and the
+whole idea here is that if we're whole idea here is that if we're whole idea here is that if we're
+agile we're making small bets very agile we're making small bets very agile we're making small bets very
+frequently as opposed to one big bet and frequently as opposed to one big bet and frequently as opposed to one big bet and
+then we release it to the team and then then we release it to the team and then then we release it to the team and then
+ship it ship it ship it
+right so right so right so
+some of the things that can help there some of the things that can help there some of the things that can help there
+is if you have one value stream that's is if you have one value stream that's is if you have one value stream that's
+releasing all the work and you have like releasing all the work and you have like releasing all the work and you have like
+one project management approval board one project management approval board one project management approval board
+and it's one queue and it's one queue and it's one queue
+then you have a bunch of different then you have a bunch of different then you have a bunch of different
+products products products
+is you actually split that value stream is you actually split that value stream is you actually split that value stream
+into three because it splits into three into three because it splits into three into three because it splits into three
+downstream with the development teams downstream with the development teams downstream with the development teams
+anyways most likely anyways most likely anyways most likely
+but and i'm using three as an example but and i'm using three as an example but and i'm using three as an example
+here but really what you do is you break here but really what you do is you break here but really what you do is you break
+the value streams and then those value the value streams and then those value the value streams and then those value
+streams own every piece of the business streams own every piece of the business streams own every piece of the business
+that they need to in order to get their that they need to in order to get their that they need to in order to get their
+work done so they don't have to cross work done so they don't have to cross work done so they don't have to cross
+communicate and that will break communicate and that will break communicate and that will break
+the queues and the bets and all the the queues and the bets and all the the queues and the bets and all the
+decision making decision making decision making
+into smaller packages because this into smaller packages because this into smaller packages because this
+product is different than this product product is different than this product product is different than this product
+is different than this product and that is different than this product and that is different than this product and that
+allows them all to react to the market allows them all to react to the market allows them all to react to the market
+faster faster faster
+great answer great answer thank you um great answer great answer thank you um great answer great answer thank you um
+great question i'm actually going to go great question i'm actually going to go great question i'm actually going to go
+back to this slide right here um so we back to this slide right here um so we back to this slide right here um so we
+so we've got the we've got the so we've got the we've got the so we've got the we've got the
+the time chart up here minimum average the time chart up here minimum average the time chart up here minimum average
+maximum that sort of thing um maximum that sort of thing um maximum that sort of thing um
+walk us through what walking the work walk us through what walking the work walk us through what walking the work
+looks like who does that how is it done looks like who does that how is it done looks like who does that how is it done
+is is it just anecdotal are you actually is is it just anecdotal are you actually is is it just anecdotal are you actually
+observing the person just yeah at a high observing the person just yeah at a high observing the person just yeah at a high
+level level level
+walk us through what that looks like walk us through what that looks like walk us through what that looks like
+yeah sure so yeah sure so yeah sure so
+um um um
+there's a couple of different ways that there's a couple of different ways that there's a couple of different ways that
+you can capture this information when you can capture this information when you can capture this information when
+you first get this concept introduced you first get this concept introduced you first get this concept introduced
+and start working on a lot of it's going and start working on a lot of it's going and start working on a lot of it's going
+to be anecdotal which is why it's so to be anecdotal which is why it's so to be anecdotal which is why it's so
+important to have the people that important to have the people that important to have the people that
+actually do the work right there with actually do the work right there with actually do the work right there with
+you you you
+um um um
+if you have other tools in your value if you have other tools in your value if you have other tools in your value
+stream somewhere like jira or stream somewhere like jira or stream somewhere like jira or
+um any of the you know azure devops any um any of the you know azure devops any um any of the you know azure devops any
+of those those things have the ability of those those things have the ability of those those things have the ability
+to measure cycle time which will give to measure cycle time which will give to measure cycle time which will give
+you a piece of you a piece of you a piece of
+the time spent for that piece of the the time spent for that piece of the the time spent for that piece of the
+value stream right now um one of the value stream right now um one of the value stream right now um one of the
+things that i've done to help measure things that i've done to help measure things that i've done to help measure
+and to help understand where things are and to help understand where things are and to help understand where things are
+happening is as a this is this is an happening is as a this is this is an happening is as a this is this is an
+optional thing you can do with optional thing you can do with optional thing you can do with
+evaluation map you do not need to do evaluation map you do not need to do evaluation map you do not need to do
+this and i do not recommend this for this and i do not recommend this for this and i do not recommend this for
+your first time doing it your first time doing it your first time doing it
+is putting is putting is putting
+which tools are used in the stream where which tools are used in the stream where which tools are used in the stream where
+so that you can see the tool so that you can see the tool so that you can see the tool
+systems overlapping that also can start systems overlapping that also can start systems overlapping that also can start
+to inform where to go get the to inform where to go get the to inform where to go get the
+information you need information you need information you need
+if the value stream has been scaled down if the value stream has been scaled down if the value stream has been scaled down
+enough enough enough
+then it's usually contained within one then it's usually contained within one then it's usually contained within one
+tool which means that the value stream tool which means that the value stream tool which means that the value stream
+can actually be automated a good example can actually be automated a good example can actually be automated a good example
+of that would be a jira board with all of that would be a jira board with all of that would be a jira board with all
+of the columns for all of the work all of the columns for all of the work all of the columns for all of the work all
+of it of it of it
+all the way through the business all the way through the business all the way through the business
+in one zero board and then you can see in one zero board and then you can see in one zero board and then you can see
+each column and how long each column each column and how long each column each column and how long each column
+takes and then you can use cumulative takes and then you can use cumulative takes and then you can use cumulative
+flow diagrams or something like that flow diagrams or something like that flow diagrams or something like that
+awesome what wonderful awesome what wonderful awesome what wonderful
+one of the um i i always love it when a one of the um i i always love it when a one of the um i i always love it when a
+question comes in from the cutting room question comes in from the cutting room question comes in from the cutting room
+floor um one of the things that the team floor um one of the things that the team floor um one of the things that the team
+talked about was some of the best talked about was some of the best talked about was some of the best
+practices some of the metrics that are practices some of the metrics that are practices some of the metrics that are
+out there and uh uh out there and uh uh out there and uh uh
+matt loves to quote these but then he matt loves to quote these but then he matt loves to quote these but then he
+always says don't hold me that exact always says don't hold me that exact always says don't hold me that exact
+number so i always know that his numbers number so i always know that his numbers number so i always know that his numbers
+are always directionally accurate um are always directionally accurate um are always directionally accurate um
+nothing more i pulled this chart back up nothing more i pulled this chart back up nothing more i pulled this chart back up
+here what what are some of those those here what what are some of those those here what what are some of those those
+metrics that sometimes organizations metrics that sometimes organizations metrics that sometimes organizations
+that are really good about doing the that are really good about doing the that are really good about doing the
+math are looking for here matt math are looking for here matt math are looking for here matt
+okay so um when you're looking at the okay so um when you're looking at the okay so um when you're looking at the
+performance of a software organization performance of a software organization performance of a software organization
+there are four key lagging indicators there are four key lagging indicators there are four key lagging indicators
+that you can use right so there's your that you can use right so there's your that you can use right so there's your
+lead time lead time lead time
+right which is the time it takes to go right which is the time it takes to go right which is the time it takes to go
+from the start of your process to the from the start of your process to the from the start of your process to the
+interview process start to finish how interview process start to finish how interview process start to finish how
+much time does it actually take and much time does it actually take and much time does it actually take and
+that's your work time plus your wait that's your work time plus your wait that's your work time plus your wait
+time summed together of all your steps time summed together of all your steps time summed together of all your steps
+right that is how long it takes right that is how long it takes right that is how long it takes
+um um um
+there is your deployment frequency there is your deployment frequency there is your deployment frequency
+how long do we actually ship things to how long do we actually ship things to how long do we actually ship things to
+our customer how often i'm sorry how our customer how often i'm sorry how our customer how often i'm sorry how
+often do we ship things to our customers often do we ship things to our customers often do we ship things to our customers
+um there's our mean time to recover um there's our mean time to recover um there's our mean time to recover
+which is how long which is how long which is how long
+does it take from when we've detected does it take from when we've detected does it take from when we've detected
+that something's wrong in production that something's wrong in production that something's wrong in production
+does it take for us to fix it what's our does it take for us to fix it what's our does it take for us to fix it what's our
+mean time there and then the the mean time there and then the the mean time there and then the the
+last one is last one is last one is
+uh our uh uh correct and accurate right uh our uh uh correct and accurate right uh our uh uh correct and accurate right
+which is how often do we deploy which is how often do we deploy which is how often do we deploy
+what percentage chance is it that what percentage chance is it that what percentage chance is it that
+there's going to be a defect right um a couple of other right um a couple of other
+numbers um one that's easily once you numbers um one that's easily once you numbers um one that's easily once you
+have your work time and your wait time have your work time and your wait time have your work time and your wait time
+for all of your steps and just small for all of your steps and just small for all of your steps and just small
+those up you can also take your total those up you can also take your total those up you can also take your total
+work time work time work time
+divided by your total time and that divided by your total time and that divided by your total time and that
+gives you your process efficiency gives you your process efficiency gives you your process efficiency
+percent percent percent
+and and and
+yeah go ahead yeah go ahead yeah go ahead
+you've spoken about this before that you've spoken about this before that you've spoken about this before that
+that that project efficiency percent that that project efficiency percent that that project efficiency percent
+seems super seems super seems super
+useful and super valid um are there some useful and super valid um are there some useful and super valid um are there some
+benchmarks that that high performing benchmarks that that high performing benchmarks that that high performing
+organizations um uh get get get up to organizations um uh get get get up to organizations um uh get get get up to
+uh yeah so uh yeah so uh yeah so
+with lean organizations you were with lean organizations you were with lean organizations you were
+typically running in the 10 to 15 typically running in the 10 to 15 typically running in the 10 to 15
+percent range percent range percent range
+okay so that's okay so that's okay so that's
+that formula again and then and take us that formula again and then and take us that formula again and then and take us
+to the result to the result to the result
+sure sure so let's look at the diagram sure sure so let's look at the diagram sure sure so let's look at the diagram
+that we have in front of us here so that we have in front of us here so that we have in front of us here so
+right right we've got work time here and right right we've got work time here and right right we've got work time here and
+we don't have numbers here but what we we don't have numbers here but what we we don't have numbers here but what we
+would do is sum each of these steps now would do is sum each of these steps now would do is sum each of these steps now
+the total time for each step is the work the total time for each step is the work the total time for each step is the work
+time plus the wait time right the blue time plus the wait time right the blue time plus the wait time right the blue
+plus the green plus the green plus the green
+so that's going to give us some numbers so that's going to give us some numbers so that's going to give us some numbers
+on the bottom right so we'll see like 10 on the bottom right so we'll see like 10 on the bottom right so we'll see like 10
+10 10 i'm just using 10 because it's 10 10 i'm just using 10 because it's 10 10 i'm just using 10 because it's
+easy to add up at the end right and we easy to add up at the end right and we easy to add up at the end right and we
+go all the way through um go all the way through um go all the way through um
+and then if we add all of those together and then if we add all of those together and then if we add all of those together
+that's our process total time that's our process total time that's our process total time
+right now if we take just to work time right now if we take just to work time right now if we take just to work time
+just the blue segments here just the blue segments here just the blue segments here
+add all of those up across the steps add all of those up across the steps add all of those up across the steps
+that gives us our total work time how that gives us our total work time how that gives us our total work time how
+much time measured in hours are we much time measured in hours are we much time measured in hours are we
+actually actually actually
+working on value add to our customers working on value add to our customers working on value add to our customers
+right now right now right now
+you can put that into a fraction and you can put that into a fraction and you can put that into a fraction and
+divide it so that you have your work divide it so that you have your work divide it so that you have your work
+time total time total time total
+over your over your over your
+total time total time total time
+and that gives you the fraction of time and that gives you the fraction of time and that gives you the fraction of time
+that people are spending that people are spending that people are spending
+on value-added work as opposed to on value-added work as opposed to on value-added work as opposed to
+non-invaluable non-invaluable non-invaluable
+and and 10 to 15 and and 10 to 15 and and 10 to 15
+is is is
+10 to 15 is pretty good you do not want 10 to 15 is pretty good you do not want 10 to 15 is pretty good you do not want
+to fall below 10 if you are falling to fall below 10 if you are falling to fall below 10 if you are falling
+below 10 that means that for every below 10 that means that for every below 10 that means that for every
+one hour one hour one hour
+that you were spending on value-add you that you were spending on value-add you that you were spending on value-add you
+were spending another nine on non-value were spending another nine on non-value were spending another nine on non-value
+ad work ad work ad work
+which doesn't sound very uh appealing uh which doesn't sound very uh appealing uh which doesn't sound very uh appealing uh
+we're at the point now i'm going to give we're at the point now i'm going to give we're at the point now i'm going to give
+our attendees one more opportunity to our attendees one more opportunity to our attendees one more opportunity to
+please send in any other questions you please send in any other questions you please send in any other questions you
+have while they do that i i do want to have while they do that i i do want to have while they do that i i do want to
+let you know um this team um let you know um this team um let you know um this team um
+you know we did everything we could to you know we did everything we could to you know we did everything we could to
+put value stream mapping within one hour put value stream mapping within one hour put value stream mapping within one hour
+that that was optimistic and so we've that that was optimistic and so we've that that was optimistic and so we've
+talked about the fact that in follow-up talked about the fact that in follow-up talked about the fact that in follow-up
+programs we're going to do uh about programs we're going to do uh about programs we're going to do uh about
+prioritization and also about prioritization and also about prioritization and also about
+facilitation facilitation facilitation
+susanna i i want to give this question susanna i i want to give this question susanna i i want to give this question
+to you as it relates to facilitation um to you as it relates to facilitation um to you as it relates to facilitation um
+you very you very much you know said you very you very much you know said you very you very much you know said
+that's a big deal you're you're asking a that's a big deal you're you're asking a that's a big deal you're you're asking a
+lot of information and how you ask it lot of information and how you ask it lot of information and how you ask it
+and who asks it and who asks it and who asks it
+it it's a process in and of itself um as it it's a process in and of itself um as it it's a process in and of itself um as
+we begin to wrap up things here what can we begin to wrap up things here what can we begin to wrap up things here what can
+you tell us about some of the things you tell us about some of the things you tell us about some of the things
+that you think of as it relates to that you think of as it relates to that you think of as it relates to
+exactly facilitating one of these exactly facilitating one of these exactly facilitating one of these
+because there's there's doing a value because there's there's doing a value because there's there's doing a value
+stream which we've identified but it's stream which we've identified but it's stream which we've identified but it's
+it's the soft skills the how you do it it's the soft skills the how you do it it's the soft skills the how you do it
+can you answer that one can you answer that one can you answer that one
+sure um sure um sure um
+i can answer it from the perspective of i can answer it from the perspective of i can answer it from the perspective of
+how i've experienced it working before how i've experienced it working before how i've experienced it working before
+and uh we've mentioned a couple of these and uh we've mentioned a couple of these and uh we've mentioned a couple of these
+components but when you put it all components but when you put it all components but when you put it all
+together it looks a little something together it looks a little something together it looks a little something
+like this like this like this
+first first first
+um get the people doing the work into a um get the people doing the work into a um get the people doing the work into a
+room together room together room together
+and then and then and then
+set set your contacts so we are talking set set your contacts so we are talking set set your contacts so we are talking
+about from when work about from when work about from when work
+comes in from a customer in our example comes in from a customer in our example comes in from a customer in our example
+it's a it's a it's a
+issue reported by a customer that they issue reported by a customer that they issue reported by a customer that they
+want fixed but that could be anything it want fixed but that could be anything it want fixed but that could be anything it
+could be the market needs this so it's could be the market needs this so it's could be the market needs this so it's
+going through p l goal setting etcetera going through p l goal setting etcetera going through p l goal setting etcetera
+how whatever your inputs are to the how whatever your inputs are to the how whatever your inputs are to the
+process you set your start and your end process you set your start and your end process you set your start and your end
+and with folks in a room and it does and with folks in a room and it does and with folks in a room and it does
+take some work shopping take some work shopping take some work shopping
+um ask okay what's next and you might um ask okay what's next and you might um ask okay what's next and you might
+hear somebody say well it goes into x hear somebody say well it goes into x hear somebody say well it goes into x
+system um so you take that right on a system um so you take that right on a system um so you take that right on a
+sticky put it on the board okay sticky put it on the board okay sticky put it on the board okay
+what's next so you just basically walk what's next so you just basically walk what's next so you just basically walk
+the work the work the work
+through all of the steps and that's when through all of the steps and that's when through all of the steps and that's when
+you get the gonna have the dialogue and you get the gonna have the dialogue and you get the gonna have the dialogue and
+the benefit of having more than one the benefit of having more than one the benefit of having more than one
+person in the room they'll say no no person in the room they'll say no no person in the room they'll say no no
+before it gets to gen and accounting it before it gets to gen and accounting it before it gets to gen and accounting it
+goes through you know sheila and order goes through you know sheila and order goes through you know sheila and order
+management or whatever i'm just making management or whatever i'm just making management or whatever i'm just making
+this up um this up um this up um
+and it's out of that dialogue you glean and it's out of that dialogue you glean and it's out of that dialogue you glean
+those steps and um so another point i those steps and um so another point i those steps and um so another point i
+would say is don't try and build it would say is don't try and build it would say is don't try and build it
+into a system as you're standing there into a system as you're standing there into a system as you're standing there
+don't waste time on tooling up front don't waste time on tooling up front don't waste time on tooling up front
+capture the items i literally use sticky capture the items i literally use sticky capture the items i literally use sticky
+notes and a board put it up there put it notes and a board put it up there put it notes and a board put it up there put it
+up there move it around um oftentimes up there move it around um oftentimes up there move it around um oftentimes
+you'll it'll split there'll be parallel you'll it'll split there'll be parallel you'll it'll split there'll be parallel
+work streams but just keep asking okay work streams but just keep asking okay work streams but just keep asking okay
+what next and what next and what next and
+one of the earliest um one of the one of the earliest um one of the one of the earliest um one of the
+earlier rules that matt talked about was earlier rules that matt talked about was earlier rules that matt talked about was
+um um um
+the the the
+sometimes or the it depends um drill sometimes or the it depends um drill sometimes or the it depends um drill
+into those it depends um what what does into those it depends um what what does into those it depends um what what does
+it depend on are there two separate it depend on are there two separate it depend on are there two separate
+streams something can go on um does it streams something can go on um does it streams something can go on um does it
+depend on what system does it depend on depend on what system does it depend on depend on what system does it depend on
+how it came in just keep asking the how it came in just keep asking the how it came in just keep asking the
+questions to pull out questions to pull out questions to pull out
+the steps the distinct steps that the the steps the distinct steps that the the steps the distinct steps that the
+work goes through work goes through work goes through
+um that's how you flesh it out that's um that's how you flesh it out that's um that's how you flesh it out that's
+how you facilitate it another tip i how you facilitate it another tip i how you facilitate it another tip i
+would have just to finish that thought would have just to finish that thought would have just to finish that thought
+with is with is with is
+don't try and get all the information at don't try and get all the information at don't try and get all the information at
+once start with your steps once start with your steps once start with your steps
+then start with your wait times then start with your wait times then start with your wait times
+how long before it gets to the next you how long before it gets to the next you how long before it gets to the next you
+know then talk about failure don't try know then talk about failure don't try know then talk about failure don't try
+and capture all of that in the same and capture all of that in the same and capture all of that in the same
+conversation it's overwhelming and conversation it's overwhelming and conversation it's overwhelming and
+you'll go down a rabbit hole first just you'll go down a rabbit hole first just you'll go down a rabbit hole first just
+map out the steps kind of like we did map out the steps kind of like we did map out the steps kind of like we did
+then then then
+iterate through it iterate through it iterate through it
+outstanding outstanding um two final outstanding outstanding um two final outstanding outstanding um two final
+questions here and then then we'll wrap questions here and then then we'll wrap questions here and then then we'll wrap
+things up matt i know you're a big fan things up matt i know you're a big fan things up matt i know you're a big fan
+and you and you always say when we do and you and you always say when we do and you and you always say when we do
+these let's make sure we're dialed in on these let's make sure we're dialed in on these let's make sure we're dialed in on
+language so clarification question um language so clarification question um language so clarification question um
+clarify any difference that there might clarify any difference that there might clarify any difference that there might
+be you did use the word lead time and be you did use the word lead time and be you did use the word lead time and
+we've been using the word work time we've been using the word work time we've been using the word work time
+is there a difference in that context or is there a difference in that context or is there a difference in that context or
+how do you think about it yes so uh work how do you think about it yes so uh work how do you think about it yes so uh work
+time is a component of lead time lead time is a component of lead time lead time is a component of lead time lead
+time is your time is your time is your
+is the time it takes from as a customer is the time it takes from as a customer is the time it takes from as a customer
+i say hey i would like this and you say i say hey i would like this and you say i say hey i would like this and you say
+okay we'll get right to it and the time okay we'll get right to it and the time okay we'll get right to it and the time
+that they say hey it's ready here you go that they say hey it's ready here you go that they say hey it's ready here you go
+right it's it's literally the the very right it's it's literally the the very right it's it's literally the the very
+beginning to the very end how much time beginning to the very end how much time beginning to the very end how much time
+elapsed that's lead time elapsed that's lead time elapsed that's lead time
+work time is something that we're work time is something that we're work time is something that we're
+capturing in each step discretely and capturing in each step discretely and capturing in each step discretely and
+work time is a component that when you work time is a component that when you work time is a component that when you
+sum up sum up sum up
+adds to the sum that becomes lead time adds to the sum that becomes lead time adds to the sum that becomes lead time
+wonderful wonderful and um uh jim asked wonderful wonderful and um uh jim asked wonderful wonderful and um uh jim asked
+us one more here um how long would you us one more here um how long would you us one more here um how long would you
+say your typical single product value say your typical single product value say your typical single product value
+stream session normally takes um i'm stream session normally takes um i'm stream session normally takes um i'm
+tempted to say it depends but in in the tempted to say it depends but in in the tempted to say it depends but in in the
+spirit of today's program i won't do spirit of today's program i won't do spirit of today's program i won't do
+that so uh so uh either matt or susannah that so uh so uh either matt or susannah that so uh so uh either matt or susannah
+can you just talk to me about how you can you just talk to me about how you can you just talk to me about how you
+tend to schedule and execute on these so tend to schedule and execute on these so tend to schedule and execute on these so
+it does depend that's a really good it does depend that's a really good it does depend that's a really good
+point um i would point um i would point um i would
+it's very hard to say it's very hard to say it's very hard to say
+how long it takes i'll just say it how long it takes i'll just say it how long it takes i'll just say it
+shouldn't take longer than two hours at shouldn't take longer than two hours at shouldn't take longer than two hours at
+a time because people will burn out so a time because people will burn out so a time because people will burn out so
+what you don't want is people burning what you don't want is people burning what you don't want is people burning
+out and not paying attention because it out and not paying attention because it out and not paying attention because it
+is the detail you're going after so is the detail you're going after so is the detail you're going after so
+a series of two hour sessions is a series of two hour sessions is a series of two hour sessions is
+generally how i approach it you need generally how i approach it you need generally how i approach it you need
+enough time to dig in enough time to dig in enough time to dig in
+get a little lost and come back at times get a little lost and come back at times get a little lost and come back at times
+but not so much time that it's grueling but not so much time that it's grueling but not so much time that it's grueling
+and people naturally start zoning out and people naturally start zoning out and people naturally start zoning out
+typically it's been a series of typically it's been a series of typically it's been a series of
+three to five i'll say um two hour three to five i'll say um two hour three to five i'll say um two hour
+sessions to go from sessions to go from sessions to go from
+okay where are we starting and where are okay where are we starting and where are okay where are we starting and where are
+we ending and setting that context to we ending and setting that context to we ending and setting that context to
+having the data and pull it back and in having the data and pull it back and in having the data and pull it back and in
+between those sessions you can formalize between those sessions you can formalize between those sessions you can formalize
+it and put it back in front of folks and it and put it back in front of folks and it and put it back in front of folks and
+then flush it out again and then then flush it out again and then then flush it out again and then
+formalize it put it back in front of formalize it put it back in front of formalize it put it back in front of
+folks flesh it out again again it's folks flesh it out again again it's folks flesh it out again again it's
+iterative iterative iterative
+outstanding um i said that was our last outstanding um i said that was our last outstanding um i said that was our last
+question but i lied because dawn dropped question but i lied because dawn dropped question but i lied because dawn dropped
+fire here at the end um so i i want to i fire here at the end um so i i want to i fire here at the end um so i i want to i
+want to take this one because i love want to take this one because i love want to take this one because i love
+talking about tools talking about tools talking about tools
+what tool do you guys use to capture um what tool do you guys use to capture um what tool do you guys use to capture um
+the steps in dialogue during a virtual the steps in dialogue during a virtual the steps in dialogue during a virtual
+facilitation session that's a great facilitation session that's a great facilitation session that's a great
+question if you're going to be asking question if you're going to be asking question if you're going to be asking
+for all these things for all these things for all these things
+matt how do you how do you like to grab matt how do you how do you like to grab matt how do you how do you like to grab
+data data data
+okay so i use two things um i use okay so i use two things um i use okay so i use two things um i use
+virtual sticky notes uh since we're all virtual sticky notes uh since we're all virtual sticky notes uh since we're all
+remote um or if you're in person just remote um or if you're in person just remote um or if you're in person just
+regular sticky notes right because um regular sticky notes right because um regular sticky notes right because um
+again um reality needs to supersede again um reality needs to supersede again um reality needs to supersede
+rules and if you're using a certain rules and if you're using a certain rules and if you're using a certain
+tools they'll try to force a certain tools they'll try to force a certain tools they'll try to force a certain
+way to you and you gotta you gotta catch way to you and you gotta you gotta catch way to you and you gotta you gotta catch
+reality so anything like um mural or reality so anything like um mural or reality so anything like um mural or
+miro or anything that allows you to do miro or anything that allows you to do miro or anything that allows you to do
+virtual sticky notes um for the visual virtual sticky notes um for the visual virtual sticky notes um for the visual
+um for the data uh i use excel to um for the data uh i use excel to um for the data uh i use excel to
+capture like the min max and average min capture like the min max and average min capture like the min max and average min
+max average and that was what allows i max average and that was what allows i max average and that was what allows i
+mean um i'm able to generate that stack mean um i'm able to generate that stack mean um i'm able to generate that stack
+bar chart and actually just copy the bar chart and actually just copy the bar chart and actually just copy the
+image into the the virtual sticky notes image into the the virtual sticky notes image into the the virtual sticky notes
+and then stretch the image and then you and then stretch the image and then you and then stretch the image and then you
+can actually see the bars line up really can actually see the bars line up really can actually see the bars line up really
+easily easily easily
+outstanding suzanne i think that nope outstanding suzanne i think that nope outstanding suzanne i think that nope
+that's what i would use too i i that's what i would use too i i that's what i would use too i i
+occasionally have tried using um occasionally have tried using um occasionally have tried using um
+lucidcharts which is just an online lucidcharts which is just an online lucidcharts which is just an online
+process mapping tool it's really easy process mapping tool it's really easy process mapping tool it's really easy
+though to get lost and like kind of though to get lost and like kind of though to get lost and like kind of
+dinking around with keeping things dinking around with keeping things dinking around with keeping things
+straight so straight so straight so
+often times we'll start in excel and often times we'll start in excel and often times we'll start in excel and
+just capture boom boom boom these are just capture boom boom boom these are just capture boom boom boom these are
+the steps um and then next round we'll the steps um and then next round we'll the steps um and then next round we'll
+visualize it visualize it visualize it
+virtual sticky notes work very well virtual sticky notes work very well virtual sticky notes work very well
+and you know anything where you can and you know anything where you can and you know anything where you can
+quickly capture it not worry about quickly capture it not worry about quickly capture it not worry about
+formatting and just move stuff around formatting and just move stuff around formatting and just move stuff around
+on the fly that's what you're looking on the fly that's what you're looking on the fly that's what you're looking
+for for for
+to facilitate a session to facilitate a session to facilitate a session
+outstanding outstanding outstanding
+matt and susannah we we knew this was matt and susannah we we knew this was matt and susannah we we knew this was
+going to be a big one and it was thank going to be a big one and it was thank going to be a big one and it was thank
+you so much for for joining us on the you so much for for joining us on the you so much for for joining us on the
+program today really really appreciate program today really really appreciate program today really really appreciate
+it for all of you on the call um there's it for all of you on the call um there's it for all of you on the call um there's
+going to be a survey when the webinar going to be a survey when the webinar going to be a survey when the webinar
+ends please fill that out it really ends please fill that out it really ends please fill that out it really
+helps this team decide what value to helps this team decide what value to helps this team decide what value to
+bring you um in in further programs we bring you um in in further programs we bring you um in in further programs we
+love the the time that you've spent with love the the time that you've spent with love the the time that you've spent with
+us all today yes you you will get the us all today yes you you will get the us all today yes you you will get the
+slides you will get the recording and slides you will get the recording and slides you will get the recording and
+yes we'll give you a spreadsheet tool as yes we'll give you a spreadsheet tool as yes we'll give you a spreadsheet tool as
+well that the team uses to actually well that the team uses to actually well that the team uses to actually
+collect this data for everyone at collect this data for everyone at collect this data for everyone at
+assemble my name is marcus scrim have a assemble my name is marcus scrim have a assemble my name is marcus scrim have a
+wonderful rest of your day and a wonderful rest of your day and a wonderful rest of your day and a
+wonderful rest of your week thank you so wonderful rest of your week thank you so wonderful rest of your week thank you so
+much for joining us much for joining us much for joining us
+bye everyone thank you bye everyone thank you bye everyone thank you
+thanks everyone 

@@ -1,0 +1,553 @@
+[Music] [Music]
+hi everyone have you ever needed to hi everyone have you ever needed to hi everyone have you ever needed to
+really get into a process in your really get into a process in your really get into a process in your
+business and figure out exactly what is business and figure out exactly what is business and figure out exactly what is
+going on well one of the best ways to do going on well one of the best ways to do going on well one of the best ways to do
+that is with a value stream map and it's that is with a value stream map and it's that is with a value stream map and it's
+traditionally used in the toyota traditionally used in the toyota traditionally used in the toyota
+production system or tps and made its production system or tps and made its production system or tps and made its
+way into what is now known as lean but way into what is now known as lean but way into what is now known as lean but
+people use it mostly in a production people use it mostly in a production people use it mostly in a production
+environment but it's moved into service environment but it's moved into service environment but it's moved into service
+environments as well and also knowledge environments as well and also knowledge environments as well and also knowledge
+work and it's something that can really work and it's something that can really work and it's something that can really
+really set you apart and help you in really set you apart and help you in really set you apart and help you in
+your business one of the most powerful your business one of the most powerful your business one of the most powerful
+parts of a value stream map is that it parts of a value stream map is that it parts of a value stream map is that it
+calls out the value added tasks which calls out the value added tasks which calls out the value added tasks which
+means that we're adding value to the end means that we're adding value to the end means that we're adding value to the end
+customer and the non-value-added tasks customer and the non-value-added tasks customer and the non-value-added tasks
+which might be things like queues or which might be things like queues or which might be things like queues or
+waiting time or even any of the wastes waiting time or even any of the wastes waiting time or even any of the wastes
+so maybe we're over producing things so maybe we're over producing things so maybe we're over producing things
+maybe there's too much transport time or maybe there's too much transport time or maybe there's too much transport time or
+too many hand-offs all of these things too many hand-offs all of these things too many hand-offs all of these things
+actually don't add value and a value actually don't add value and a value actually don't add value and a value
+stream map really calls it out here is a stream map really calls it out here is a stream map really calls it out here is a
+quick example so that we know what we're quick example so that we know what we're quick example so that we know what we're
+getting into and then we'll figure out getting into and then we'll figure out getting into and then we'll figure out
+exactly how to create this in excel exactly how to create this in excel exactly how to create this in excel
+using tools that you already have at using tools that you already have at using tools that you already have at
+your disposal so this is uh what we do your disposal so this is uh what we do your disposal so this is uh what we do
+is we start with the customer in the top is we start with the customer in the top is we start with the customer in the top
+right hand side and right hand side and right hand side and
+the customer makes the order so the the customer makes the order so the the customer makes the order so the
+customer could be anyone in your customer could be anyone in your customer could be anyone in your
+business that you're delivering value to business that you're delivering value to business that you're delivering value to
+so it could actually even be in a so it could actually even be in a so it could actually even be in a
+service environment you could be service environment you could be service environment you could be
+delivering it to the next department for delivering it to the next department for delivering it to the next department for
+example but our customer makes the order example but our customer makes the order example but our customer makes the order
+they need something they need something they need something
+and now we the supplier of that order and now we the supplier of that order and now we the supplier of that order
+are going to start creating it so we've are going to start creating it so we've are going to start creating it so we've
+got a few things here and we'll get into got a few things here and we'll get into got a few things here and we'll get into
+this in detail when we look at the excel this in detail when we look at the excel this in detail when we look at the excel
+spreadsheet itself and how to create it spreadsheet itself and how to create it spreadsheet itself and how to create it
+but we've got a queue immediately and so but we've got a queue immediately and so but we've got a queue immediately and so
+it's waiting let's say 210 minutes in it's waiting let's say 210 minutes in it's waiting let's say 210 minutes in
+that queue and what we're doing here is that queue and what we're doing here is that queue and what we're doing here is
+we're calling out on the tops of these we're calling out on the tops of these we're calling out on the tops of these
+hills the non-value added time because hills the non-value added time because hills the non-value added time because
+we really want it to stand out now the we really want it to stand out now the we really want it to stand out now the
+value added time what we're actually value added time what we're actually value added time what we're actually
+creating so the time we're spending creating so the time we're spending creating so the time we're spending
+creating value is just down in the creating value is just down in the creating value is just down in the
+valleys here so all of this valleys here so all of this valleys here so all of this
+gets added up at the end as well so we gets added up at the end as well so we gets added up at the end as well so we
+can clearly see how much non-value added can clearly see how much non-value added can clearly see how much non-value added
+time we've spent in this process and how time we've spent in this process and how time we've spent in this process and how
+much value added time and that will give much value added time and that will give much value added time and that will give
+us enough ammunition to hopefully us enough ammunition to hopefully us enough ammunition to hopefully
+improve that process because we can see improve that process because we can see improve that process because we can see
+how much time we are potentially wasting how much time we are potentially wasting how much time we are potentially wasting
+wasting on things like queues wasting on wasting on things like queues wasting on wasting on things like queues wasting on
+things like maybe there's inventory things like maybe there's inventory things like maybe there's inventory
+build up or maybe it's going across too build up or maybe it's going across too build up or maybe it's going across too
+many handoffs or too many different many handoffs or too many different many handoffs or too many different
+departments in fact lean actually looks departments in fact lean actually looks departments in fact lean actually looks
+at waste as these things so wasteful at waste as these things so wasteful at waste as these things so wasteful
+things that are non-value add and really things that are non-value add and really things that are non-value add and really
+quickly a great way to remember that is quickly a great way to remember that is quickly a great way to remember that is
+downtime and downtime is defects so this downtime and downtime is defects so this downtime and downtime is defects so this
+is like rework we're having to go back is like rework we're having to go back is like rework we're having to go back
+and do things and do things and do things
+over production waiting non-effective over production waiting non-effective over production waiting non-effective
+use of talent so obviously we've got the use of talent so obviously we've got the use of talent so obviously we've got the
+wrong people in the wrong roles or if wrong people in the wrong roles or if wrong people in the wrong roles or if
+people are waiting around for the next people are waiting around for the next people are waiting around for the next
+thing as well then we've got transport thing as well then we've got transport thing as well then we've got transport
+so while it's in transport that's not so while it's in transport that's not so while it's in transport that's not
+really a value-added thing can we really a value-added thing can we really a value-added thing can we
+deliver it quickly amazon for example deliver it quickly amazon for example deliver it quickly amazon for example
+has now delivered in two hours very has now delivered in two hours very has now delivered in two hours very
+quickly from all the warehouses or quickly from all the warehouses or quickly from all the warehouses or
+delivering it electronically so making delivering it electronically so making delivering it electronically so making
+it really quick you know only a matter it really quick you know only a matter it really quick you know only a matter
+of minutes inventory as well a build-up of minutes inventory as well a build-up of minutes inventory as well a build-up
+of inventory is actually waste all of of inventory is actually waste all of of inventory is actually waste all of
+that inventory is actually money and it that inventory is actually money and it that inventory is actually money and it
+doesn't turn into doesn't turn into doesn't turn into
+revenue until we sell it to our revenue until we sell it to our revenue until we sell it to our
+customers so that's really really customers so that's really really customers so that's really really
+important to know important to know important to know
+motion as well so if we're having to motion as well so if we're having to motion as well so if we're having to
+move too far at our desk or you know in move too far at our desk or you know in move too far at our desk or you know in
+our job or to search for things too far our job or to search for things too far our job or to search for things too far
+then that's actually a waste of time as then that's actually a waste of time as then that's actually a waste of time as
+well and lastly excessive processing well and lastly excessive processing well and lastly excessive processing
+that means we're actually doing busy that means we're actually doing busy that means we're actually doing busy
+work so all of these things that don't work so all of these things that don't work so all of these things that don't
+really add value so and of course that really add value so and of course that really add value so and of course that
+probably never happens in your job right probably never happens in your job right probably never happens in your job right
+but of course we've all experienced this but of course we've all experienced this but of course we've all experienced this
+maybe with someone else perhaps that's a maybe with someone else perhaps that's a maybe with someone else perhaps that's a
+really quick lean refresher in fact this really quick lean refresher in fact this really quick lean refresher in fact this
+whole thing is a really quick lean whole thing is a really quick lean whole thing is a really quick lean
+refresher especially with the the value refresher especially with the the value refresher especially with the the value
+add non-value add and then the creation add non-value add and then the creation add non-value add and then the creation
+of this value stream map and at the end of this value stream map and at the end of this value stream map and at the end
+once we've created this item it gets once we've created this item it gets once we've created this item it gets
+shipped basically that's our transport shipped basically that's our transport shipped basically that's our transport
+icon back to our customer and delivered icon back to our customer and delivered icon back to our customer and delivered
+to our customer and all of that time is to our customer and all of that time is to our customer and all of that time is
+added up i'm going to show you a whole added up i'm going to show you a whole added up i'm going to show you a whole
+bunch of really neat tricks and one main bunch of really neat tricks and one main bunch of really neat tricks and one main
+trick to actually create all of these trick to actually create all of these trick to actually create all of these
+icons yourself and we're going to go icons yourself and we're going to go icons yourself and we're going to go
+through each one and explain what they through each one and explain what they through each one and explain what they
+are and what they do so you can create are and what they do so you can create are and what they do so you can create
+your very own value stream map let's get your very own value stream map let's get your very own value stream map let's get
+into it now of course the first thing into it now of course the first thing into it now of course the first thing
+we're going to do is just set up the we're going to do is just set up the we're going to do is just set up the
+general heading and the colors and the general heading and the colors and the general heading and the colors and the
+general framing of our sheet and we general framing of our sheet and we general framing of our sheet and we
+might speed this up ever so slightly so might speed this up ever so slightly so might speed this up ever so slightly so
+we can get into the really good stuff of we can get into the really good stuff of we can get into the really good stuff of
+creating the value stream map icons and creating the value stream map icons and creating the value stream map icons and
+the map itself of course we do want to the map itself of course we do want to the map itself of course we do want to
+call out the process name and for this call out the process name and for this call out the process name and for this
+what we can do is actually merge and what we can do is actually merge and what we can do is actually merge and
+center and turn that a little bit white center and turn that a little bit white center and turn that a little bit white
+and maybe put a border around that and and maybe put a border around that and and maybe put a border around that and
+that way that will let people know that that way that will let people know that that way that will let people know that
+they can fill out the process name there they can fill out the process name there they can fill out the process name there
+for these sections over to the right for these sections over to the right for these sections over to the right
+hand side what we're going to do is just hand side what we're going to do is just hand side what we're going to do is just
+make the width of these around 13 and make the width of these around 13 and make the width of these around 13 and
+we're going to do that so that that will we're going to do that so that that will we're going to do that so that that will
+fit our value added non-value add fit our value added non-value add fit our value added non-value add
+sections and measures down the bottom sections and measures down the bottom sections and measures down the bottom
+we're also going to make the the height we're also going to make the the height we're also going to make the the height
+of these just a little bit higher at of these just a little bit higher at of these just a little bit higher at
+around 40 pixels so nice and easy and around 40 pixels so nice and easy and around 40 pixels so nice and easy and
+that way now we've got a clear path for that way now we've got a clear path for that way now we've got a clear path for
+our evaluated non-value-added sections our evaluated non-value-added sections our evaluated non-value-added sections
+and so to do that we're just going to and so to do that we're just going to and so to do that we're just going to
+put borders around some of these cells put borders around some of these cells put borders around some of these cells
+when we're doing this we can select a when we're doing this we can select a when we're doing this we can select a
+few cells at the same time and what few cells at the same time and what few cells at the same time and what
+we're going to do is just put go to more we're going to do is just put go to more we're going to do is just put go to more
+borders use a thick box border and put borders use a thick box border and put borders use a thick box border and put
+it at the bottom of these ones now we're it at the bottom of these ones now we're it at the bottom of these ones now we're
+going to select the other cells in the going to select the other cells in the going to select the other cells in the
+in the middle of these in the middle of these in the middle of these
+go to more borders again go to more borders again go to more borders again
+but this time we're going to fill out but this time we're going to fill out but this time we're going to fill out
+all of the rest of the borders so the all of the rest of the borders so the all of the rest of the borders so the
+little trough section little trough section little trough section
+and if we do that now we're starting to and if we do that now we're starting to and if we do that now we're starting to
+look really really good with our section look really really good with our section look really really good with our section
+at the end and again you can make this at the end and again you can make this at the end and again you can make this
+as large or as small as you want just as large or as small as you want just as large or as small as you want just
+put a nice thick box border around two put a nice thick box border around two put a nice thick box border around two
+of these because this is going to be our of these because this is going to be our of these because this is going to be our
+non-value add and the bottom one will be non-value add and the bottom one will be non-value add and the bottom one will be
+our value add let's put them in the our value add let's put them in the our value add let's put them in the
+center and make those bold we also want center and make those bold we also want center and make those bold we also want
+to just separate this little section uh to just separate this little section uh to just separate this little section uh
+because this is going to be where we're because this is going to be where we're because this is going to be where we're
+putting all of our tools and and the putting all of our tools and and the putting all of our tools and and the
+icons themselves so we're just going to icons themselves so we're just going to icons themselves so we're just going to
+put a nice little border on the right put a nice little border on the right put a nice little border on the right
+hand side but now we have enough hand side but now we have enough hand side but now we have enough
+information and enough things in here to information and enough things in here to information and enough things in here to
+actually actually actually
+look at our view and take away the grid look at our view and take away the grid look at our view and take away the grid
+lines and what we're going to do now if lines and what we're going to do now if lines and what we're going to do now if
+we've got our value add we've got our value add we've got our value add
+numbers so this could be in hours or it numbers so this could be in hours or it numbers so this could be in hours or it
+could be minutes or seconds completely could be minutes or seconds completely could be minutes or seconds completely
+up to you for the process that you're up to you for the process that you're up to you for the process that you're
+working with working with working with
+all of these let's take them again and all of these let's take them again and all of these let's take them again and
+put them in the center and the middle so put them in the center and the middle so put them in the center and the middle so
+that they are nice and neat there in that they are nice and neat there in that they are nice and neat there in
+fact the top ones could probably go down fact the top ones could probably go down fact the top ones could probably go down
+the bottom a little bit and there that's the bottom a little bit and there that's the bottom a little bit and there that's
+a little bit nicer but what we want here a little bit nicer but what we want here a little bit nicer but what we want here
+in our value-added non-value add section in our value-added non-value add section in our value-added non-value add section
+at the end is we want to say equals the at the end is we want to say equals the at the end is we want to say equals the
+sum sum sum
+open up our bracket open up our bracket open up our bracket
+of all of our non-value add of all of our non-value add of all of our non-value add
+and close our bracket and close our bracket and close our bracket
+and now that's 74. again we'll just put and now that's 74. again we'll just put and now that's 74. again we'll just put
+that in the center and the middle maybe that in the center and the middle maybe that in the center and the middle maybe
+increase the size of that a little bit increase the size of that a little bit increase the size of that a little bit
+so that stands out then we're going to so that stands out then we're going to so that stands out then we're going to
+do the same for the the bottom one as do the same for the the bottom one as do the same for the the bottom one as
+well which is our value add sum well which is our value add sum well which is our value add sum
+all of these together all of these together all of these together
+close the bracket so now we've got those close the bracket so now we've got those close the bracket so now we've got those
+details very nicely done maybe let's details very nicely done maybe let's details very nicely done maybe let's
+increase the indent a little bit wow increase the indent a little bit wow increase the indent a little bit wow
+this is looking a lot nicer now we've this is looking a lot nicer now we've this is looking a lot nicer now we've
+got the bones of our value stream map got the bones of our value stream map got the bones of our value stream map
+especially the measures that we want to especially the measures that we want to especially the measures that we want to
+use now all we have to do is create use now all we have to do is create use now all we have to do is create
+those icons and i'm going to start by those icons and i'm going to start by those icons and i'm going to start by
+giving you the main trick to creating giving you the main trick to creating giving you the main trick to creating
+all of these icons before we go through all of these icons before we go through all of these icons before we go through
+each one individually and that is to go each one individually and that is to go each one individually and that is to go
+to our insert section and what we're to our insert section and what we're to our insert section and what we're
+going to go illustrations and shapes and going to go illustrations and shapes and going to go illustrations and shapes and
+the main shape that we're going to use the main shape that we're going to use the main shape that we're going to use
+is actually a freeform shape the is actually a freeform shape the is actually a freeform shape the
+freeform shape is probably one of the freeform shape is probably one of the freeform shape is probably one of the
+most useful things so if we select that most useful things so if we select that most useful things so if we select that
+then we can actually when we click every then we can actually when we click every then we can actually when we click every
+time we click time we click time we click
+it will give us a straight line and then it will give us a straight line and then it will give us a straight line and then
+we just we just we just
+if we hold shift it will give us like in if we hold shift it will give us like in if we hold shift it will give us like in
+in a particular angle which is really in a particular angle which is really in a particular angle which is really
+nice too but a straight line and then nice too but a straight line and then nice too but a straight line and then
+every time we click every time we click every time we click
+it will actually it will actually it will actually
+it will actually you know make another it will actually you know make another it will actually you know make another
+line so here we go line so here we go line so here we go
+and then when we're complete there you and then when we're complete there you and then when we're complete there you
+can see this is one of the shapes that can see this is one of the shapes that can see this is one of the shapes that
+we're actually going to use and we just we're actually going to use and we just we're actually going to use and we just
+created that shape all by ourselves the created that shape all by ourselves the created that shape all by ourselves the
+other particular tool is that we're other particular tool is that we're other particular tool is that we're
+going to use in our in our arsenal here going to use in our in our arsenal here going to use in our in our arsenal here
+is putting two things together so when is putting two things together so when is putting two things together so when
+we select two things if you select this we select two things if you select this we select two things if you select this
+one and hold shift and the the next one one and hold shift and the the next one one and hold shift and the the next one
+then when we right click we say group then when we right click we say group then when we right click we say group
+and we group those together so we're and we group those together so we're and we group those together so we're
+going to be grouping a few little shapes going to be grouping a few little shapes going to be grouping a few little shapes
+together to create one main shape as our together to create one main shape as our together to create one main shape as our
+icon as we go through the process here icon as we go through the process here icon as we go through the process here
+so those are the tools that we'll be so those are the tools that we'll be so those are the tools that we'll be
+using in our tool belt using in our tool belt using in our tool belt
+and basically you can create almost and basically you can create almost and basically you can create almost
+anything you desire in excel using that anything you desire in excel using that anything you desire in excel using that
+methodology all right let's get into the methodology all right let's get into the methodology all right let's get into the
+first one manual info flow is very easy first one manual info flow is very easy first one manual info flow is very easy
+we just go to shapes and it's a simple we just go to shapes and it's a simple we just go to shapes and it's a simple
+arrow so this one hold shift again and arrow so this one hold shift again and arrow so this one hold shift again and
+it'll be a nice straight line and all we it'll be a nice straight line and all we it'll be a nice straight line and all we
+have to do is just change that to suit have to do is just change that to suit have to do is just change that to suit
+what we want so we'll make that black what we want so we'll make that black what we want so we'll make that black
+make the outline wait a little bit make the outline wait a little bit make the outline wait a little bit
+larger and there we go our electronic larger and there we go our electronic larger and there we go our electronic
+info flow is a little bit harder so info flow is a little bit harder so info flow is a little bit harder so
+we're going to go to insert and we're we're going to go to insert and we're we're going to go to insert and we're
+going to use one of those freeform going to use one of those freeform going to use one of those freeform
+shapes now if we click and then hold shapes now if we click and then hold shapes now if we click and then hold
+shift shift shift
+and then click and hold shift again and and then click and hold shift again and and then click and hold shift again and
+click and hold shift again now we and click and hold shift again now we and click and hold shift again now we and
+press escape to finish now we've got a press escape to finish now we've got a press escape to finish now we've got a
+beautiful zigzag pattern we just change beautiful zigzag pattern we just change beautiful zigzag pattern we just change
+that to make that the size and the color that to make that the size and the color that to make that the size and the color
+that we want and if we right click and that we want and if we right click and that we want and if we right click and
+format this shape format this shape format this shape
+we can actually put an end arrow type we can actually put an end arrow type we can actually put an end arrow type
+right on the end there and now we've right on the end there and now we've right on the end there and now we've
+created our our electronic info flow created our our electronic info flow created our our electronic info flow
+shape all by ourselves so this is what shape all by ourselves so this is what shape all by ourselves so this is what
+we're going to do for the rest of them we're going to do for the rest of them we're going to do for the rest of them
+as well our next one is a customer or as well our next one is a customer or as well our next one is a customer or
+supplier and this is the person who supplier and this is the person who supplier and this is the person who
+orders the thing from us so whether orders the thing from us so whether orders the thing from us so whether
+they're internal to our business or they're internal to our business or they're internal to our business or
+their or our end customers as well and their or our end customers as well and their or our end customers as well and
+again we just use the the free form again we just use the the free form again we just use the the free form
+shape for this one and create that very shape for this one and create that very shape for this one and create that very
+easily of course if you right click and easily of course if you right click and easily of course if you right click and
+edit text you can edit text you can edit text you can
+just add that as well so we can add just add that as well so we can add just add that as well so we can add
+customer and just turn the text so that customer and just turn the text so that customer and just turn the text so that
+we can see that reduce the size of it we can see that reduce the size of it we can see that reduce the size of it
+and there we've got that's our customer and there we've got that's our customer and there we've got that's our customer
+or supplier for our process steps and or supplier for our process steps and or supplier for our process steps and
+our process boxes these are the actual our process boxes these are the actual our process boxes these are the actual
+process steps themselves and we use process steps themselves and we use process steps themselves and we use
+those just a for in a sequence so going those just a for in a sequence so going those just a for in a sequence so going
+from one step to the other but we add a from one step to the other but we add a from one step to the other but we add a
+bit of extra information there as well bit of extra information there as well bit of extra information there as well
+and so we have the process step we have and so we have the process step we have and so we have the process step we have
+the role that performs it and we have the role that performs it and we have the role that performs it and we have
+how many people are performing it and we how many people are performing it and we how many people are performing it and we
+just use the free form shape a circle just use the free form shape a circle just use the free form shape a circle
+and also boxes and then we group those and also boxes and then we group those and also boxes and then we group those
+together to create the process step together to create the process step together to create the process step
+for the person the person picture we can for the person the person picture we can for the person the person picture we can
+actually use the use the curved line so actually use the use the curved line so actually use the use the curved line so
+if we make a few clicks here this will if we make a few clicks here this will if we make a few clicks here this will
+just curve around and press escape then just curve around and press escape then just curve around and press escape then
+we select them together by holding shift we select them together by holding shift we select them together by holding shift
+right click and group those together right click and group those together right click and group those together
+and that is our process box now we want and that is our process box now we want and that is our process box now we want
+to look at their goods to the customer to look at their goods to the customer to look at their goods to the customer
+and our push and pull and our push and pull and our push and pull
+our arrows as well so getting the goods our arrows as well so getting the goods our arrows as well so getting the goods
+to the customer is very simple it's just to the customer is very simple it's just to the customer is very simple it's just
+an arrow so our shapes just this thick an arrow so our shapes just this thick an arrow so our shapes just this thick
+arrow nice and easy arrow nice and easy arrow nice and easy
+there we go and we can just steal the there we go and we can just steal the there we go and we can just steal the
+formatting by going to format format formatting by going to format format formatting by going to format format
+painter painter painter
+for our other items and then click on for our other items and then click on for our other items and then click on
+this and that will now look very similar this and that will now look very similar this and that will now look very similar
+and that's what we want for our push and that's what we want for our push and that's what we want for our push
+arrow however so push arrow is when arrow however so push arrow is when arrow however so push arrow is when
+we're actually we're actually we're actually
+we're not pulling so we're not letting we're not pulling so we're not letting we're not pulling so we're not letting
+the next person pull the item from us the next person pull the item from us the next person pull the item from us
+we're pushing it onto them we're saying we're pushing it onto them we're saying we're pushing it onto them we're saying
+okay here it is now you have to work on okay here it is now you have to work on okay here it is now you have to work on
+it instead of them just pulling it when it instead of them just pulling it when it instead of them just pulling it when
+they're ready so push usually results in they're ready so push usually results in they're ready so push usually results in
+a build up of inventory and so that's a build up of inventory and so that's a build up of inventory and so that's
+why we try to get rid of that if why we try to get rid of that if why we try to get rid of that if
+possible but we want this one to have a possible but we want this one to have a possible but we want this one to have a
+fill of black and what we're going to do fill of black and what we're going to do fill of black and what we're going to do
+is just create boxes in between to make is just create boxes in between to make is just create boxes in between to make
+it look like it's striped it look like it's striped it look like it's striped
+and again we want to select all of those and again we want to select all of those and again we want to select all of those
+together right click and group them and together right click and group them and together right click and group them and
+now we've got an arrow and how cool is now we've got an arrow and how cool is now we've got an arrow and how cool is
+that so now that will work for us the that so now that will work for us the that so now that will work for us the
+first in first out lane means that all first in first out lane means that all first in first out lane means that all
+of the inventory or the the next item of the inventory or the the next item of the inventory or the the next item
+that we're putting in so we put it in that we're putting in so we put it in that we're putting in so we put it in
+and then if we put that in first that and then if we put that in first that and then if we put that in first that
+will go out first as well so as you can will go out first as well so as you can will go out first as well so as you can
+see the ones at the very front it's like see the ones at the very front it's like see the ones at the very front it's like
+a queue so the ones at the front of the a queue so the ones at the front of the a queue so the ones at the front of the
+queue will go out first the ones at the queue will go out first the ones at the queue will go out first the ones at the
+back of the queue will go out last and back of the queue will go out last and back of the queue will go out last and
+really this one is just a bunch of lines really this one is just a bunch of lines really this one is just a bunch of lines
+with an arrow and then the text box as with an arrow and then the text box as with an arrow and then the text box as
+well so pretty simple to create the pull well so pretty simple to create the pull well so pretty simple to create the pull
+symbol though however is we want to symbol though however is we want to symbol though however is we want to
+insert our shapes and our freeform shape insert our shapes and our freeform shape insert our shapes and our freeform shape
+again again again
+or even a curved shape if that's a or even a curved shape if that's a or even a curved shape if that's a
+little bit easier but again we just little bit easier but again we just little bit easier but again we just
+click in a few different places click in a few different places click in a few different places
+and make a broadly and make a broadly and make a broadly
+a circle and we can steal the formatting a circle and we can steal the formatting a circle and we can steal the formatting
+again so get the formatting and paste again so get the formatting and paste again so get the formatting and paste
+that over here now if we need to adjust that over here now if we need to adjust that over here now if we need to adjust
+this because it's not the perfect circle this because it's not the perfect circle this because it's not the perfect circle
+we right click and go to edit points so we right click and go to edit points so we right click and go to edit points so
+now we can edit these points and we can now we can edit these points and we can now we can edit these points and we can
+make this look a little bit neater make this look a little bit neater make this look a little bit neater
+there we go there we go there we go
+and that one a little bit there and that one a little bit there and that one a little bit there
+and that one a little bit there and that one a little bit there and that one a little bit there
+now if we click away from that it's a now if we click away from that it's a now if we click away from that it's a
+little bit better and you can adjust little bit better and you can adjust little bit better and you can adjust
+this to suit but if we format that shape this to suit but if we format that shape this to suit but if we format that shape
+again and we just want an end arrow end again and we just want an end arrow end again and we just want an end arrow end
+arrow size arrow size arrow size
+uh end arrow type sorry uh end arrow type sorry uh end arrow type sorry
+and if we add that end arrow type now and if we add that end arrow type now and if we add that end arrow type now
+that's a that's a bit more like the pull that's a that's a bit more like the pull that's a that's a bit more like the pull
+symbol we can increase the weight of symbol we can increase the weight of symbol we can increase the weight of
+this as well and there we are again just this as well and there we are again just this as well and there we are again just
+adjust this to suit so it really is up adjust this to suit so it really is up adjust this to suit so it really is up
+to you our system or database this is to you our system or database this is to you our system or database this is
+where we might be entering information where we might be entering information where we might be entering information
+into a database or to a system and so into a database or to a system and so into a database or to a system and so
+that we need to show that as well this that we need to show that as well this that we need to show that as well this
+one is very simple because it already one is very simple because it already one is very simple because it already
+has its own thing so it's actually in has its own thing so it's actually in has its own thing so it's actually in
+the flowchart symbols pretty simple just the flowchart symbols pretty simple just the flowchart symbols pretty simple just
+a database just like this one a database just like this one a database just like this one
+select that and there it is again we can select that and there it is again we can select that and there it is again we can
+copy the formatting and click that so copy the formatting and click that so copy the formatting and click that so
+that that looks like our other items for that that looks like our other items for that that looks like our other items for
+our transport or shipment really this is our transport or shipment really this is our transport or shipment really this is
+just a bunch of circles and just a bunch of circles and just a bunch of circles and
+boxes so and squares so put all those boxes so and squares so put all those boxes so and squares so put all those
+together and adjust those points as you together and adjust those points as you together and adjust those points as you
+need to and edit those points and you need to and edit those points and you need to and edit those points and you
+can create your can create your can create your
+create that transport and shipment icon create that transport and shipment icon create that transport and shipment icon
+for yourself as well for yourself as well for yourself as well
+inventory and cueing so if we've got inventory and cueing so if we've got inventory and cueing so if we've got
+inventory piling up we want to know inventory piling up we want to know inventory piling up we want to know
+about it and cueing we want to know about it and cueing we want to know about it and cueing we want to know
+about it as well it's really just a about it as well it's really just a about it as well it's really just a
+triangle shape and then with a editing triangle shape and then with a editing triangle shape and then with a editing
+the text and putting that i or a q the text and putting that i or a q the text and putting that i or a q
+in there for that one very simple to do in there for that one very simple to do in there for that one very simple to do
+for our safety buffer this is a an for our safety buffer this is a an for our safety buffer this is a an
+amount of inventory that we have just as amount of inventory that we have just as amount of inventory that we have just as
+a safety buffer so that the next process a safety buffer so that the next process a safety buffer so that the next process
+doesn't run out or they can they always doesn't run out or they can they always doesn't run out or they can they always
+have something to grab if they need to a have something to grab if they need to a have something to grab if they need to a
+supermarket is very similar but with a supermarket is very similar but with a supermarket is very similar but with a
+supermarket we will put inventory into supermarket we will put inventory into supermarket we will put inventory into
+that uh into like a shelving system or that uh into like a shelving system or that uh into like a shelving system or
+something uh and then the next person in something uh and then the next person in something uh and then the next person in
+the process can pull from that the process can pull from that the process can pull from that
+supermarket whenever they need that info supermarket whenever they need that info supermarket whenever they need that info
+that that item that we've created that that item that we've created that that item that we've created
+and again these are just a series of and again these are just a series of and again these are just a series of
+boxes put together and then grouped boxes put together and then grouped boxes put together and then grouped
+together together together
+and again you can use the freeform tool and again you can use the freeform tool and again you can use the freeform tool
+or a box tool for these very very easily or a box tool for these very very easily or a box tool for these very very easily
+next we have our kaizen burst and our next we have our kaizen burst and our next we have our kaizen burst and our
+data box so kaizen burst is also really data box so kaizen burst is also really data box so kaizen burst is also really
+good it basically means that we want to good it basically means that we want to good it basically means that we want to
+swarm around this it's a problem that we swarm around this it's a problem that we swarm around this it's a problem that we
+want to solve kaizen is continuous want to solve kaizen is continuous want to solve kaizen is continuous
+improvement so small small improvements improvement so small small improvements improvement so small small improvements
+and that's just an opportunity so we and that's just an opportunity so we and that's just an opportunity so we
+want to mark that on our value stream want to mark that on our value stream want to mark that on our value stream
+map if there's an opportunity a data box map if there's an opportunity a data box map if there's an opportunity a data box
+is something we put under our process is something we put under our process is something we put under our process
+box if we need to for more data and the box if we need to for more data and the box if we need to for more data and the
+data we put in there can change but data we put in there can change but data we put in there can change but
+here's the most common stuff it's the here's the most common stuff it's the here's the most common stuff it's the
+cycle time so the actual time it takes cycle time so the actual time it takes cycle time so the actual time it takes
+to complete that particular task the to complete that particular task the to complete that particular task the
+change over time so do we need to change change over time so do we need to change change over time so do we need to change
+over with staff or do we need to change over with staff or do we need to change over with staff or do we need to change
+over with machinery maybe there's some over with machinery maybe there's some over with machinery maybe there's some
+downtime there as well downtime there as well downtime there as well
+and then we want to measure the actual and then we want to measure the actual and then we want to measure the actual
+uptime of that particular machinery or uptime of that particular machinery or uptime of that particular machinery or
+person or you know whatever's doing that person or you know whatever's doing that person or you know whatever's doing that
+task task task
+so depending on the environment that so depending on the environment that so depending on the environment that
+you're in but measure that up time is it you're in but measure that up time is it you're in but measure that up time is it
+you know is it 24 hours a day is it 10 you know is it 24 hours a day is it 10 you know is it 24 hours a day is it 10
+hours is it 5 hours is it only 1 hour hours is it 5 hours is it only 1 hour hours is it 5 hours is it only 1 hour
+and then we need to do a change over and then we need to do a change over and then we need to do a change over
+whatever it is lastly first pass yield whatever it is lastly first pass yield whatever it is lastly first pass yield
+that's our defect rate so if we if we that's our defect rate so if we if we that's our defect rate so if we if we
+have one defect out of 10 we have ninety have one defect out of 10 we have ninety have one defect out of 10 we have ninety
+percent passing the first time only one percent passing the first time only one percent passing the first time only one
+going uh two or ten percent going back going uh two or ten percent going back going uh two or ten percent going back
+uh to be fixed so the first pass yield uh to be fixed so the first pass yield uh to be fixed so the first pass yield
+is how many make it through without any is how many make it through without any is how many make it through without any
+defects and we usually just turn that defects and we usually just turn that defects and we usually just turn that
+into a percentage and that's our data into a percentage and that's our data into a percentage and that's our data
+box again the kaizen burst is directly box again the kaizen burst is directly box again the kaizen burst is directly
+in our symbols very easy to find and our in our symbols very easy to find and our in our symbols very easy to find and our
+data box is just a series of boxes for data box is just a series of boxes for data box is just a series of boxes for
+us nice and easy load leveling is when us nice and easy load leveling is when us nice and easy load leveling is when
+we might create we might create five of we might create we might create five of we might create we might create five of
+one item and only two of another then one item and only two of another then one item and only two of another then
+five and then two and so on and so on uh five and then two and so on and so on uh five and then two and so on and so on uh
+it's called heijunka i think is but it's called heijunka i think is but it's called heijunka i think is but
+hopefully that's the way to to pronounce hopefully that's the way to to pronounce hopefully that's the way to to pronounce
+it in japanese but that what that means it in japanese but that what that means it in japanese but that what that means
+is the customers might need more of the is the customers might need more of the is the customers might need more of the
+o's and o's and o's and
+fewer of the x's so we're just going to fewer of the x's so we're just going to fewer of the x's so we're just going to
+do you know more of the o's on an do you know more of the o's on an do you know more of the o's on an
+ongoing basis and fewer of the x's on an ongoing basis and fewer of the x's on an ongoing basis and fewer of the x's on an
+ongoing basis we're leveling the load to ongoing basis we're leveling the load to ongoing basis we're leveling the load to
+meet customer demand sequenced pool is meet customer demand sequenced pool is meet customer demand sequenced pool is
+when we're we're just pulling the the when we're we're just pulling the the when we're we're just pulling the the
+next item naturally so it's usually next item naturally so it's usually next item naturally so it's usually
+maybe on a conveyor belt or something maybe on a conveyor belt or something maybe on a conveyor belt or something
+but also it's an instant instant pool so but also it's an instant instant pool so but also it's an instant instant pool so
+there's no need for a supermarket or a there's no need for a supermarket or a there's no need for a supermarket or a
+safety buffer safety buffer safety buffer
+the next person can create that very the next person can create that very the next person can create that very
+quickly so it's sequenced pool it's just quickly so it's sequenced pool it's just quickly so it's sequenced pool it's just
+already going through in a sequence a already going through in a sequence a already going through in a sequence a
+lot of this is also done with kanbans lot of this is also done with kanbans lot of this is also done with kanbans
+which again kanban is a signboard or which again kanban is a signboard or which again kanban is a signboard or
+visual sign a lot of it's communicated visual sign a lot of it's communicated visual sign a lot of it's communicated
+through kanbans and it can be signals or through kanbans and it can be signals or through kanbans and it can be signals or
+it can be you know paper cards uh it it can be you know paper cards uh it it can be you know paper cards uh it
+could could be any other way of could could be any other way of could could be any other way of
+signaling your your people so it's a signaling your your people so it's a signaling your your people so it's a
+visual sign however we do that so a visual sign however we do that so a visual sign however we do that so a
+production kanban indicates that we need production kanban indicates that we need production kanban indicates that we need
+to supply parts to a downstream process to supply parts to a downstream process to supply parts to a downstream process
+withdrawal kanban means that we're withdrawal kanban means that we're withdrawal kanban means that we're
+withdrawing it from one of our safety withdrawing it from one of our safety withdrawing it from one of our safety
+buffers or from our supermarket a signal buffers or from our supermarket a signal buffers or from our supermarket a signal
+kanban is when when the inventory's kanban is when when the inventory's kanban is when when the inventory's
+dropped a little bit low or to a certain dropped a little bit low or to a certain dropped a little bit low or to a certain
+level and it needs to be replenished and level and it needs to be replenished and level and it needs to be replenished and
+then a kanban post is usually where we then a kanban post is usually where we then a kanban post is usually where we
+sort of import all of these things so sort of import all of these things so sort of import all of these things so
+maybe we put this person needs puts a maybe we put this person needs puts a maybe we put this person needs puts a
+production kanban production kanban production kanban
+and then the other person does a and then the other person does a and then the other person does a
+withdrawal kanban so he yo he withdraws withdrawal kanban so he yo he withdraws withdrawal kanban so he yo he withdraws
+that and then he creates the item he or that and then he creates the item he or that and then he creates the item he or
+she creates the item so that's where all she creates the item so that's where all she creates the item so that's where all
+of those two items might meet it is in a of those two items might meet it is in a of those two items might meet it is in a
+production kanban post next we've got go production kanban post next we've got go production kanban post next we've got go
+look go see and that's when it's a just look go see and that's when it's a just look go see and that's when it's a just
+a few a little bit of glasses and this a few a little bit of glasses and this a few a little bit of glasses and this
+is again just a bunch of circles and a is again just a bunch of circles and a is again just a bunch of circles and a
+bunch of lines and you can edit those bunch of lines and you can edit those bunch of lines and you can edit those
+lines just to suit and make sure that lines just to suit and make sure that lines just to suit and make sure that
+they look really good but go look go see they look really good but go look go see they look really good but go look go see
+means we want to go to the process and means we want to go to the process and means we want to go to the process and
+figure out exactly what's going on figure out exactly what's going on figure out exactly what's going on
+sometimes or almost every time you can't sometimes or almost every time you can't sometimes or almost every time you can't
+actually figure out the real cause of a actually figure out the real cause of a actually figure out the real cause of a
+problem until you go and see it for problem until you go and see it for problem until you go and see it for
+yourself a work cell is just a one of yourself a work cell is just a one of yourself a work cell is just a one of
+those where all of the work is done those where all of the work is done those where all of the work is done
+for a particular item in one particular for a particular item in one particular for a particular item in one particular
+cell and it's in that u-shape because cell and it's in that u-shape because cell and it's in that u-shape because
+that was found to be one of the most that was found to be one of the most that was found to be one of the most
+productive shapes in a production productive shapes in a production productive shapes in a production
+environment but again you know this is environment but again you know this is environment but again you know this is
+just the way that it's evolved now over just the way that it's evolved now over just the way that it's evolved now over
+time our last three we've got our extra time our last three we've got our extra time our last three we've got our extra
+arrows that we might need in our value arrows that we might need in our value arrows that we might need in our value
+stream map and lastly messaging maybe stream map and lastly messaging maybe stream map and lastly messaging maybe
+it's an email or maybe it's a message it's an email or maybe it's a message it's an email or maybe it's a message
+and again this is just a bunch of and again this is just a bunch of and again this is just a bunch of
+squares and editing those shapes to suit squares and editing those shapes to suit squares and editing those shapes to suit
+and create that message but all together and create that message but all together and create that message but all together
+now we have created all of those now we have created all of those now we have created all of those
+beautiful icons and from here it's very beautiful icons and from here it's very beautiful icons and from here it's very
+easy to create that value stream map easy to create that value stream map easy to create that value stream map
+ourselves as we know starts with the ourselves as we know starts with the ourselves as we know starts with the
+customer goes to the supplier creates it customer goes to the supplier creates it customer goes to the supplier creates it
+in our process steps we have all of that in our process steps we have all of that in our process steps we have all of that
+information we have queues inventory information we have queues inventory information we have queues inventory
+databases messages and we know what they databases messages and we know what they databases messages and we know what they
+all are we've got supermarket over here all are we've got supermarket over here all are we've got supermarket over here
+and then someone pulls from that and then someone pulls from that and then someone pulls from that
+supermarket and all that can be created supermarket and all that can be created supermarket and all that can be created
+very easily and very beautifully in very easily and very beautifully in very easily and very beautifully in
+excel and i've really enjoyed spending excel and i've really enjoyed spending excel and i've really enjoyed spending
+this time and creating this with you and this time and creating this with you and this time and creating this with you and
+i hope you take it and create something i hope you take it and create something i hope you take it and create something
+amazing in your own business or solve amazing in your own business or solve amazing in your own business or solve
+one of those problems that you've really one of those problems that you've really one of those problems that you've really
+been meaning to solve i'll see you in been meaning to solve i'll see you in been meaning to solve i'll see you in
+the next video and bye for now the next video and bye for now the next video and bye for now
+[Music] 

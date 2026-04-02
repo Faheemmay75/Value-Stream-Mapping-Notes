@@ -1,0 +1,457 @@
+welcome back welcome back
+this session we will uh discuss acme this session we will uh discuss acme this session we will uh discuss acme
+stamping case study stamping case study stamping case study
+and we will draw current vsm for acme and we will draw current vsm for acme and we will draw current vsm for acme
+stamping stamping stamping
+so first we will go through the so first we will go through the so first we will go through the
+available information available information available information
+and i will request you to highlight or and i will request you to highlight or and i will request you to highlight or
+note down note down note down
+important information so that you have important information so that you have important information so that you have
+that that that
+information with you once we draw the information with you once we draw the information with you once we draw the
+current state current state current state
+we asm so acme stamping company produces we asm so acme stamping company produces we asm so acme stamping company produces
+several components for vehicle assembly several components for vehicle assembly several components for vehicle assembly
+plants plants plants
+this case concerns one product family a this case concerns one product family a this case concerns one product family a
+steel instrument panel bracket assembly steel instrument panel bracket assembly steel instrument panel bracket assembly
+in two types one is for left hand in two types one is for left hand in two types one is for left hand
+and right hand drive versions of the and right hand drive versions of the and right hand drive versions of the
+same automobile model same automobile model same automobile model
+these components are sent to the state these components are sent to the state these components are sent to the state
+street vehicle assembly plant street vehicle assembly plant street vehicle assembly plant
+that is the customer so that is the customer so that is the customer so
+basically there are three departments in basically there are three departments in basically there are three departments in
+acme they are stamping acme they are stamping acme they are stamping
+welding and assembly and the components welding and assembly and the components welding and assembly and the components
+are are are
+then staged and shipped to the vehicle then staged and shipped to the vehicle then staged and shipped to the vehicle
+assembly plant on assembly plant on assembly plant on
+a daily basis and we will go through a daily basis and we will go through a daily basis and we will go through
+this information this information this information
+of change over time later the steel of change over time later the steel of change over time later the steel
+coils are supplied by michigan steel coils are supplied by michigan steel coils are supplied by michigan steel
+company so that is the company so that is the company so that is the
+supplier for acme and it supplies supplier for acme and it supplies supplier for acme and it supplies
+the steel coils at twice a week the steel coils at twice a week the steel coils at twice a week
+on tuesday and thursday then we have the on tuesday and thursday then we have the on tuesday and thursday then we have the
+customer requirements or the customer requirements or the customer requirements or the
+requirements of the requirements of the requirements of the
+state street uh vehicle assembly plant state street uh vehicle assembly plant state street uh vehicle assembly plant
+so so so
+it requires 18 400 it requires 18 400 it requires 18 400
+pieces per month out of which 12 000 per pieces per month out of which 12 000 per pieces per month out of which 12 000 per
+month of type lh month of type lh month of type lh
+and 6400 per month of type rh and 6400 per month of type rh and 6400 per month of type rh
+customer plant operates on two ships customer plant operates on two ships customer plant operates on two ships
+with overtime if necessary with overtime if necessary with overtime if necessary
+pelletized returnable tray packaging pelletized returnable tray packaging pelletized returnable tray packaging
+with with with
+20 brackets in a tray and up to 10 20 brackets in a tray and up to 10 20 brackets in a tray and up to 10
+trays on a pallet the customer orders in trays on a pallet the customer orders in trays on a pallet the customer orders in
+multiples multiples multiples
+of trays and there are 20 brackets in a of trays and there are 20 brackets in a of trays and there are 20 brackets in a
+tray or tray or tray or
+in other words there are 200 brackets in other words there are 200 brackets in other words there are 200 brackets
+on a pallet one daily shipment on a pallet one daily shipment on a pallet one daily shipment
+to the assembly plant by a truck to the assembly plant by a truck to the assembly plant by a truck
+now the work time of acme now the work time of acme now the work time of acme
+20 days in a month two shifts operation 20 days in a month two shifts operation 20 days in a month two shifts operation
+in all production departments in all production departments in all production departments
+eight hours every shift with overtime if eight hours every shift with overtime if eight hours every shift with overtime if
+necessary and necessary and necessary and
+two ten minutes breaks during each shift two ten minutes breaks during each shift two ten minutes breaks during each shift
+manual processes stopped during breaks manual processes stopped during breaks manual processes stopped during breaks
+now acme production control department now acme production control department now acme production control department
+that is actually the central department in this system because it coordinates in this system because it coordinates
+with both customer and supplier as well with both customer and supplier as well with both customer and supplier as well
+as different departments of acme as different departments of acme as different departments of acme
+so this department receives so this department receives so this department receives
+a 90 60 and 30 day forecasts a 90 60 and 30 day forecasts a 90 60 and 30 day forecasts
+from the customer and enters them to from the customer and enters them to from the customer and enters them to
+materials requirement planning system it issues six-week forecasts to michigan it issues six-week forecasts to michigan
+steel company steel company steel company
+via mrp that is the supplier so via mrp that is the supplier so via mrp that is the supplier so
+receiving information from a customer on receiving information from a customer on receiving information from a customer on
+one side and one side and one side and
+and then and giving information and then and giving information and then and giving information
+to the supplier on the other side to the supplier on the other side to the supplier on the other side
+so it squares it secures coil steel by weekly order release to michigan by weekly order release to michigan
+steel company so there is a weekly order steel company so there is a weekly order steel company so there is a weekly order
+to the supplier to supply the to the supplier to supply the to the supplier to supply the
+steel coil it receives daily steel coil it receives daily steel coil it receives daily
+firm order from the state street or firm order from the state street or firm order from the state street or
+or the customer so apart from these or the customer so apart from these or the customer so apart from these
+forecasts forecasts forecasts
+there is a daily confirmed order from there is a daily confirmed order from there is a daily confirmed order from
+the the the
+customer as well so this production customer as well so this production customer as well so this production
+control department control department control department
+generates mrp based weekly generates mrp based weekly generates mrp based weekly
+departmental requirements based upon departmental requirements based upon departmental requirements based upon
+customer order customer order customer order
+work in process inventory levels finish work in process inventory levels finish work in process inventory levels finish
+good inventory levels and anticipated good inventory levels and anticipated good inventory levels and anticipated
+scrap and downtime scrap and downtime scrap and downtime
+so you can see there is a lot of so you can see there is a lot of so you can see there is a lot of
+different difference in the time unit so different difference in the time unit so different difference in the time unit so
+forecasts from the customer are received forecasts from the customer are received forecasts from the customer are received
+based on based on based on
+three months two months and one month three months two months and one month three months two months and one month
+period period period
+the forecast issued to the supplier the forecast issued to the supplier the forecast issued to the supplier
+is for six weeks is for six weeks is for six weeks
+then the instructions then the instructions then the instructions
+or production requirements actually for or production requirements actually for or production requirements actually for
+the internal departments of acme are the internal departments of acme are the internal departments of acme are
+delivered on weekly basis so it's very delivered on weekly basis so it's very delivered on weekly basis so it's very
+important to have some software in this important to have some software in this important to have some software in this
+case they are having erp case they are having erp case they are having erp
+to effectively coordinate all these to effectively coordinate all these to effectively coordinate all these
+activities so this mrp so this mrp
+system actually is used to issue weekly system actually is used to issue weekly system actually is used to issue weekly
+build schedule to stamping welding and build schedule to stamping welding and build schedule to stamping welding and
+assembly processes that are the assembly processes that are the assembly processes that are the
+departments of acme departments of acme departments of acme
+and it also issues daily shipping and it also issues daily shipping and it also issues daily shipping
+schedule to the shipping department schedule to the shipping department schedule to the shipping department
+because the products are shipped because the products are shipped because the products are shipped
+daily to the customer production processes as there are three production processes as there are three
+departments so first we have stamping departments so first we have stamping departments so first we have stamping
+the press makes parts for many acme the press makes parts for many acme the press makes parts for many acme
+products products products
+it's an automated 200 ton press with it's an automated 200 ton press with it's an automated 200 ton press with
+automatic material feed now these automatic material feed now these automatic material feed now these
+pieces of information are important pieces of information are important pieces of information are important
+the cycle time for stamping is one the cycle time for stamping is one the cycle time for stamping is one
+second second second
+so 60 pieces per minute change over time so 60 pieces per minute change over time so 60 pieces per minute change over time
+is one hour is one hour is one hour
+and machine reliability is 85 and machine reliability is 85 and machine reliability is 85
+or uptime is 85 or uptime is 85 or uptime is 85
+observed inventory is also important so observed inventory is also important so observed inventory is also important so
+we have five days of coils before we have five days of coils before we have five days of coils before
+stamping stamping stamping
+4 600 pieces of type lh 4 600 pieces of type lh 4 600 pieces of type lh
+finished stamping and 2 400 finished stamping and 2 400 finished stamping and 2 400
+pieces of type rh finish stamping so pieces of type rh finish stamping so pieces of type rh finish stamping so
+this is the inventory before this is the inventory before this is the inventory before
+the stamping machine and this is the the stamping machine and this is the the stamping machine and this is the
+inventory that inventory that inventory that
+is produced by the stamping machine is produced by the stamping machine is produced by the stamping machine
+and still is waiting for and still is waiting for and still is waiting for
+spot welding now spot welding spot welding now spot welding spot welding now spot welding
+workstation one workstation one workstation one
+is dedicated to this product family it's is dedicated to this product family it's is dedicated to this product family it's
+a manual process with one operator a manual process with one operator a manual process with one operator
+cycle time is 39 seconds change over cycle time is 39 seconds change over cycle time is 39 seconds change over
+time is time is time is
+10 minutes reliability is 100 and 10 minutes reliability is 100 and 10 minutes reliability is 100 and
+absorbed inventory absorbed inventory absorbed inventory
+is 1100 pieces of lh and 600 is 1100 pieces of lh and 600 is 1100 pieces of lh and 600
+pieces of type rh then we have spot welding workstation 2 then we have spot welding workstation 2
+this is also dedicated to this product this is also dedicated to this product this is also dedicated to this product
+family family family
+it's also manual process with one it's also manual process with one it's also manual process with one
+operator but the cycle time is different operator but the cycle time is different operator but the cycle time is different
+it is 46 seconds it is 46 seconds it is 46 seconds
+change over time is the same 10 minutes change over time is the same 10 minutes change over time is the same 10 minutes
+reliability here is 80 reliability here is 80 reliability here is 80
+and inventory observed for this process and inventory observed for this process and inventory observed for this process
+is 1600 pieces of type lh and 850 pieces is 1600 pieces of type lh and 850 pieces is 1600 pieces of type lh and 850 pieces
+of type rh of type rh of type rh
+then there is assembly workstation one then there is assembly workstation one then there is assembly workstation one
+this is also manual process with one this is also manual process with one this is also manual process with one
+operator cycle time is 62 seconds operator cycle time is 62 seconds operator cycle time is 62 seconds
+there is no change over time because there is no change over time because there is no change over time because
+this is a manual process this is a manual process this is a manual process
+reliability is 100 percent and observe reliability is 100 percent and observe reliability is 100 percent and observe
+inventory is 1200 pieces of type lh and inventory is 1200 pieces of type lh and inventory is 1200 pieces of type lh and
+640 of type rh 640 of type rh 640 of type rh
+an assembly workstation 2 is also an assembly workstation 2 is also an assembly workstation 2 is also
+dedicated to this product family dedicated to this product family dedicated to this product family
+manual process with one operator cycle manual process with one operator cycle manual process with one operator cycle
+time here is 40 seconds time here is 40 seconds time here is 40 seconds
+change over time is none because it's a change over time is none because it's a change over time is none because it's a
+manual process reliability is hundred manual process reliability is hundred manual process reliability is hundred
+percent and observing percent and observing percent and observing
+20 is 27 100 pieces of type legend 20 is 27 100 pieces of type legend 20 is 27 100 pieces of type legend
+1440 pieces of type rh 1440 pieces of type rh 1440 pieces of type rh
+and finally we have the shipping and finally we have the shipping and finally we have the shipping
+department it removes parts from finnish department it removes parts from finnish department it removes parts from finnish
+goods warehouse and stages them for goods warehouse and stages them for goods warehouse and stages them for
+track shipment of the customer now we track shipment of the customer now we track shipment of the customer now we
+will draw the current will draw the current will draw the current
+state vsm so again we will draw state vsm so again we will draw state vsm so again we will draw
+the customer on the the customer on the the customer on the
+right side upper right corner so this is right side upper right corner so this is right side upper right corner so this is
+the symbol for the symbol for the symbol for
+the customer so that is state street the customer so that is state street the customer so that is state street
+assembly plant assembly plant assembly plant
+and then we have the data box that and then we have the data box that and then we have the data box that
+specifies the information specifies the information specifies the information
+uh the requirements for the customer so uh the requirements for the customer so uh the requirements for the customer so
+18 400 pieces per month 18 400 pieces per month 18 400 pieces per month
+12 000 of type l and 6400 type r 12 000 of type l and 6400 type r 12 000 of type l and 6400 type r
+the product is accounted in terms of the product is accounted in terms of the product is accounted in terms of
+trays trays trays
+so there are 20 pieces in a tray and so there are 20 pieces in a tray and so there are 20 pieces in a tray and
+this plant customer's plant operates in this plant customer's plant operates in this plant customer's plant operates in
+two ships two ships two ships
+then we draw the then we draw the then we draw the
+processes for so as we saw there is a five days so as we saw there is a five days
+inventory before stamping department so inventory before stamping department so inventory before stamping department so
+this is the icon for the process name of this is the icon for the process name of this is the icon for the process name of
+the process the process the process
+and then this is the data box specifying and then this is the data box specifying and then this is the data box specifying
+the data related to stamping so cycle the data related to stamping so cycle the data related to stamping so cycle
+time of one second change over time of time of one second change over time of time of one second change over time of
+one hour uptime or reliability of 85 one hour uptime or reliability of 85 one hour uptime or reliability of 85
+percent percent percent
+and this is the time for for the two and this is the time for for the two and this is the time for for the two
+shifts available shifts available shifts available
+and ep stand for every part every two and ep stand for every part every two and ep stand for every part every two
+weeks weeks weeks
+this is the inventory between stamping this is the inventory between stamping this is the inventory between stamping
+and and and
+welding station one and this was the welding station one and this was the welding station one and this was the
+observed inventory after stamping observed inventory after stamping observed inventory after stamping
+and these are the details for for and these are the details for for and these are the details for for
+welding workstation one i'm not reading welding workstation one i'm not reading welding workstation one i'm not reading
+them because them because them because
+i just saw this information on the i just saw this information on the i just saw this information on the
+previous slides previous slides previous slides
+again the observer inventory after again the observer inventory after again the observer inventory after
+welding station welding station welding station
+one and this is the the process icon for one and this is the the process icon for one and this is the the process icon for
+welding workstation two and this is the welding workstation two and this is the welding workstation two and this is the
+information about welding workstation information about welding workstation information about welding workstation
+two two two
+and same is about assembly workstation and same is about assembly workstation and same is about assembly workstation
+one one one
+and assembly workstation two and finally and assembly workstation two and finally and assembly workstation two and finally
+we have the shipping department we have the shipping department we have the shipping department
+and below this inventory icon and below this inventory icon and below this inventory icon
+we have written the inventory that is we have written the inventory that is we have written the inventory that is
+produced by this process so this is the produced by this process so this is the produced by this process so this is the
+inventory actually produced by assembly inventory actually produced by assembly inventory actually produced by assembly
+uh workstation two then we we draw the then we we draw the
+supplier so again supplier so again supplier so again
+the icon for the outside organizations the icon for the outside organizations the icon for the outside organizations
+so that is the same as it was for the so that is the same as it was for the so that is the same as it was for the
+customer customer customer
+so the material supplies is in so the material supplies is in so the material supplies is in
+in 500 feet coils and it is supplied in 500 feet coils and it is supplied in 500 feet coils and it is supplied
+every tuesday and thursday so you could every tuesday and thursday so you could every tuesday and thursday so you could
+see see see
+it is mentioned on this shipment icon the finished products actually supply to the finished products actually supply to
+the customers are supplied daily the customers are supplied daily the customers are supplied daily
+but the raw material is supplied by the but the raw material is supplied by the but the raw material is supplied by the
+supplier to acme is supplier to acme is supplier to acme is
+twice a week on tuesday and thursday so twice a week on tuesday and thursday so twice a week on tuesday and thursday so
+we can have this filled arrow or we can have this filled arrow or we can have this filled arrow or
+a hollow arrow to show the movement a hollow arrow to show the movement a hollow arrow to show the movement
+of material from supplier to the of material from supplier to the of material from supplier to the
+organization or organization or organization or
+or the movement of finished products or the movement of finished products or the movement of finished products
+from the organization to the customer so the supplier of raw material is so the supplier of raw material is
+identified with the factory icon as i identified with the factory icon as i identified with the factory icon as i
+mentioned mentioned mentioned
+it in this case they deliver 500 it in this case they deliver 500 it in this case they deliver 500
+foot coils and a track icon and uh foot coils and a track icon and uh foot coils and a track icon and uh
+and a broad arrow indicate movement of and a broad arrow indicate movement of and a broad arrow indicate movement of
+finished goods to the customer and raw finished goods to the customer and raw finished goods to the customer and raw
+material to the site as i mentioned so finally we draw the production so finally we draw the production
+control department control department control department
+and here you will see a lot of and here you will see a lot of and here you will see a lot of
+information flow so this is information flow so this is information flow so this is
+again the symbol for for a department or again the symbol for for a department or again the symbol for for a department or
+a process to a process to a process to
+do rectangles to rectangular boxes do rectangles to rectangular boxes do rectangles to rectangular boxes
+joined together joined together joined together
+so you could see that there is a 1960 so you could see that there is a 1960 so you could see that there is a 1960
+and 30-day forecast and 30-day forecast and 30-day forecast
+from the customer to the production from the customer to the production from the customer to the production
+control department control department control department
+and there is a daily confirmed order and there is a daily confirmed order and there is a daily confirmed order
+from from from
+other customers to acme through its other customers to acme through its other customers to acme through its
+production control department this production control department this production control department this
+production control department production control department production control department
+delivers six-week forecasts to its delivers six-week forecasts to its delivers six-week forecasts to its
+supplier that is michigan steel company supplier that is michigan steel company supplier that is michigan steel company
+as well as weekly confirmed order as well as weekly confirmed order as well as weekly confirmed order
+to the supplier and there are to the supplier and there are to the supplier and there are
+weekly build schedules and weekly weekly build schedules and weekly weekly build schedules and weekly
+requirements requirements requirements
+communicated from this production communicated from this production communicated from this production
+control department to all departments control department to all departments control department to all departments
+of acme so that is the weekly schedule of acme so that is the weekly schedule of acme so that is the weekly schedule
+and here actually the head of the arrow and here actually the head of the arrow and here actually the head of the arrow
+is missing is missing is missing
+sorry for that so this is the push arrow so that is showing the material flow so that is showing the material flow
+between departments of acme along with between departments of acme along with between departments of acme along with
+this symbol for this symbol for this symbol for
+inventory and again below inventory and again below inventory and again below
+these processes are the data boxes for these processes are the data boxes for these processes are the data boxes for
+for each of the process for each of the process for each of the process
+so push arrow symbol of inventory so push arrow symbol of inventory so push arrow symbol of inventory
+and the amount of inventory so this is and the amount of inventory so this is and the amount of inventory so this is
+uh almost the complete vsm we are uh almost the complete vsm we are uh almost the complete vsm we are
+missing just timeline so far missing just timeline so far missing just timeline so far
+so moving from right so moving from right so moving from right
+the customer its the customer its the customer its
+requirements then flow of information so requirements then flow of information so requirements then flow of information so
+this symbol this symbol this symbol
+is for electronic information flow is for electronic information flow is for electronic information flow
+and these symbols are for and then on the on the left side we have and then on the on the left side we have
+the the the
+supplier and these are the departments supplier and these are the departments supplier and these are the departments
+of acme and flow is shown from left to of acme and flow is shown from left to of acme and flow is shown from left to
+right now finally the timeline now finally the timeline
+so there was a five days of inventory so there was a five days of inventory so there was a five days of inventory
+uh before the stamping department the uh before the stamping department the uh before the stamping department the
+cycle time of stamping was one cycle time of stamping was one cycle time of stamping was one
+second the cycle time for welding second the cycle time for welding second the cycle time for welding
+station one was 39 for welding station station one was 39 for welding station station one was 39 for welding station
+two it was 46 two it was 46 two it was 46
+assembly one it was 62 and for assembly assembly one it was 62 and for assembly assembly one it was 62 and for assembly
+two it was 40 seconds two it was 40 seconds two it was 40 seconds
+now we have simply converted the now we have simply converted the now we have simply converted the
+inventory between different processes inventory between different processes inventory between different processes
+into into days so into into days so into into days so
+for example here the requirement for for example here the requirement for for example here the requirement for
+the customer was 18 400 pieces per month the customer was 18 400 pieces per month the customer was 18 400 pieces per month
+so so so
+that 18 400 pieces per month and that 18 400 pieces per month and that 18 400 pieces per month and
+and the organization works 20 days a and the organization works 20 days a and the organization works 20 days a
+month so 18 month so 18 month so 18
+400 over 400 over 400 over
+20 that will be equal to 920 20 that will be equal to 920 20 that will be equal to 920
+pieces per day so that is the daily pieces per day so that is the daily pieces per day so that is the daily
+requirement requirement requirement
+of of state street assembly plant of of state street assembly plant of of state street assembly plant
+now the work in process inventory now the work in process inventory now the work in process inventory
+between stamping and between stamping and between stamping and
+the welding station one is the welding station one is the welding station one is
+4600 plus 2400 4600 plus 2400 4600 plus 2400
+so that turns out to be 000 so that so that turns out to be 000 so that so that turns out to be 000 so that
+divided by 920 will give us divided by 920 will give us divided by 920 will give us
+the work work in process inventory in the work work in process inventory in the work work in process inventory in
+terms of days so that will be equal to terms of days so that will be equal to terms of days so that will be equal to
+4 600 plus 2400 4 600 plus 2400 4 600 plus 2400
+divided by 920 divided by 920 divided by 920
+that we had here so that will turn out that we had here so that will turn out that we had here so that will turn out
+to be to be to be
+7.6 7.6 so this inventory of 7000 7.6 so this inventory of 7000
+brackets between stamping and welding brackets between stamping and welding brackets between stamping and welding
+station 1 is worth station 1 is worth station 1 is worth
+an inventory of 7.6 days an inventory of 7.6 days an inventory of 7.6 days
+similarly between welding station 1 and similarly between welding station 1 and similarly between welding station 1 and
+welding station 2 welding station 2 welding station 2
+we have 1100 plus 600 so that is 1700 we have 1100 plus 600 so that is 1700 we have 1100 plus 600 so that is 1700
+divided by 920 so that is divided by 920 so that is divided by 920 so that is
+equal to 1.88 so the inventory of 1700 so the inventory of 1700
+brackets between welding station 1 and brackets between welding station 1 and brackets between welding station 1 and
+world welding station 2 world welding station 2 world welding station 2
+is equivalent to an inventory of 1.8 is equivalent to an inventory of 1.8 is equivalent to an inventory of 1.8
+days days days
+and similarly we can do the same for and similarly we can do the same for and similarly we can do the same for
+for this work in process inventory so for this work in process inventory so for this work in process inventory so
+that will be equal to 2450 so 1600 2450 so 1600
+plus 850 plus 850 plus 850
+divided by 920 so that will be equal to and similarly this one uh and similarly this one uh
+18 040 divided by 920 18 040 divided by 920 18 040 divided by 920
+will be equal to a work work in process will be equal to a work work in process will be equal to a work work in process
+inventive worth inventive worth inventive worth
+two days and finally two days and finally two days and finally
+we have this 2700 sorry 2700 we have this 2700 sorry 2700 we have this 2700 sorry 2700
+plus 1440 divided by 920 plus 1440 divided by 920 plus 1440 divided by 920
+so that will be equal to 4.5 so that will be equal to 4.5 so that will be equal to 4.5
+so if we add these together they all so if we add these together they all so if we add these together they all
+turn out to be 23.6 days so in other turn out to be 23.6 days so in other turn out to be 23.6 days so in other
+words we can say that words we can say that words we can say that
+the raw material starting from here the raw material starting from here the raw material starting from here
+till this final process of till this final process of till this final process of
+assembly before shipping assembly before shipping assembly before shipping
+takes 23.6 days so the takes 23.6 days so the takes 23.6 days so the
+product lead time actually total flow product lead time actually total flow product lead time actually total flow
+time time time
+of the product within the factory is of the product within the factory is of the product within the factory is
+23.6 days 23.6 days 23.6 days
+and more importantly here is that the and more importantly here is that the and more importantly here is that the
+value adding time is just value adding time is just value adding time is just
+188 seconds so that is a big 188 seconds so that is a big 188 seconds so that is a big
+big contrast so if you if you make some big contrast so if you if you make some big contrast so if you if you make some
+calculations calculations calculations
+so we saw somewhere here actually so we saw somewhere here actually so we saw somewhere here actually
+that the available time at each that the available time at each that the available time at each
+workstation is workstation is workstation is
+actually two shifts so that turns out to actually two shifts so that turns out to actually two shifts so that turns out to
+be about be about be about
+this 27 600 seconds but the value-adding time throughout the but the value-adding time throughout the
+whole whole whole
+value stream is just 188 seconds value stream is just 188 seconds value stream is just 188 seconds
+within the organization within acme it within the organization within acme it within the organization within acme it
+is just 188 seconds is just 188 seconds is just 188 seconds
+while we have 27 600 seconds available while we have 27 600 seconds available while we have 27 600 seconds available
+at each workstation so in simple words at each workstation so in simple words at each workstation so in simple words
+a lot of time is actually being wasted a lot of time is actually being wasted a lot of time is actually being wasted
+between processes between processes between processes
+there is a lot of weight or a lot of q there is a lot of weight or a lot of q there is a lot of weight or a lot of q
+is there is there is there
+between processes so the time spent between processes so the time spent between processes so the time spent
+within the organization is too much within the organization is too much within the organization is too much
+and the value adding time is too small and the value adding time is too small and the value adding time is too small
+so so so
+this will also result in actually low this will also result in actually low this will also result in actually low
+inventory turnover so that is actually inventory turnover so that is actually inventory turnover so that is actually
+how fast the how fast the how fast the
+raw material starting from here and these these coils starting from here and these these coils
+is converted into the finished product is converted into the finished product is converted into the finished product
+here so the faster it is done the higher here so the faster it is done the higher here so the faster it is done the higher
+is the inventory turnover the slower it is the inventory turnover the slower it is the inventory turnover the slower it
+is done the lower is invented turnover is done the lower is invented turnover is done the lower is invented turnover
+so we can think about it we can so we can think about it we can so we can think about it we can
+analyze this system using different analyze this system using different analyze this system using different
+tools of lean tools of lean tools of lean
+and see how we can improve with these and see how we can improve with these and see how we can improve with these
+processes because there is processes because there is processes because there is
+a lot of imbalance so you can see a lot of imbalance so you can see a lot of imbalance so you can see
+actually actually actually
+there is a lot of there is a lot of there is a lot of
+mura as well in this case mura as well in this case mura as well in this case
+there is a lot of weight there there is there is a lot of weight there there is there is a lot of weight there there is
+a lot of q a lot of q a lot of q
+but there is a lot of unbalance uh but there is a lot of unbalance uh but there is a lot of unbalance uh
+there is a lot of imbalance in the there is a lot of imbalance in the there is a lot of imbalance in the
+system as well so a lot of work in system as well so a lot of work in system as well so a lot of work in
+process inventory here process inventory here process inventory here
+relatively less here but still it is a relatively less here but still it is a relatively less here but still it is a
+lot lot lot
+and of course you can see the difference and of course you can see the difference and of course you can see the difference
+of of of
+cycle time here as well one second in cycle time here as well one second in cycle time here as well one second in
+stamping but 39 stamping but 39 stamping but 39
+in welding station 1 and 46 62 40 so in welding station 1 and 46 62 40 so in welding station 1 and 46 62 40 so
+there is there is there is
+a lot of mura in this system as well a lot of mura in this system as well a lot of mura in this system as well
+so maybe practically speaking the so maybe practically speaking the so maybe practically speaking the
+assembly department assembly department assembly department
+one may have to work harder because of one may have to work harder because of one may have to work harder because of
+the higher cycle time as compared to others so cycle time as compared to others so
+eventually eventually eventually
+we may have mori in the system as well we may have mori in the system as well we may have mori in the system as well
+so the slower department will have to so the slower department will have to so the slower department will have to
+work harder work harder work harder
+in order to meet the customer in order to meet the customer in order to meet the customer
+requirements requirements requirements
+so we can further analyze it so we can further analyze it so we can further analyze it
+and see where improvements can be made and see where improvements can be made and see where improvements can be made
+and how we can move from this current and how we can move from this current and how we can move from this current
+state to the future state vsm state to the future state vsm state to the future state vsm
+and you can follow the video given in and you can follow the video given in and you can follow the video given in
+the description actually the description actually the description actually
+to see how the future state for acme to see how the future state for acme to see how the future state for acme
+was drawn thank you very much 

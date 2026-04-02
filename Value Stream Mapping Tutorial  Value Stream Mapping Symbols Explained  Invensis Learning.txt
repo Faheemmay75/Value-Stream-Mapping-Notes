@@ -1,0 +1,778 @@
+value stream mapping vsm is defined as a value stream mapping vsm is defined as a
+lean tool that employs a flowchart lean tool that employs a flowchart lean tool that employs a flowchart
+documenting every step in the process documenting every step in the process documenting every step in the process
+many lean practitioners see vsm as a many lean practitioners see vsm as a many lean practitioners see vsm as a
+fundamental tool to identify waste fundamental tool to identify waste fundamental tool to identify waste
+reduce process cycle times and implement reduce process cycle times and implement reduce process cycle times and implement
+process improvement process improvement process improvement
+thus today's video is about value stream thus today's video is about value stream thus today's video is about value stream
+mapping hello everyone this is george from hello everyone this is george from
+invensis learning invensis learning invensis learning
+welcome to our youtube channel let's start our discussion by knowing let's start our discussion by knowing
+what value stream mapping is what value stream mapping is what value stream mapping is
+then we shall take a trip into the then we shall take a trip into the then we shall take a trip into the
+history of value stream mapping history of value stream mapping history of value stream mapping
+then to understand more about value then to understand more about value then to understand more about value
+stream mapping let us discuss some of stream mapping let us discuss some of stream mapping let us discuss some of
+its features its features its features
+then we shall move to know the then we shall move to know the then we shall move to know the
+advantages of value stream mapping advantages of value stream mapping advantages of value stream mapping
+then we shall see where to use vsm next then we shall see where to use vsm next then we shall see where to use vsm next
+we shall talk about vsm symbols and we shall talk about vsm symbols and we shall talk about vsm symbols and
+understand how to do value stream understand how to do value stream understand how to do value stream
+mapping mapping mapping
+lastly we shall build a use case for the lastly we shall build a use case for the lastly we shall build a use case for the
+same and understand it better same and understand it better same and understand it better
+now without any ado we shall begin the now without any ado we shall begin the now without any ado we shall begin the
+video video video
+let us start by understanding the let us start by understanding the let us start by understanding the
+simpler term value stream mapping simpler term value stream mapping simpler term value stream mapping
+so what is value stream mapping so what is value stream mapping so what is value stream mapping
+value stream mapping is a method for value stream mapping is a method for value stream mapping is a method for
+analyzing the current state and analyzing the current state and analyzing the current state and
+accordingly redesign the future state accordingly redesign the future state accordingly redesign the future state
+for the process so that it takes the for the process so that it takes the for the process so that it takes the
+product from start to finish with product from start to finish with product from start to finish with
+minimal waste minimal waste minimal waste
+in general terms value stream mapping is in general terms value stream mapping is in general terms value stream mapping is
+defined as one of the lean management defined as one of the lean management defined as one of the lean management
+tools mainly used to visualize a tools mainly used to visualize a tools mainly used to visualize a
+production process that helps in production process that helps in production process that helps in
+increasing the value of both product and increasing the value of both product and increasing the value of both product and
+service by identifying bottlenecks and service by identifying bottlenecks and service by identifying bottlenecks and
+eliminating waste eliminating waste eliminating waste
+thus it helps you review the steps thus it helps you review the steps thus it helps you review the steps
+within the process that takes the within the process that takes the within the process that takes the
+product from beginning to end so that product from beginning to end so that product from beginning to end so that
+you can discover ways to eliminate you can discover ways to eliminate you can discover ways to eliminate
+defects and make the process defects and make the process defects and make the process
+as lean as possible reducing waste and as lean as possible reducing waste and as lean as possible reducing waste and
+making your process as lean as possible making your process as lean as possible making your process as lean as possible
+increases efficiency and productivity increases efficiency and productivity increases efficiency and productivity
+while also allowing waste to be more while also allowing waste to be more while also allowing waste to be more
+easily identified easily identified easily identified
+value stream mapping is part of the six value stream mapping is part of the six value stream mapping is part of the six
+sigma methodology for going lean sigma methodology for going lean sigma methodology for going lean
+to understand this you need to be aware to understand this you need to be aware to understand this you need to be aware
+of two elements value-added elements and of two elements value-added elements and of two elements value-added elements and
+non-value-added elements non-value-added elements non-value-added elements
+to know about these you must get to know to know about these you must get to know to know about these you must get to know
+eight types of waste elements eight types of waste elements eight types of waste elements
+the first waste found is defects the first waste found is defects the first waste found is defects
+defects may be incomplete or inaccurate defects may be incomplete or inaccurate defects may be incomplete or inaccurate
+products services or information products services or information products services or information
+because of this products or services because of this products or services because of this products or services
+fail and it requires rework fail and it requires rework fail and it requires rework
+review or retesting time and cost review or retesting time and cost review or retesting time and cost
+resources get wasted due to this resources get wasted due to this resources get wasted due to this
+one way to get rid of this is to have one way to get rid of this is to have one way to get rid of this is to have
+clear operating procedures or clear operating procedures or clear operating procedures or
+specifications or try to improve quality specifications or try to improve quality specifications or try to improve quality
+assurance steps by utilizing automated assurance steps by utilizing automated assurance steps by utilizing automated
+systems or any other new technologies systems or any other new technologies systems or any other new technologies
+the next one is overproduction the next one is overproduction the next one is overproduction
+overproduction means making something overproduction means making something overproduction means making something
+like products earlier or faster than like products earlier or faster than like products earlier or faster than
+needed or manufacturing more products needed or manufacturing more products needed or manufacturing more products
+than what is required than what is required than what is required
+some of them would be raw materials that some of them would be raw materials that some of them would be raw materials that
+are not required are not required are not required
+work in progress or finished goods work in progress or finished goods work in progress or finished goods
+without having adequate demand in the without having adequate demand in the without having adequate demand in the
+market market market
+the best way to get rid of this waste the best way to get rid of this waste the best way to get rid of this waste
+would be by reducing large batches would be by reducing large batches would be by reducing large batches
+building trusted supplier relationships building trusted supplier relationships building trusted supplier relationships
+using value stream mapping using value stream mapping using value stream mapping
+process mapping and other good process mapping and other good process mapping and other good
+analytical tools analytical tools analytical tools
+then we have waiting then we have waiting then we have waiting
+waiting is that idle time while waiting waiting is that idle time while waiting waiting is that idle time while waiting
+for materials equipment for materials equipment for materials equipment
+parts people or information machine parts people or information machine parts people or information machine
+downtime downtime downtime
+system downtime slow system response system downtime slow system response system downtime slow system response
+time time time
+waiting on approvals waiting for waiting on approvals waiting for waiting on approvals waiting for
+material from vendors or for information material from vendors or for information material from vendors or for information
+from customers are all from customers are all from customers are all
+included under this type of wastes the included under this type of wastes the included under this type of wastes the
+solutions that could help them to remove solutions that could help them to remove solutions that could help them to remove
+this waste would be to utilize planning this waste would be to utilize planning this waste would be to utilize planning
+and scheduling solutions for better and scheduling solutions for better and scheduling solutions for better
+timing timing timing
+upgrade systems to present trends use upgrade systems to present trends use upgrade systems to present trends use
+crm and erp software for streamline flow crm and erp software for streamline flow crm and erp software for streamline flow
+of data and better communication of data and better communication of data and better communication
+next in the list we have non-utilized next in the list we have non-utilized next in the list we have non-utilized
+talent talent talent
+non-utilized talent is the experience non-utilized talent is the experience non-utilized talent is the experience
+skills skills skills
+knowledge or creativity of your team knowledge or creativity of your team knowledge or creativity of your team
+that is not used to the full extent that is not used to the full extent that is not used to the full extent
+like the employees not listening to team like the employees not listening to team like the employees not listening to team
+members improvement suggestions members improvement suggestions members improvement suggestions
+or not recognizing employee or not recognizing employee or not recognizing employee
+contributions strengths contributions strengths contributions strengths
+and talents to eliminate this encourage and talents to eliminate this encourage and talents to eliminate this encourage
+employee suggestions employee suggestions employee suggestions
+provide cross training form worker teams provide cross training form worker teams provide cross training form worker teams
+to solve problems to solve problems to solve problems
+encourage employees to take ownership of encourage employees to take ownership of encourage employees to take ownership of
+their processes that can promote their processes that can promote their processes that can promote
+involvement involvement involvement
+the next type of waste is transportation the next type of waste is transportation the next type of waste is transportation
+excess excess excess
+transportation excess is the unnecessary transportation excess is the unnecessary transportation excess is the unnecessary
+movement of products movement of products movement of products
+equipment or materials that have been equipment or materials that have been equipment or materials that have been
+manufactured excessively manufactured excessively manufactured excessively
+the main reason for this is poor layouts the main reason for this is poor layouts the main reason for this is poor layouts
+that require extra forklift movement that require extra forklift movement that require extra forklift movement
+or maybe the multiple storage locations or maybe the multiple storage locations or maybe the multiple storage locations
+cause excess transportation of materials cause excess transportation of materials cause excess transportation of materials
+one method to eliminate this waste is by one method to eliminate this waste is by one method to eliminate this waste is by
+reducing distances items must reducing distances items must reducing distances items must
+travel and addressing space issues by travel and addressing space issues by travel and addressing space issues by
+using process maps using process maps using process maps
+the next one is inventory excess the next one is inventory excess the next one is inventory excess
+inventory excess is the over inventory excess is the over inventory excess is the over
+accumulation of stock beyond what is accumulation of stock beyond what is accumulation of stock beyond what is
+necessary to serve the customer necessary to serve the customer necessary to serve the customer
+some of the examples of this type of some of the examples of this type of some of the examples of this type of
+waste include stock and work in a waste include stock and work in a waste include stock and work in a
+process that exceeds what is necessary process that exceeds what is necessary process that exceeds what is necessary
+for just in time or excess inventory for just in time or excess inventory for just in time or excess inventory
+buildup buildup buildup
+one better way is to utilize an one better way is to utilize an one better way is to utilize an
+inventory management system for better inventory management system for better inventory management system for better
+coordination coordination coordination
+planning and reduction of inventory set planning and reduction of inventory set planning and reduction of inventory set
+purchasing rules purchasing rules purchasing rules
+use fifo to reduce obsolescence next in use fifo to reduce obsolescence next in use fifo to reduce obsolescence next in
+the list the list the list
+we have motion access any movement by we have motion access any movement by we have motion access any movement by
+the team that is not of value to the the team that is not of value to the the team that is not of value to the
+customer is called motion excess customer is called motion excess customer is called motion excess
+repetitive keystrokes extra walking repetitive keystrokes extra walking repetitive keystrokes extra walking
+sorting sorting sorting
+stacking searching creates and stacking searching creates and stacking searching creates and
+efficiency are all included here efficiency are all included here efficiency are all included here
+sources of eliminating this would be to sources of eliminating this would be to sources of eliminating this would be to
+eliminate double data entry by eliminate double data entry by eliminate double data entry by
+integrating systems integrating systems integrating systems
+reduce extra motions that lengthen the reduce extra motions that lengthen the reduce extra motions that lengthen the
+duration of the task duration of the task duration of the task
+the last type of waste is found to be the last type of waste is found to be the last type of waste is found to be
+excess processing excess processing excess processing
+any additional steps in a process that any additional steps in a process that any additional steps in a process that
+do not add value to the customer are do not add value to the customer are do not add value to the customer are
+called excess called excess called excess
+processing examples for this type of processing examples for this type of processing examples for this type of
+waste would be waste would be waste would be
+reformatting adding extra unneeded reformatting adding extra unneeded reformatting adding extra unneeded
+features continuing to do something of features continuing to do something of features continuing to do something of
+low value because it's always been done low value because it's always been done low value because it's always been done
+that way that way that way
+etc so to get rid of this waste identify etc so to get rid of this waste identify etc so to get rid of this waste identify
+what is needed and why what is needed and why what is needed and why
+automate generate and send reports automate generate and send reports automate generate and send reports
+directly out of the system rather than directly out of the system rather than directly out of the system rather than
+recreating as spreadsheets recreating as spreadsheets recreating as spreadsheets
+remove extra steps that add no value any remove extra steps that add no value any remove extra steps that add no value any
+process that includes these waste process that includes these waste process that includes these waste
+elements is a non-value process elements is a non-value process elements is a non-value process
+these won't satisfy any customers but these won't satisfy any customers but these won't satisfy any customers but
+the manufacturing industry includes this the manufacturing industry includes this the manufacturing industry includes this
+similarly those aspects which customers similarly those aspects which customers similarly those aspects which customers
+like to buy based on quality like to buy based on quality like to buy based on quality
+time and price become value-added time and price become value-added time and price become value-added
+elements a stream is formed including elements a stream is formed including elements a stream is formed including
+these value-added elements from design these value-added elements from design these value-added elements from design
+to delivery to delivery to delivery
+then this stream creates value for the then this stream creates value for the then this stream creates value for the
+customer mapping this stream of value is customer mapping this stream of value is customer mapping this stream of value is
+called value stream mapping history of called value stream mapping history of called value stream mapping history of
+value stream mapping value stream mapping value stream mapping
+in the beginning stages value stream in the beginning stages value stream in the beginning stages value stream
+mapping was considered a minor tool in mapping was considered a minor tool in mapping was considered a minor tool in
+toyota toyota toyota
+it has been around for quite a while it has been around for quite a while it has been around for quite a while
+even though it's only recently being even though it's only recently being even though it's only recently being
+adopted by many of them adopted by many of them adopted by many of them
+as the lean principles got popular in as the lean principles got popular in as the lean principles got popular in
+the manufacturing industries of america the manufacturing industries of america the manufacturing industries of america
+so did value stream mapping it also got so did value stream mapping it also got so did value stream mapping it also got
+spread across other industries like spread across other industries like spread across other industries like
+software software software
+it operations and even marketing the it operations and even marketing the it operations and even marketing the
+book named the machine that changed the book named the machine that changed the book named the machine that changed the
+world in the year 1990 written by james world in the year 1990 written by james world in the year 1990 written by james
+womack womack womack
+daniel jones and daniel ruse first daniel jones and daniel ruse first daniel jones and daniel ruse first
+introduced the term value stream introduced the term value stream introduced the term value stream
+the methodology was then popularized by the methodology was then popularized by the methodology was then popularized by
+the same authors through the booklean the same authors through the booklean the same authors through the booklean
+thinking thinking thinking
+they mentioned that the value stream was they mentioned that the value stream was they mentioned that the value stream was
+the sequence of activities an the sequence of activities an the sequence of activities an
+organization undertakes to deliver on a organization undertakes to deliver on a organization undertakes to deliver on a
+customer request customer request customer request
+the invention of value stream mapping is the invention of value stream mapping is the invention of value stream mapping is
+attributed to toyota motor corporation attributed to toyota motor corporation attributed to toyota motor corporation
+toyota success and use of lead toyota success and use of lead toyota success and use of lead
+manufacturing practices help manufacturing practices help manufacturing practices help
+promote value stream mapping as a modern promote value stream mapping as a modern promote value stream mapping as a modern
+best practice for high efficiency best practice for high efficiency best practice for high efficiency
+business teams during the 1990s business teams during the 1990s business teams during the 1990s
+the modern western view of value stream the modern western view of value stream the modern western view of value stream
+mapping almost took on a life on its own mapping almost took on a life on its own mapping almost took on a life on its own
+and in the western world vsm nowadays and in the western world vsm nowadays and in the western world vsm nowadays
+features much more prominently than the features much more prominently than the features much more prominently than the
+authors ever imagined authors ever imagined authors ever imagined
+and sometimes even more than they wanted and sometimes even more than they wanted and sometimes even more than they wanted
+after getting to know the history of after getting to know the history of after getting to know the history of
+value stream mapping value stream mapping value stream mapping
+let us get to know the features of them let us get to know the features of them let us get to know the features of them
+features of value stream mapping features of value stream mapping features of value stream mapping
+vsm is one of the tremendous tools that vsm is one of the tremendous tools that vsm is one of the tremendous tools that
+help to determine how to improve help to determine how to improve help to determine how to improve
+delivery chains that include complex delivery chains that include complex delivery chains that include complex
+processes processes processes
+if you are working on a complex process if you are working on a complex process if you are working on a complex process
+then vsm can help you to create one of then vsm can help you to create one of then vsm can help you to create one of
+them with a comprehensive view and them with a comprehensive view and them with a comprehensive view and
+understanding of the entire process understanding of the entire process understanding of the entire process
+thus its features are amazing now let us thus its features are amazing now let us thus its features are amazing now let us
+see some of them see some of them see some of them
+value stream mapping is a powerful value stream mapping is a powerful value stream mapping is a powerful
+visual planning tool that identifies the visual planning tool that identifies the visual planning tool that identifies the
+areas of improvement and finds a way to areas of improvement and finds a way to areas of improvement and finds a way to
+improve them improve them improve them
+also it tries to improve the efficiency also it tries to improve the efficiency also it tries to improve the efficiency
+and performance of the system and performance of the system and performance of the system
+upon that once can use this value stream upon that once can use this value stream upon that once can use this value stream
+mapping to track the actual system mapping to track the actual system mapping to track the actual system
+and find ways to make your processes and find ways to make your processes and find ways to make your processes
+even more efficient even more efficient even more efficient
+in addition to that it also identifies in addition to that it also identifies in addition to that it also identifies
+and eliminates lean wastes and eliminates lean wastes and eliminates lean wastes
+vsm represents a top-down overview of vsm represents a top-down overview of vsm represents a top-down overview of
+your business processes your business processes your business processes
+and also is a visual representation of and also is a visual representation of and also is a visual representation of
+all the value-added elements all the value-added elements all the value-added elements
+now that you are aware of the features now that you are aware of the features now that you are aware of the features
+of vsm let us take a look at their of vsm let us take a look at their of vsm let us take a look at their
+benefits benefits benefits
+advantages of value stream mapping value advantages of value stream mapping value advantages of value stream mapping value
+stream mapping is one of the lean stream mapping is one of the lean stream mapping is one of the lean
+techniques that is used in many techniques that is used in many techniques that is used in many
+industries and businesses industries and businesses industries and businesses
+the main purpose is to view the entirety the main purpose is to view the entirety the main purpose is to view the entirety
+of a process flow from start to finish of a process flow from start to finish of a process flow from start to finish
+and create a plan to optimize and create a plan to optimize and create a plan to optimize
+efforts in getting the company to its efforts in getting the company to its efforts in getting the company to its
+desired outcomes by illustrating the desired outcomes by illustrating the desired outcomes by illustrating the
+current state current state current state
+a value stream map allows you to know a value stream map allows you to know a value stream map allows you to know
+where there are current gaps where there are current gaps where there are current gaps
+once you establish inefficient or once you establish inefficient or once you establish inefficient or
+undesirable activities undesirable activities undesirable activities
+you can identify opportunities in a you can identify opportunities in a you can identify opportunities in a
+future state map and develop an future state map and develop an future state map and develop an
+implementation plan to achieve your implementation plan to achieve your implementation plan to achieve your
+goals goals goals
+some of the main reasons for using value some of the main reasons for using value some of the main reasons for using value
+stream mapping are stream mapping are stream mapping are
+eliminating ways to improve the company eliminating ways to improve the company eliminating ways to improve the company
+is the bottom line for value stream is the bottom line for value stream is the bottom line for value stream
+mapping mapping mapping
+by using a value stream map one can by using a value stream map one can by using a value stream map one can
+visualize how end-to-end visualize how end-to-end visualize how end-to-end
+operations work in every process value operations work in every process value operations work in every process value
+stream mapping is a quick and easy to stream mapping is a quick and easy to stream mapping is a quick and easy to
+learn tool learn tool learn tool
+it identifies non-value-added elements it identifies non-value-added elements it identifies non-value-added elements
+that are termed waste that are termed waste that are termed waste
+value stream mapping also improves value stream mapping also improves value stream mapping also improves
+cross-functional collaboration and cross-functional collaboration and cross-functional collaboration and
+improves the end product quality improves the end product quality improves the end product quality
+it then helps define bottle marks and it then helps define bottle marks and it then helps define bottle marks and
+waste within the process waste within the process waste within the process
+vsm is an inexpensive tool and can be vsm is an inexpensive tool and can be vsm is an inexpensive tool and can be
+easily critiqued by your workforce easily critiqued by your workforce easily critiqued by your workforce
+also vsm is not just used in also vsm is not just used in also vsm is not just used in
+manufacturing but can be applied for manufacturing but can be applied for manufacturing but can be applied for
+offices offices offices
+service industries healthcare etc value service industries healthcare etc value service industries healthcare etc value
+stream app just not gives an idea on stream app just not gives an idea on stream app just not gives an idea on
+lean project management by identifying lean project management by identifying lean project management by identifying
+the current state of affairs the current state of affairs the current state of affairs
+but it also helps in mapping the current but it also helps in mapping the current but it also helps in mapping the current
+state by visualizing an ideal state of state by visualizing an ideal state of state by visualizing an ideal state of
+operations in project management operations in project management operations in project management
+giving everyone in the organization a giving everyone in the organization a giving everyone in the organization a
+tangible goal to work towards tangible goal to work towards tangible goal to work towards
+thus vsm is a workplace efficiency tool thus vsm is a workplace efficiency tool thus vsm is a workplace efficiency tool
+designed to combine material processing designed to combine material processing designed to combine material processing
+steps with information flow along with steps with information flow along with steps with information flow along with
+other important related data other important related data other important related data
+vsm is an essential lean tool for an vsm is an essential lean tool for an vsm is an essential lean tool for an
+organization wanting to plan organization wanting to plan organization wanting to plan
+implement and improve while on its lean implement and improve while on its lean implement and improve while on its lean
+journey vsm helps users create a solid journey vsm helps users create a solid journey vsm helps users create a solid
+implementation plan that will maximize implementation plan that will maximize implementation plan that will maximize
+their available resources their available resources their available resources
+and help ensure that materials and time and help ensure that materials and time and help ensure that materials and time
+are used efficiently are used efficiently are used efficiently
+after understanding the advantages of after understanding the advantages of after understanding the advantages of
+vsm let us now see where all it can be vsm let us now see where all it can be vsm let us now see where all it can be
+used used used
+where to use value stream mapping value where to use value stream mapping value where to use value stream mapping value
+stream mapping is usually associated stream mapping is usually associated stream mapping is usually associated
+with lean manufacturing but has already with lean manufacturing but has already with lean manufacturing but has already
+discussed this methodology is used in discussed this methodology is used in discussed this methodology is used in
+various fields various fields various fields
+including service related industries including service related industries including service related industries
+administrative and office processes administrative and office processes administrative and office processes
+and software development the value and software development the value and software development the value
+stream app is usually used to represent stream app is usually used to represent stream app is usually used to represent
+the process flow or the material the process flow or the material the process flow or the material
+flow graphically this is done to flow graphically this is done to flow graphically this is done to
+understand each process properly and understand each process properly and understand each process properly and
+make sure that it's performing make sure that it's performing make sure that it's performing
+accordingly accordingly accordingly
+but let us now see when and where should but let us now see when and where should but let us now see when and where should
+we use value stream mapping we use value stream mapping we use value stream mapping
+when you should draw a value stream map when you should draw a value stream map when you should draw a value stream map
+a value stream app is a flow diagram of a value stream app is a flow diagram of a value stream app is a flow diagram of
+the material and information flow the material and information flow the material and information flow
+it then helps you visualize and it then helps you visualize and it then helps you visualize and
+understand the material and information understand the material and information understand the material and information
+flow flow flow
+this can be done for both the current this can be done for both the current this can be done for both the current
+state and also for the future desired state and also for the future desired state and also for the future desired
+state state state
+as such value stream maps can help you as such value stream maps can help you as such value stream maps can help you
+with understanding the flow of with understanding the flow of with understanding the flow of
+information and material information and material information and material
+it can help you to see problems and it can help you to see problems and it can help you to see problems and
+inconsistencies inconsistencies inconsistencies
+common issues where value stream mapping common issues where value stream mapping common issues where value stream mapping
+is often used would be is often used would be is often used would be
+firstly we have while designing a new firstly we have while designing a new firstly we have while designing a new
+manufacturing line manufacturing line manufacturing line
+where you need to create a process flow where you need to create a process flow where you need to create a process flow
+as a part of as a part of as a part of
+the process here you can make use of the process here you can make use of the process here you can make use of
+value stream mapping value stream mapping value stream mapping
+next we have for improving the system next we have for improving the system next we have for improving the system
+sometimes the flow of material will not sometimes the flow of material will not sometimes the flow of material will not
+yield the result which the company was yield the result which the company was yield the result which the company was
+looking for looking for looking for
+also sometimes information about an also sometimes information about an also sometimes information about an
+existing line in a flow shop is not that existing line in a flow shop is not that existing line in a flow shop is not that
+proper proper proper
+in those cases value stream mapping can in those cases value stream mapping can in those cases value stream mapping can
+be used be used be used
+at last we can use value stream mapping at last we can use value stream mapping at last we can use value stream mapping
+to reduce unevenness to reduce unevenness to reduce unevenness
+mora in the material and information mora in the material and information mora in the material and information
+flow of flow shops flow of flow shops flow of flow shops
+similarly value stream mapping can be similarly value stream mapping can be similarly value stream mapping can be
+used anywhere where the process has to used anywhere where the process has to used anywhere where the process has to
+get updated or reduce the defects get updated or reduce the defects get updated or reduce the defects
+or many other places but please keep in or many other places but please keep in or many other places but please keep in
+mind that depending on the exact problem mind that depending on the exact problem mind that depending on the exact problem
+you try to solve you try to solve you try to solve
+the maps can look differently now that the maps can look differently now that the maps can look differently now that
+you know where vsm is used you know where vsm is used you know where vsm is used
+let us learn the various vsm symbols vsm let us learn the various vsm symbols vsm let us learn the various vsm symbols vsm
+symbols symbols symbols
+as already told value stream mapping is as already told value stream mapping is as already told value stream mapping is
+a graphical representation tool a graphical representation tool a graphical representation tool
+thus it uses many symbols and thus it uses many symbols and thus it uses many symbols and
+connections to represent the same connections to represent the same connections to represent the same
+it shows the flow of information and it shows the flow of information and it shows the flow of information and
+inventory within a system and inventory within a system and inventory within a system and
+streamlines those processes streamlines those processes streamlines those processes
+by using these creating a map becomes by using these creating a map becomes by using these creating a map becomes
+very easy and is more representable very easy and is more representable very easy and is more representable
+these maps help to visualize and these maps help to visualize and these maps help to visualize and
+represent the steps involved in represent the steps involved in represent the steps involved in
+producing and delivering products and producing and delivering products and producing and delivering products and
+services to clients and lean services to clients and lean services to clients and lean
+manufacturing manufacturing manufacturing
+and this can be valuable for any and this can be valuable for any and this can be valuable for any
+business there is a common set of business there is a common set of business there is a common set of
+symbols used in value stream mapping symbols used in value stream mapping symbols used in value stream mapping
+however vsm symbols are not standardized however vsm symbols are not standardized however vsm symbols are not standardized
+it's possible to modify or create it's possible to modify or create it's possible to modify or create
+symbols to match the requirements of symbols to match the requirements of symbols to match the requirements of
+your organization if you think that some your organization if you think that some your organization if you think that some
+symbols are not adequate for describing symbols are not adequate for describing symbols are not adequate for describing
+the system you're mapping the system you're mapping the system you're mapping
+or if you may need special symbols to or if you may need special symbols to or if you may need special symbols to
+represent some aspects of a process represent some aspects of a process represent some aspects of a process
+now let us see some of the commonly used now let us see some of the commonly used now let us see some of the commonly used
+vsm symbols vsm symbols vsm symbols
+but before that to make you guys but before that to make you guys but before that to make you guys
+understand easily i have categorized understand easily i have categorized understand easily i have categorized
+these symbols into many these symbols into many these symbols into many
+the first category of symbols is process the first category of symbols is process the first category of symbols is process
+symbols symbols symbols
+here we use all those symbols that are here we use all those symbols that are here we use all those symbols that are
+used to represent the process flow or used to represent the process flow or used to represent the process flow or
+what you call a process diagram what you call a process diagram what you call a process diagram
+first in the list we have the customer first in the list we have the customer first in the list we have the customer
+and supplier and supplier and supplier
+both these terms are represented through both these terms are represented through both these terms are represented through
+the same diagram the same diagram the same diagram
+so how to differentiate between them so how to differentiate between them so how to differentiate between them
+usually both these are represented at usually both these are represented at usually both these are represented at
+the edge of any process and on the top the edge of any process and on the top the edge of any process and on the top
+if the symbol is at the leftmost side if the symbol is at the leftmost side if the symbol is at the leftmost side
+then it is known to be a supplier then it is known to be a supplier then it is known to be a supplier
+and if the symbol is at the rightmost and if the symbol is at the rightmost and if the symbol is at the rightmost
+side it is a customer who is willing to side it is a customer who is willing to side it is a customer who is willing to
+buy it buy it buy it
+next we have the process box here the next we have the process box here the next we have the process box here the
+process takes place process takes place process takes place
+and the name of the process is written and the name of the process is written and the name of the process is written
+on the top this is also called a on the top this is also called a on the top this is also called a
+dedicated process box dedicated process box dedicated process box
+then we have a shared process this icon then we have a shared process this icon then we have a shared process this icon
+represents a process operation represents a process operation represents a process operation
+department or work center that other department or work center that other department or work center that other
+value stream families share value stream families share value stream families share
+then we have the data box this is a then we have the data box this is a then we have the data box this is a
+simple table where the relevant simple table where the relevant simple table where the relevant
+information is written related to the information is written related to the information is written related to the
+process process process
+boxes stored next the last symbol for boxes stored next the last symbol for boxes stored next the last symbol for
+this category is this category is this category is
+cellular manufacturing this is an cellular manufacturing this is an cellular manufacturing this is an
+important part of vsm and lean important part of vsm and lean important part of vsm and lean
+operations operations operations
+the work cell symbol indicates that the work cell symbol indicates that the work cell symbol indicates that
+multiple processes are integrated with a multiple processes are integrated with a multiple processes are integrated with a
+manufacturing work cell manufacturing work cell manufacturing work cell
+the next category is material symbols the next category is material symbols the next category is material symbols
+first on the list we have first on the list we have first on the list we have
+inventory these icons show inventory inventory these icons show inventory inventory these icons show inventory
+between two processes between two processes between two processes
+it is simple triangle where the it is simple triangle where the it is simple triangle where the
+inventory expressed in pieces is noted inventory expressed in pieces is noted inventory expressed in pieces is noted
+on the vsm between the process boxes on the vsm between the process boxes on the vsm between the process boxes
+next we have a push arrow this icon next we have a push arrow this icon next we have a push arrow this icon
+represents the pushing of material from represents the pushing of material from represents the pushing of material from
+the present process to the next process the present process to the next process the present process to the next process
+next we have shipments shipments are next we have shipments shipments are next we have shipments shipments are
+those vehicles that ship from suppliers those vehicles that ship from suppliers those vehicles that ship from suppliers
+or to customers using external transport or to customers using external transport or to customers using external transport
+then we have fifo lane first in first then we have fifo lane first in first then we have fifo lane first in first
+out inventory out inventory out inventory
+use this icon when processes are use this icon when processes are use this icon when processes are
+connected with a fifo system that limits connected with a fifo system that limits connected with a fifo system that limits
+input input input
+last in this category we have last in this category we have last in this category we have
+supermarket supermarket supermarket
+like a supermarket a small inventory is like a supermarket a small inventory is like a supermarket a small inventory is
+available in one or more downstream available in one or more downstream available in one or more downstream
+customers come to the supermarket to customers come to the supermarket to customers come to the supermarket to
+pick out what they need pick out what they need pick out what they need
+the upstream work center then the upstream work center then the upstream work center then
+replenishes stocks as required replenishes stocks as required replenishes stocks as required
+the next category is information symbols the next category is information symbols the next category is information symbols
+these symbols are used to represent the these symbols are used to represent the these symbols are used to represent the
+information information information
+first in this category we have mutual first in this category we have mutual first in this category we have mutual
+information flow information flow information flow
+this is a straight thin arrow it shows this is a straight thin arrow it shows this is a straight thin arrow it shows
+the general flow of information from the general flow of information from the general flow of information from
+memos memos memos
+reports or conversations next reports or conversations next reports or conversations next
+we have electronic information flow it we have electronic information flow it we have electronic information flow it
+is represented with a broken arrow that is represented with a broken arrow that is represented with a broken arrow that
+indicates electronic information flow indicates electronic information flow indicates electronic information flow
+between processes between processes between processes
+then we have the kanban post it is a then we have the kanban post it is a then we have the kanban post it is a
+place where kanban cards are collected place where kanban cards are collected place where kanban cards are collected
+and held for conveyance and held for conveyance and held for conveyance
+next we have go see scheduling this is next we have go see scheduling this is next we have go see scheduling this is
+used for gathering information through used for gathering information through used for gathering information through
+visual means visual means visual means
+the process requires a schedule the process requires a schedule the process requires a schedule
+adjustment or confirmation by an adjustment or confirmation by an adjustment or confirmation by an
+operator operator operator
+then we have production control it is then we have production control it is then we have production control it is
+nothing but a centralized production nothing but a centralized production nothing but a centralized production
+scheduling or control department scheduling or control department scheduling or control department
+it is usually represented by this simple it is usually represented by this simple it is usually represented by this simple
+box symbol box symbol box symbol
+then we have load leveling this tool then we have load leveling this tool then we have load leveling this tool
+batches kanbans in order to level out batches kanbans in order to level out batches kanbans in order to level out
+the variety and volume of production the variety and volume of production the variety and volume of production
+then we have material requirements then we have material requirements then we have material requirements
+planning scheduling using an planning scheduling using an planning scheduling using an
+inventory control system is done through inventory control system is done through inventory control system is done through
+this lastly this lastly this lastly
+we have verbal information which we have verbal information which we have verbal information which
+represents information flow that is represents information flow that is represents information flow that is
+passed verbally passed verbally passed verbally
+the last category is general symbols the last category is general symbols the last category is general symbols
+these are used for general connections these are used for general connections these are used for general connections
+the first the first the first
+symbol in this category is kaizenburst symbol in this category is kaizenburst symbol in this category is kaizenburst
+these icons are used to highlight these icons are used to highlight these icons are used to highlight
+improvement needs in plan kaizen improvement needs in plan kaizen improvement needs in plan kaizen
+workshops at specific processes workshops at specific processes workshops at specific processes
+they are critical to achieving the they are critical to achieving the they are critical to achieving the
+future state map of the value stream future state map of the value stream future state map of the value stream
+next we have operator it is used to next we have operator it is used to next we have operator it is used to
+represent how many operators are needed represent how many operators are needed represent how many operators are needed
+to process the vsm family at a to process the vsm family at a to process the vsm family at a
+particular workstation particular workstation particular workstation
+then we have a timeline it is placed at then we have a timeline it is placed at then we have a timeline it is placed at
+the bottom and shows both waiting times the bottom and shows both waiting times the bottom and shows both waiting times
+and processing times and processing times and processing times
+this can be used to calculate lead time this can be used to calculate lead time this can be used to calculate lead time
+and total cycle time in the vsm and total cycle time in the vsm and total cycle time in the vsm
+lastly we have other information here lastly we have other information here lastly we have other information here
+different information is written different information is written different information is written
+we have many other symbols too but we we have many other symbols too but we we have many other symbols too but we
+have just discussed the most used and have just discussed the most used and have just discussed the most used and
+the general ones the general ones the general ones
+now that you are aware of most of the now that you are aware of most of the now that you are aware of most of the
+vsm symbols let us see how to create a vsm symbols let us see how to create a vsm symbols let us see how to create a
+value stream mapping value stream mapping value stream mapping
+how to do value stream mapping a value how to do value stream mapping a value how to do value stream mapping a value
+stream app is discussed as a flow chart stream app is discussed as a flow chart stream app is discussed as a flow chart
+that illustrates and analyzes the steps that illustrates and analyzes the steps that illustrates and analyzes the steps
+involved in producing a product and involved in producing a product and involved in producing a product and
+delivering a service delivering a service delivering a service
+once mapping the current state of the once mapping the current state of the once mapping the current state of the
+process from start to end is done process from start to end is done process from start to end is done
+then finding areas that do not add value then finding areas that do not add value then finding areas that do not add value
+to the process can be easily detected to the process can be easily detected to the process can be easily detected
+and reducing those areas can be done so and reducing those areas can be done so and reducing those areas can be done so
+let us now look into those steps to let us now look into those steps to let us now look into those steps to
+create a value stream map create a value stream map create a value stream map
+a value stream map is easier to evaluate a value stream map is easier to evaluate a value stream map is easier to evaluate
+the current state of a production the current state of a production the current state of a production
+process to identify what is working and process to identify what is working and process to identify what is working and
+what issues are causing inefficiency what issues are causing inefficiency what issues are causing inefficiency
+once a current state map has been once a current state map has been once a current state map has been
+completely analyzed future and ideal completely analyzed future and ideal completely analyzed future and ideal
+state maps can be created to improve state maps can be created to improve state maps can be created to improve
+the organization let us now break down the organization let us now break down the organization let us now break down
+the steps to understand easily the steps to understand easily the steps to understand easily
+the first step is identify the scope of the first step is identify the scope of the first step is identify the scope of
+your vsm your vsm your vsm
+so first identify your starting and so first identify your starting and so first identify your starting and
+ending points in general every work ending points in general every work ending points in general every work
+starts from suppliers and ends to starts from suppliers and ends to starts from suppliers and ends to
+customers customers customers
+this should be placed on the top as this should be placed on the top as this should be placed on the top as
+already told already told already told
+place suppliers to the leftmost edge and place suppliers to the leftmost edge and place suppliers to the leftmost edge and
+place customers to the right side place customers to the right side place customers to the right side
+this is because if you cover the entire this is because if you cover the entire this is because if you cover the entire
+supply chain supply chain supply chain
+you will normally start with the raw you will normally start with the raw you will normally start with the raw
+materials that is the suppliers and end materials that is the suppliers and end materials that is the suppliers and end
+with the customer with the customer with the customer
+now next to the customer record your now next to the customer record your now next to the customer record your
+talk time talk time talk time
+this is the maximum span of time you can this is the maximum span of time you can this is the maximum span of time you can
+spend while still satisfying customer spend while still satisfying customer spend while still satisfying customer
+demand demand demand
+it is easy to calculate this number just it is easy to calculate this number just it is easy to calculate this number just
+take the available minutes for take the available minutes for take the available minutes for
+production and then divide it by the production and then divide it by the production and then divide it by the
+required units of production required units of production required units of production
+now it's time to map the steps of your now it's time to map the steps of your now it's time to map the steps of your
+process so process so process so
+now it's time to use all those symbols now it's time to use all those symbols now it's time to use all those symbols
+which i mentioned as process symbols which i mentioned as process symbols which i mentioned as process symbols
+first start by adding process boxes first start by adding process boxes first start by adding process boxes
+initially initially initially
+use the dedicated process shape to show use the dedicated process shape to show use the dedicated process shape to show
+all the steps involved all the steps involved all the steps involved
+in the corner of each process box a in the corner of each process box a in the corner of each process box a
+small circle indicates how many small circle indicates how many small circle indicates how many
+operators complete this step in the operators complete this step in the operators complete this step in the
+process process process
+beside each process box add a data box beside each process box add a data box beside each process box add a data box
+the information present in this box the information present in this box the information present in this box
+helps you do an analysis helps you do an analysis helps you do an analysis
+so what is this data box includes it may so what is this data box includes it may so what is this data box includes it may
+include information like include information like include information like
+cycle time which is the time required to cycle time which is the time required to cycle time which is the time required to
+complete that one process complete that one process complete that one process
+change over time is the time required to change over time is the time required to change over time is the time required to
+switch a process to another switch a process to another switch a process to another
+uptime this is the percentage of time uptime this is the percentage of time uptime this is the percentage of time
+that the machine is running that the machine is running that the machine is running
+next yield is the percentage of parts next yield is the percentage of parts next yield is the percentage of parts
+that pass inspection that pass inspection that pass inspection
+in simple words it's called efficiency in simple words it's called efficiency in simple words it's called efficiency
+along with this along with this along with this
+it also includes mutual cycle time queue it also includes mutual cycle time queue it also includes mutual cycle time queue
+time time time
+lead time available time etc once the lead time available time etc once the lead time available time etc once the
+mapping is done mapping is done mapping is done
+now it is time to add inventory and wait now it is time to add inventory and wait now it is time to add inventory and wait
+times times times
+but before that connect each process but before that connect each process but before that connect each process
+boxes and connect your start to the boxes and connect your start to the boxes and connect your start to the
+endpoints endpoints endpoints
+by this you can get to know the process by this you can get to know the process by this you can get to know the process
+flow then add transport to represent the flow then add transport to represent the flow then add transport to represent the
+shipments shipments shipments
+next use the push arrows to represent next use the push arrows to represent next use the push arrows to represent
+material pushed from one process to the material pushed from one process to the material pushed from one process to the
+next next next
+after all these now in between each after all these now in between each after all these now in between each
+stage use an inventory triangle to mark stage use an inventory triangle to mark stage use an inventory triangle to mark
+the number of parts you have in work in the number of parts you have in work in the number of parts you have in work in
+progress progress progress
+represent this at the end of each represent this at the end of each represent this at the end of each
+process after all these steps process after all these steps process after all these steps
+then mark the direction of information then mark the direction of information then mark the direction of information
+flows as already told flows as already told flows as already told
+value stream maps not only represent the value stream maps not only represent the value stream maps not only represent the
+production process but also display the production process but also display the production process but also display the
+flow of information throughout that flow of information throughout that flow of information throughout that
+process process process
+add a production control box to add a production control box to add a production control box to
+represent the people scheduling and represent the people scheduling and represent the people scheduling and
+controlling production controlling production controlling production
+at the bottom of that box you can add at the bottom of that box you can add at the bottom of that box you can add
+this group's responsibilities this group's responsibilities this group's responsibilities
+after placing everything in the proper after placing everything in the proper after placing everything in the proper
+place now it is time to connect them place now it is time to connect them place now it is time to connect them
+jagged lines show electronic jagged lines show electronic jagged lines show electronic
+communication such as email communication such as email communication such as email
+phone or fax you can add notes about the phone or fax you can add notes about the phone or fax you can add notes about the
+type of data exchanged type of data exchanged type of data exchanged
+the frequency of this exchange or the the frequency of this exchange or the the frequency of this exchange or the
+media used media used media used
+straight lines show manual communication straight lines show manual communication straight lines show manual communication
+such as memos such as memos such as memos
+printed reports or in-person printed reports or in-person printed reports or in-person
+conversations conversations conversations
+now it's time to create a timeline now now it's time to create a timeline now now it's time to create a timeline now
+one must create a timeline one must create a timeline one must create a timeline
+mention this at the bottom of the value mention this at the bottom of the value mention this at the bottom of the value
+stream map the timeline has two levels stream map the timeline has two levels stream map the timeline has two levels
+on the bottom write down the times for on the bottom write down the times for on the bottom write down the times for
+value-added processes value-added processes value-added processes
+taken from the data boxes above and on taken from the data boxes above and on taken from the data boxes above and on
+top top top
+write down the times for non-value-added write down the times for non-value-added write down the times for non-value-added
+processes processes processes
+now calculate the time accurately and now calculate the time accurately and now calculate the time accurately and
+monitor efficiency monitor efficiency monitor efficiency
+and after calculating there comes an end and after calculating there comes an end and after calculating there comes an end
+to the process to the process to the process
+after competing it's time to put it into after competing it's time to put it into after competing it's time to put it into
+action action action
+check that process if it's taking a huge check that process if it's taking a huge check that process if it's taking a huge
+time or if it has more non-value time or if it has more non-value time or if it has more non-value
+elements elements elements
+then cut waste and track efficiency then then cut waste and track efficiency then then cut waste and track efficiency then
+alternate the process and map alternate the process and map alternate the process and map
+accordingly where you can find the least accordingly where you can find the least accordingly where you can find the least
+wastes wastes wastes
+in simpler it means updates your vsm as in simpler it means updates your vsm as in simpler it means updates your vsm as
+needed so it accurately reflects your needed so it accurately reflects your needed so it accurately reflects your
+current processes current processes current processes
+guys now that you have understood the guys now that you have understood the guys now that you have understood the
+steps to create a value stream mapping steps to create a value stream mapping steps to create a value stream mapping
+to make you understand even better let to make you understand even better let to make you understand even better let
+us take an example us take an example us take an example
+use case in value stream mapping use case in value stream mapping use case in value stream mapping
+consider a pizza maker shop consider a pizza maker shop consider a pizza maker shop
+so let's use value stream mapping and so let's use value stream mapping and so let's use value stream mapping and
+understand it better understand it better understand it better
+firstly there are two main categories to firstly there are two main categories to firstly there are two main categories to
+know the first one is customers who want know the first one is customers who want know the first one is customers who want
+to buy the pizzas to buy the pizzas to buy the pizzas
+then we have suppliers who actually then we have suppliers who actually then we have suppliers who actually
+supply the required items supply the required items supply the required items
+then we must add process steps in our then we must add process steps in our then we must add process steps in our
+case case case
+these processes include adding tauping these processes include adding tauping these processes include adding tauping
+and mixed herbs to the pizza base and mixed herbs to the pizza base and mixed herbs to the pizza base
+then baking then parceling it and the then baking then parceling it and the then baking then parceling it and the
+last process is shipping last process is shipping last process is shipping
+in the corner of each process box a in the corner of each process box a in the corner of each process box a
+small circle indicates how many small circle indicates how many small circle indicates how many
+operators complete this step in the operators complete this step in the operators complete this step in the
+process process process
+as already mentioned this process box as already mentioned this process box as already mentioned this process box
+includes all the data includes all the data includes all the data
+now connect your start slash endpoints now connect your start slash endpoints now connect your start slash endpoints
+and process boxes with arrows to show and process boxes with arrows to show and process boxes with arrows to show
+the entire process flow the entire process flow the entire process flow
+the thick solid lines represent the thick solid lines represent the thick solid lines represent
+shipments in this case shipments in this case shipments in this case
+the supplier ships raw materials to the the supplier ships raw materials to the the supplier ships raw materials to the
+factory and then the factory ships the factory and then the factory ships the factory and then the factory ships the
+finished sandwiches out to customers finished sandwiches out to customers finished sandwiches out to customers
+the dotted arrows also called push the dotted arrows also called push the dotted arrows also called push
+arrows represent material pushed from arrows represent material pushed from arrows represent material pushed from
+one process to the next one process to the next one process to the next
+now in between each process stage add now in between each process stage add now in between each process stage add
+inventory to mark the number of parts inventory to mark the number of parts inventory to mark the number of parts
+you have in work in progress at the end you have in work in progress at the end you have in work in progress at the end
+of each step of each step of each step
+also include shipments after this add a also include shipments after this add a also include shipments after this add a
+production control box to represent the production control box to represent the production control box to represent the
+scheduling and controlling production scheduling and controlling production scheduling and controlling production
+you can add this group's you can add this group's you can add this group's
+responsibilities in the same process box responsibilities in the same process box responsibilities in the same process box
+then add communication lines in our then add communication lines in our then add communication lines in our
+example example example
+we receive orders from the customer on a we receive orders from the customer on a we receive orders from the customer on a
+daily basis and sends weekly forecasts daily basis and sends weekly forecasts daily basis and sends weekly forecasts
+to the supplier electronically to the supplier electronically to the supplier electronically
+but they give daily schedules to the but they give daily schedules to the but they give daily schedules to the
+production staff in person production staff in person production staff in person
+in the end you should create a timeline in the end you should create a timeline in the end you should create a timeline
+at the bottom of your value stream map at the bottom of your value stream map at the bottom of your value stream map
+as value stream maps mainly aim at as value stream maps mainly aim at as value stream maps mainly aim at
+detecting waste in a process detecting waste in a process detecting waste in a process
+the timeline is perhaps the most the timeline is perhaps the most the timeline is perhaps the most
+essential piece at the bottom of the essential piece at the bottom of the essential piece at the bottom of the
+deadline deadline deadline
+write down the times for value-added write down the times for value-added write down the times for value-added
+processes taken from the data boxes processes taken from the data boxes processes taken from the data boxes
+above above above
+similarly on top of that deadline write similarly on top of that deadline write similarly on top of that deadline write
+down the times for non-value-added down the times for non-value-added down the times for non-value-added
+processes processes processes
+then use appropriate formulas and then use appropriate formulas and then use appropriate formulas and
+calculate efficiency and other terms calculate efficiency and other terms calculate efficiency and other terms
+and then accordingly alternate your and then accordingly alternate your and then accordingly alternate your
+process here process here process here
+we come to an end by this you guys would we come to an end by this you guys would we come to an end by this you guys would
+have understood that value stream have understood that value stream have understood that value stream
+mapping also known as material and mapping also known as material and mapping also known as material and
+information flow mapping information flow mapping information flow mapping
+is one of the best lean management is one of the best lean management is one of the best lean management
+methods used for analyzing the current methods used for analyzing the current methods used for analyzing the current
+state and designing a future state for state and designing a future state for state and designing a future state for
+the series of events that take a product the series of events that take a product the series of events that take a product
+or service from the beginning of the or service from the beginning of the or service from the beginning of the
+specific process until it reaches the specific process until it reaches the specific process until it reaches the
+customer customer customer
+after understanding the importance of after understanding the importance of after understanding the importance of
+the value stream mapping now is time to the value stream mapping now is time to the value stream mapping now is time to
+get a certification and upscale yourself get a certification and upscale yourself get a certification and upscale yourself
+we can help at invensis learning we we can help at invensis learning we we can help at invensis learning we
+provide live online provide live online provide live online
+value stream mapping certification value stream mapping certification value stream mapping certification
+training course visit the invensys training course visit the invensys training course visit the invensys
+learning website to know more about this 

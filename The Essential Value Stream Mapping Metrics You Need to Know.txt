@@ -1,0 +1,551 @@
+in a value stream appap you have a whole in a value stream appap you have a whole
+bunch of sort of time thingies that you bunch of sort of time thingies that you bunch of sort of time thingies that you
+calculate or determine and they play calculate or determine and they play calculate or determine and they play
+quite an important role so let's dive quite an important role so let's dive quite an important role so let's dive
+into into into
+those hello M Tom welcome to my channel those hello M Tom welcome to my channel those hello M Tom welcome to my channel
+where we talk about operational where we talk about operational where we talk about operational
+excellence and we make it practical for excellence and we make it practical for excellence and we make it practical for
+you and today we've got a bit more of a you and today we've got a bit more of a you and today we've got a bit more of a
+lean topic value stream mapping vssm and lean topic value stream mapping vssm and lean topic value stream mapping vssm and
+it's about some of those numbers that it's about some of those numbers that it's about some of those numbers that
+you get in there and we will be looking you get in there and we will be looking you get in there and we will be looking
+mostly at those through bir flow type of mostly at those through bir flow type of mostly at those through bir flow type of
+numbers like process time ccle time numbers like process time ccle time numbers like process time ccle time
+attct time process cycle efficiency or attct time process cycle efficiency or attct time process cycle efficiency or
+value ad stuff like that now how do we value ad stuff like that now how do we value ad stuff like that now how do we
+calculate all of that and in that we calculate all of that and in that we calculate all of that and in that we
+will also calculate the inventory time will also calculate the inventory time will also calculate the inventory time
+so got a example value stream map right so got a example value stream map right so got a example value stream map right
+here besides me and we're going to be here besides me and we're going to be here besides me and we're going to be
+diving into a couple of the numbers that diving into a couple of the numbers that diving into a couple of the numbers that
+we see on there now first off and you we see on there now first off and you we see on there now first off and you
+know if you are very familiar with value know if you are very familiar with value know if you are very familiar with value
+stream Maps maybe skip a minute or two stream Maps maybe skip a minute or two stream Maps maybe skip a minute or two
+but um what do we see here Basic Value but um what do we see here Basic Value but um what do we see here Basic Value
+stream map setup where we show our stream map setup where we show our stream map setup where we show our
+process but we also have the customer process but we also have the customer process but we also have the customer
+the supplier some administrative the supplier some administrative the supplier some administrative
+processes in this case just the planning processes in this case just the planning processes in this case just the planning
+part and this map shows sort of the flow part and this map shows sort of the flow part and this map shows sort of the flow
+of your product or the flow of a service of your product or the flow of a service of your product or the flow of a service
+through your organization so uh usually through your organization so uh usually through your organization so uh usually
+the customer demands something we get the customer demands something we get the customer demands something we get
+something from the supplier and then the something from the supplier and then the something from the supplier and then the
+process starts right and in this example process starts right and in this example process starts right and in this example
+we mix a product then we fill it and we mix a product then we fill it and we mix a product then we fill it and
+then we package those bottles that we then we package those bottles that we then we package those bottles that we
+fill put it on a pallet and we move it fill put it on a pallet and we move it fill put it on a pallet and we move it
+out and in these Val Tre maps and you out and in these Val Tre maps and you out and in these Val Tre maps and you
+can do this for services you can do this can do this for services you can do this can do this for services you can do this
+for all kinds of products just right get for all kinds of products just right get for all kinds of products just right get
+one of my videos or somebody else's one of my videos or somebody else's one of my videos or somebody else's
+video on that but we're going to be video on that but we're going to be video on that but we're going to be
+looking at in our case what what is the looking at in our case what what is the looking at in our case what what is the
+unit of product and that is one of the unit of product and that is one of the unit of product and that is one of the
+first very important things you will first very important things you will first very important things you will
+have to decide right after putting down have to decide right after putting down have to decide right after putting down
+your whole process basically we say if your whole process basically we say if your whole process basically we say if
+you got about five steps the first step you got about five steps the first step you got about five steps the first step
+is understand the customer the supplier is understand the customer the supplier is understand the customer the supplier
+let's do then the third step map your let's do then the third step map your let's do then the third step map your
+process and then the fourth step is get process and then the fourth step is get process and then the fourth step is get
+data that and the fifth step is get all data that and the fifth step is get all data that and the fifth step is get all
+the numbers from the data we will be the numbers from the data we will be the numbers from the data we will be
+doing that partially the data that you doing that partially the data that you doing that partially the data that you
+get it has to be linked to something get it has to be linked to something get it has to be linked to something
+right so we want to we want to know right so we want to we want to know right so we want to we want to know
+times we want to know how long does it times we want to know how long does it times we want to know how long does it
+take to make something we want to know take to make something we want to know take to make something we want to know
+how many of those can we make in a day how many of those can we make in a day how many of those can we make in a day
+or in a couple of minute and stuff like or in a couple of minute and stuff like or in a couple of minute and stuff like
+that so what is that unit now the thing that so what is that unit now the thing that so what is that unit now the thing
+is and you will have this with Services is and you will have this with Services is and you will have this with Services
+it's quite often one request with it's quite often one request with it's quite often one request with
+products especially from you know fast products especially from you know fast products especially from you know fast
+moving consumer goods or similar type of moving consumer goods or similar type of moving consumer goods or similar type of
+products where you have a lot of bottles products where you have a lot of bottles products where you have a lot of bottles
+in my example a unit of one bottle in my example a unit of one bottle in my example a unit of one bottle
+doesn't really show the picture you can doesn't really show the picture you can doesn't really show the picture you can
+do it you have a choice to make maybe do it you have a choice to make maybe do it you have a choice to make maybe
+you take one case that is sort of the you take one case that is sort of the you take one case that is sort of the
+unit for a shop in my uh in my case I uh unit for a shop in my uh in my case I uh unit for a shop in my uh in my case I uh
+put everything on ballots right so one put everything on ballots right so one put everything on ballots right so one
+ballot is one unit now why is that ballot is one unit now why is that ballot is one unit now why is that
+important a mixing process that's important a mixing process that's important a mixing process that's
+usually a badge tank thing that's not usually a badge tank thing that's not usually a badge tank thing that's not
+per pallet or per bottle in fact there's per pallet or per bottle in fact there's per pallet or per bottle in fact there's
+going to be a whole bunch of pallets going to be a whole bunch of pallets going to be a whole bunch of pallets
+going into a mixing tank in one go then going into a mixing tank in one go then going into a mixing tank in one go then
+the filling process well it technically the filling process well it technically the filling process well it technically
+fills a bottle um but it works in so fills a bottle um but it works in so fills a bottle um but it works in so
+many bottles that are then stacked onto many bottles that are then stacked onto many bottles that are then stacked onto
+pallets or maybe on the conveyor but pallets or maybe on the conveyor but pallets or maybe on the conveyor but
+here on the pallets that are then moved here on the pallets that are then moved here on the pallets that are then moved
+to the final packaging area where they to the final packaging area where they to the final packaging area where they
+are cased um decorated and put on a are cased um decorated and put on a are cased um decorated and put on a
+final goods ballot so there are sort of final goods ballot so there are sort of final goods ballot so there are sort of
+different units that would be logical different units that would be logical different units that would be logical
+for each of the steps but when you do a for each of the steps but when you do a for each of the steps but when you do a
+value Stream app you need to make sure value Stream app you need to make sure value Stream app you need to make sure
+you talk about just one unit for the you talk about just one unit for the you talk about just one unit for the
+whole value stream but we we know that whole value stream but we we know that whole value stream but we we know that
+uh we sell 120 pallets per full day and uh we sell 120 pallets per full day and uh we sell 120 pallets per full day and
+why the 24 hours because I do assume why the 24 hours because I do assume why the 24 hours because I do assume
+that this Factory runs fulltime like that this Factory runs fulltime like that this Factory runs fulltime like
+247 then the supply side uh for this 247 then the supply side uh for this 247 then the supply side uh for this
+example I just sort of ignore right we example I just sort of ignore right we example I just sort of ignore right we
+would go into details of do we have would go into details of do we have would go into details of do we have
+multiple streams of suppliers not for multiple streams of suppliers not for multiple streams of suppliers not for
+this example and then let's take a look this example and then let's take a look this example and then let's take a look
+at our processes now those processes at our processes now those processes at our processes now those processes
+that we're mixing and um then we see a that we're mixing and um then we see a that we're mixing and um then we see a
+PT a process time now that is maybe PT a process time now that is maybe PT a process time now that is maybe
+after that but that is the first main after that but that is the first main after that but that is the first main
+time indicator that I want to be time indicator that I want to be time indicator that I want to be
+discussing in this video the process discussing in this video the process discussing in this video the process
+time is how long does it take from time is how long does it take from time is how long does it take from
+starting this process until I have a starting this process until I have a starting this process until I have a
+pallet done remember the pallet was my pallet done remember the pallet was my pallet done remember the pallet was my
+unit sometimes this is one product unit sometimes this is one product unit sometimes this is one product
+sometimes this is a cubic meter or sometimes this is a cubic meter or sometimes this is a cubic meter or
+whatever but one pallet done the thing whatever but one pallet done the thing whatever but one pallet done the thing
+with this mixing is it does plenty of with this mixing is it does plenty of with this mixing is it does plenty of
+pallets worth of product in one go but pallets worth of product in one go but pallets worth of product in one go but
+that mixing process takes 6 hours or that mixing process takes 6 hours or that mixing process takes 6 hours or
+360 minutes so if I just start right 360 minutes so if I just start right 360 minutes so if I just start right
+now before I have product worth a pallad now before I have product worth a pallad now before I have product worth a pallad
+I need to go through those full 360 I need to go through those full 360 I need to go through those full 360
+minutes I will not chop up the 360 minutes I will not chop up the 360 minutes I will not chop up the 360
+minutes because we do so many pallets at minutes because we do so many pallets at minutes because we do so many pallets at
+the same time no no that is just the the same time no no that is just the the same time no no that is just the
+time it takes for this time it takes for this time it takes for this
+process filling apparently takes 12 process filling apparently takes 12 process filling apparently takes 12
+minutes to fill enough product to fill minutes to fill enough product to fill minutes to fill enough product to fill
+an entire pallet so sort of empty is an entire pallet so sort of empty is an entire pallet so sort of empty is
+well not empty bottles but non-labelled well not empty bottles but non-labelled well not empty bottles but non-labelled
+non-decorated bottles on a whole pallet non-decorated bottles on a whole pallet non-decorated bottles on a whole pallet
+12 minutes here we do know that there's 12 minutes here we do know that there's 12 minutes here we do know that there's
+already bottles coming off the line the already bottles coming off the line the already bottles coming off the line the
+whole time stacking onto that pallet whole time stacking onto that pallet whole time stacking onto that pallet
+during the 12 minutes but again our unit during the 12 minutes but again our unit during the 12 minutes but again our unit
+was one pallet it takes 12 minutes to was one pallet it takes 12 minutes to was one pallet it takes 12 minutes to
+get a pet done then in packaging it get a pet done then in packaging it get a pet done then in packaging it
+takes them 75 minutes to put some nice takes them 75 minutes to put some nice takes them 75 minutes to put some nice
+labels on it case around it decorate labels on it case around it decorate labels on it case around it decorate
+everything put it on a pallet that is everything put it on a pallet that is everything put it on a pallet that is
+customer customer customer
+ready 75 ready 75 ready 75
+minutes so if I would rush a one order minutes so if I would rush a one order minutes so if I would rush a one order
+one pallet through this organization one pallet through this organization one pallet through this organization
+without any waiting nowhere I know it's without any waiting nowhere I know it's without any waiting nowhere I know it's
+ridiculously expensive right but this is ridiculously expensive right but this is ridiculously expensive right but this is
+the idea of process time if I would the idea of process time if I would the idea of process time if I would
+start I said let's mix it oh and over in start I said let's mix it oh and over in start I said let's mix it oh and over in
+filling and packaging as soon as the filling and packaging as soon as the filling and packaging as soon as the
+mixing is done you're at this order mixing is done you're at this order mixing is done you're at this order
+right make sure you're ready so it takes right make sure you're ready so it takes right make sure you're ready so it takes
+us free 160 minutes we don't wait for us free 160 minutes we don't wait for us free 160 minutes we don't wait for
+get to the inventory then 12 minutes and get to the inventory then 12 minutes and get to the inventory then 12 minutes and
+then 75 minutes so that in total is 447 447
+minutes that would be the absolute minutes that would be the absolute minutes that would be the absolute
+fastest this process can do but now the fastest this process can do but now the fastest this process can do but now the
+cycle time the CT that is a different cycle time the CT that is a different cycle time the CT that is a different
+Beast they are very much linked but this Beast they are very much linked but this Beast they are very much linked but this
+is a different unit for a different is a different unit for a different is a different unit for a different
+purpose because with cycle time we want purpose because with cycle time we want purpose because with cycle time we want
+want to know on want to know on want to know on
+average how many minutes in this case average how many minutes in this case average how many minutes in this case
+you can do it in hours or seconds you can do it in hours or seconds you can do it in hours or seconds
+whatever you like right or days but we whatever you like right or days but we whatever you like right or days but we
+picked minutes for this whole vry map I picked minutes for this whole vry map I picked minutes for this whole vry map I
+advise you to stick to one unit so how advise you to stick to one unit so how advise you to stick to one unit so how
+many minutes on average does it take to many minutes on average does it take to many minutes on average does it take to
+do one pallet now since the mixing takes do one pallet now since the mixing takes do one pallet now since the mixing takes
+360 360 360
+minutes but they can do uh what did I minutes but they can do uh what did I minutes but they can do uh what did I
+take in this example I think 10 pallets take in this example I think 10 pallets take in this example I think 10 pallets
+worth no even more 50 pallets worth of worth no even more 50 pallets worth of worth no even more 50 pallets worth of
+product in one product in one product in one
+go but they also do need to clean so go but they also do need to clean so go but they also do need to clean so
+there is this one operator and we'll get there is this one operator and we'll get there is this one operator and we'll get
+to the operators in a bit there is this to the operators in a bit there is this to the operators in a bit there is this
+one one one
+operator um there is one mixing line and operator um there is one mixing line and operator um there is one mixing line and
+we're we're we're
+80% effective right 80% you can say sort 80% effective right 80% you can say sort 80% effective right 80% you can say sort
+of 80% OE sort of but the main thing is of 80% OE sort of but the main thing is of 80% OE sort of but the main thing is
+20% of the time this machine is in 20% of the time this machine is in 20% of the time this machine is in
+planned cleanings so if you multiply all planned cleanings so if you multiply all planned cleanings so if you multiply all
+that together and say well if it would that together and say well if it would that together and say well if it would
+be running 80% of the time at every 360 be running 80% of the time at every 360 be running 80% of the time at every 360
+minutes I get and I believe I used 50 minutes I get and I believe I used 50 minutes I get and I believe I used 50
+pallets for this example then on pallets for this example then on pallets for this example then on
+average it takes 9 minutes so so if you average it takes 9 minutes so so if you average it takes 9 minutes so so if you
+would just take the whole average volume would just take the whole average volume would just take the whole average volume
+every 9 Minutes on on average a ballad every 9 Minutes on on average a ballad every 9 Minutes on on average a ballad
+worth of product would come out of worth of product would come out of worth of product would come out of
+course it's go up and down and up and course it's go up and down and up and course it's go up and down and up and
+down but that's what the cycle time down but that's what the cycle time down but that's what the cycle time
+means now in filling means now in filling means now in filling
+we basically say well this is a a we basically say well this is a a we basically say well this is a a
+filling line it doesn't do much strange filling line it doesn't do much strange filling line it doesn't do much strange
+things I assumed it does not need to things I assumed it does not need to things I assumed it does not need to
+clean probably it does but grant me that clean probably it does but grant me that clean probably it does but grant me that
+one so the cycle time it's basically the one so the cycle time it's basically the one so the cycle time it's basically the
+same as the process time and you will same as the process time and you will same as the process time and you will
+see this quite often especially if you see this quite often especially if you see this quite often especially if you
+have more administrative processes where have more administrative processes where have more administrative processes where
+these people become more important but these people become more important but these people become more important but
+get to that one there as well now there get to that one there as well now there get to that one there as well now there
+is this sort of shorthand that comes is this sort of shorthand that comes is this sort of shorthand that comes
+mainly from the services industry that mainly from the services industry that mainly from the services industry that
+to get the cycle time you divide the to get the cycle time you divide the to get the cycle time you divide the
+process time by the number of process time by the number of process time by the number of
+operators well that can work if it is operators well that can work if it is operators well that can work if it is
+purely say human labor manual type of purely say human labor manual type of purely say human labor manual type of
+Labor like if you have one salary Labor like if you have one salary Labor like if you have one salary
+accountant or five salary accountants accountant or five salary accountants accountant or five salary accountants
+the volume of salary requests and uh the volume of salary requests and uh the volume of salary requests and uh
+procedures that they do oh it's five procedures that they do oh it's five procedures that they do oh it's five
+times so you get five times more with times so you get five times more with times so you get five times more with
+this filling line we just need three this filling line we just need three this filling line we just need three
+operators to run the one line so operators to run the one line so operators to run the one line so
+actually it's about how much can you do actually it's about how much can you do actually it's about how much can you do
+in parallel see in this filling line in parallel see in this filling line in parallel see in this filling line
+doesn't do anything in parallel whatever doesn't do anything in parallel whatever doesn't do anything in parallel whatever
+it goes through that's for that one it goes through that's for that one it goes through that's for that one
+pallet this mixing tank does do things pallet this mixing tank does do things pallet this mixing tank does do things
+in parallel because the one batch is a in parallel because the one batch is a in parallel because the one batch is a
+whole bunch of pallets whole bunch of pallets whole bunch of pallets
+worth then in packaging we have a worth then in packaging we have a worth then in packaging we have a
+slightly different situation again this slightly different situation again this slightly different situation again this
+is a mainly manual mainly human centered is a mainly manual mainly human centered is a mainly manual mainly human centered
+task where we say well for one person to task where we say well for one person to task where we say well for one person to
+do a ballot that takes them 75 minutes do a ballot that takes them 75 minutes do a ballot that takes them 75 minutes
+but we've got 10 people walking around but we've got 10 people walking around but we've got 10 people walking around
+there the only thing is in their 8 hour there the only thing is in their 8 hour there the only thing is in their 8 hour
+shift there's only six hours of shift there's only six hours of shift there's only six hours of
+effective work got an hour of break effective work got an hour of break effective work got an hour of break
+they've got an hour of organizing or they've got an hour of organizing or they've got an hour of organizing or
+whatever so this is a different way of whatever so this is a different way of whatever so this is a different way of
+doing the same as the 80% but I just doing the same as the 80% but I just doing the same as the 80% but I just
+wanted to show to you you can use either wanted to show to you you can use either wanted to show to you you can use either
+of these you can use a number you of these you can use a number you of these you can use a number you
+basically get from your OE tracker but basically get from your OE tracker but basically get from your OE tracker but
+on manual assembly you don't generally on manual assembly you don't generally on manual assembly you don't generally
+have OE numbers you can just say oh look have OE numbers you can just say oh look have OE numbers you can just say oh look
+they have eight hour shifts and only six they have eight hour shifts and only six they have eight hour shifts and only six
+out of the eight hours are effective or out of the eight hours are effective or out of the eight hours are effective or
+maybe it's six and a half but it's what maybe it's six and a half but it's what maybe it's six and a half but it's what
+you have as data collected so in this you have as data collected so in this you have as data collected so in this
+case those 10 people actually do work in case those 10 people actually do work in case those 10 people actually do work in
+parallel but they are only 75% effective parallel but they are only 75% effective parallel but they are only 75% effective
+and that's why if we divide and that's why if we divide and that's why if we divide
+it by those two together so actually we it by those two together so actually we it by those two together so actually we
+divide it by 7 and a half because that's divide it by 7 and a half because that's divide it by 7 and a half because that's
+75 % off 10 so 75 / 7 half cycle time of 75 % off 10 so 75 / 7 half cycle time of 75 % off 10 so 75 / 7 half cycle time of
+10 minutes on average this department if 10 minutes on average this department if 10 minutes on average this department if
+there is enough stock for them to work there is enough stock for them to work there is enough stock for them to work
+with would finish a entire pallet every with would finish a entire pallet every with would finish a entire pallet every
+10 minutes so that's what that cycle 10 minutes so that's what that cycle 10 minutes so that's what that cycle
+time means it doesn't tell you so much time means it doesn't tell you so much time means it doesn't tell you so much
+about how quickly a product can move about how quickly a product can move about how quickly a product can move
+through your system that really is that through your system that really is that through your system that really is that
+process time it tells you more of an process time it tells you more of an process time it tells you more of an
+average Capac average Capac average Capac
+question on average how many minutes per question on average how many minutes per question on average how many minutes per
+unit of product then these unit of product then these unit of product then these
+also have inventories stocks in also have inventories stocks in also have inventories stocks in
+between we count just how much is there between we count just how much is there between we count just how much is there
+right we go to the floor one day and right we go to the floor one day and right we go to the floor one day and
+generally from the end of the process we generally from the end of the process we generally from the end of the process we
+go back but we just go and count we go back but we just go and count we go back but we just go and count we
+check in the finished goods Warehouse check in the finished goods Warehouse check in the finished goods Warehouse
+how many pallets do we have six 600 how many pallets do we have six 600 how many pallets do we have six 600
+pallets of various products right we pallets of various products right we pallets of various products right we
+probably make a couple of different probably make a couple of different probably make a couple of different
+shampoo types 600 pallets worth in the shampoo types 600 pallets worth in the shampoo types 600 pallets worth in the
+finished good uh Warehouse we've got 60 finished good uh Warehouse we've got 60 finished good uh Warehouse we've got 60
+pallets sitting between filling and pallets sitting between filling and pallets sitting between filling and
+packaging and uh we've got six full packaging and uh we've got six full packaging and uh we've got six full
+tanks something in that tanks something in that tanks something in that
+order uh keeping enough for 300 pallets order uh keeping enough for 300 pallets order uh keeping enough for 300 pallets
+worth of all kinds of premixes that go worth of all kinds of premixes that go worth of all kinds of premixes that go
+into our shampoos so we just counted into our shampoos so we just counted into our shampoos so we just counted
+these how many pallets worth of stuff these how many pallets worth of stuff these how many pallets worth of stuff
+and here they were actual pallets here and here they were actual pallets here and here they were actual pallets here
+it is tanks converted into it is tanks converted into it is tanks converted into
+pallets now how will we use that we are pallets now how will we use that we are pallets now how will we use that we are
+going to go calculate another couple of going to go calculate another couple of going to go calculate another couple of
+interesting numbers so these were well interesting numbers so these were well interesting numbers so these were well
+the cycle times are already a the cycle times are already a the cycle times are already a
+calculation but now we're going to calculation but now we're going to calculation but now we're going to
+calculate a couple of different things calculate a couple of different things calculate a couple of different things
+and we start with TCT time which is very and we start with TCT time which is very and we start with TCT time which is very
+close to cycle time but TCT time is is close to cycle time but TCT time is is close to cycle time but TCT time is is
+sort of the cycle time of the customer sort of the cycle time of the customer sort of the cycle time of the customer
+so on so on so on
+average how long do we have to fulfill average how long do we have to fulfill average how long do we have to fulfill
+orders right our production will just go orders right our production will just go orders right our production will just go
+and that is a tuct right it is uh a beat and that is a tuct right it is uh a beat and that is a tuct right it is uh a beat
+a drum beat of the machine and in fact a drum beat of the machine and in fact a drum beat of the machine and in fact
+the drum of uh theory of constraints is the drum of uh theory of constraints is the drum of uh theory of constraints is
+sort of the same how often do we need to sort of the same how often do we need to sort of the same how often do we need to
+make the product there is some buffer uh make the product there is some buffer uh make the product there is some buffer uh
+so that we can deal with the the little so that we can deal with the the little so that we can deal with the the little
+seasonalities throughout the day or the seasonalities throughout the day or the seasonalities throughout the day or the
+week we run this Factory 24 week we run this Factory 24 week we run this Factory 24
+hours every 24 hours we need to produce hours every 24 hours we need to produce hours every 24 hours we need to produce
+120 120 120
+pallets so our net production time is 24 pallets so our net production time is 24 pallets so our net production time is 24
+hours if you only have 12 hours a day hours if you only have 12 hours a day hours if you only have 12 hours a day
+you have to reduce it if you don't work you have to reduce it if you don't work you have to reduce it if you don't work
+we can't also reduce this right but we we can't also reduce this right but we we can't also reduce this right but we
+use the full 24 hours so that is five use the full 24 hours so that is five use the full 24 hours so that is five
+pallets per pallets per pallets per
+hour hour hour
+or 60 / 5 which is the same as uh or 60 / 5 which is the same as uh or 60 / 5 which is the same as uh
+1,440 divided by 1,440 divided by 1,440 divided by
+120 or 12 minutes per pet 12 minutes per pet 12 minutes per
+pallet is our Tu time and we want to pallet is our Tu time and we want to pallet is our Tu time and we want to
+express it in the same unit as we have express it in the same unit as we have express it in the same unit as we have
+all these times these are also minutes all these times these are also minutes all these times these are also minutes
+per ballot because the ballot was our per ballot because the ballot was our per ballot because the ballot was our
+unit so that already shows us a couple unit so that already shows us a couple unit so that already shows us a couple
+of interesting things of interesting things of interesting things
+we see that mixing can easily make it we see that mixing can easily make it we see that mixing can easily make it
+packaging well yeah pretty good I mean packaging well yeah pretty good I mean packaging well yeah pretty good I mean
+they they still have 10 20% over they they still have 10 20% over they they still have 10 20% over
+capacity which is fine filling however capacity which is fine filling however capacity which is fine filling however
+is exactly at Tu time and that is not a is exactly at Tu time and that is not a is exactly at Tu time and that is not a
+huge problem because technically we can huge problem because technically we can huge problem because technically we can
+deliver but if you are so close to TCH deliver but if you are so close to TCH deliver but if you are so close to TCH
+time then you know that anything going time then you know that anything going time then you know that anything going
+wrong in filling immediately has a knock wrong in filling immediately has a knock wrong in filling immediately has a knock
+on effect so so it is a red flag that on effect so so it is a red flag that on effect so so it is a red flag that
+we'll get to a bit later again and then we'll get to a bit later again and then we'll get to a bit later again and then
+this nice little bar underneath here this nice little bar underneath here this nice little bar underneath here
+this bar is used to indicate what are this bar is used to indicate what are this bar is used to indicate what are
+the value added times and what are the the value added times and what are the the value added times and what are the
+weight times now value added here is a weight times now value added here is a weight times now value added here is a
+bit loose right because within this bit loose right because within this bit loose right because within this
+whole process there is plenty of waste whole process there is plenty of waste whole process there is plenty of waste
+within that process there is plenty of within that process there is plenty of within that process there is plenty of
+waste but we call the entire process waste but we call the entire process waste but we call the entire process
+time so the time that it takes a product time so the time that it takes a product time so the time that it takes a product
+to one unit of product to go through the to one unit of product to go through the to one unit of product to go through the
+process we call it value added right so process we call it value added right so process we call it value added right so
+that that is how a value stream map that that is how a value stream map that that is how a value stream map
+defines it a value stream map is a defines it a value stream map is a defines it a value stream map is a
+pretty high over a pretty big level sort pretty high over a pretty big level sort pretty high over a pretty big level sort
+of tool not Define detail so what we do of tool not Define detail so what we do of tool not Define detail so what we do
+here it's actually super simple because here it's actually super simple because here it's actually super simple because
+the value added time is the process time the value added time is the process time the value added time is the process time
+not the cycle time the process time so not the cycle time the process time so not the cycle time the process time so
+we simply copy it the waiting times however inventory it the waiting times however inventory
+time they are a bit more difficult they are and there is two ways difficult they are and there is two ways
+to calculate this the to calculate this the to calculate this the
+inventory inventory inventory
+times either the cycle time of the next times either the cycle time of the next times either the cycle time of the next
+process or we just multiply it with our process or we just multiply it with our process or we just multiply it with our
+T time for any process now why would T time for any process now why would T time for any process now why would
+this work so well right so you would say this work so well right so you would say this work so well right so you would say
+the the idea let's start with that the the the idea let's start with that the the the idea let's start with that the
+idea is if I have one marked product idea is if I have one marked product idea is if I have one marked product
+right I have one customer order and I'm right I have one customer order and I'm right I have one customer order and I'm
+going to just put a red sticker on it going to just put a red sticker on it going to just put a red sticker on it
+and it will go through the process it and it will go through the process it and it will go through the process it
+arrives at mixing takes us 360 minutes arrives at mixing takes us 360 minutes arrives at mixing takes us 360 minutes
+then it's in the old actually in the then it's in the old actually in the then it's in the old actually in the
+newest tank the bottom of the newest tank the bottom of the newest tank the bottom of the
+pile how long does it take pile how long does it take pile how long does it take
+filling to get to that product if we filling to get to that product if we filling to get to that product if we
+don't expedited right it just has to don't expedited right it just has to don't expedited right it just has to
+move through this whole inventory we move through this whole inventory we move through this whole inventory we
+assume first in first out so for that it assume first in first out so for that it assume first in first out so for that it
+depends on how quickly filling can pull depends on how quickly filling can pull depends on how quickly filling can pull
+products out of this products out of this products out of this
+inventory now for filling that is every inventory now for filling that is every inventory now for filling that is every
+12 minutes it pulls a pallets worth of 12 minutes it pulls a pallets worth of 12 minutes it pulls a pallets worth of
+product out of there the thing is here product out of there the thing is here product out of there the thing is here
+between filling and between filling and between filling and
+packaging it can pull a pallet out every packaging it can pull a pallet out every packaging it can pull a pallet out every
+10 minutes so this inventory goes a bit 10 minutes so this inventory goes a bit 10 minutes so this inventory goes a bit
+faster faster faster
+in practice this is pretty difficult to in practice this is pretty difficult to in practice this is pretty difficult to
+calculate and also in practice you know calculate and also in practice you know calculate and also in practice you know
+we're we're going to go to either the we're we're going to go to either the we're we're going to go to either the
+120 pallets per day so 12 minute duct 120 pallets per day so 12 minute duct 120 pallets per day so 12 minute duct
+time or the slowest process we time or the slowest process we time or the slowest process we
+have which in our case also have which in our case also have which in our case also
+12 so that sort of is more easy but it 12 so that sort of is more easy but it 12 so that sort of is more easy but it
+is the way that can usually work just is the way that can usually work just is the way that can usually work just
+fine but no that formally you have to fine but no that formally you have to fine but no that formally you have to
+use the cycle time of the next use the cycle time of the next use the cycle time of the next
+process or ATT time so that's what we process or ATT time so that's what we process or ATT time so that's what we
+will do 300 ballots worth of will do 300 ballots worth of will do 300 ballots worth of
+inventory times 12 uh minutes of Tu inventory times 12 uh minutes of Tu inventory times 12 uh minutes of Tu
+time that is a lot time that is a lot time that is a lot
+more than that process time isn't it more than that process time isn't it more than that process time isn't it
+this is something you will see quite this is something you will see quite this is something you will see quite
+often depends a bit where in your often depends a bit where in your often depends a bit where in your
+process this buffer is but most process this buffer is but most process this buffer is but most
+processes have quite a serious buffer processes have quite a serious buffer processes have quite a serious buffer
+then this is just like a a working stock then this is just like a a working stock then this is just like a a working stock
+this is half a day's worth of product so this is half a day's worth of product so this is half a day's worth of product so
+this is quite common a low supply of this is quite common a low supply of this is quite common a low supply of
+working materials but a buffer working materials but a buffer working materials but a buffer
+nonetheless so this is not a continuous nonetheless so this is not a continuous nonetheless so this is not a continuous
+line so these 60 we could say we line so these 60 we could say we line so these 60 we could say we
+multiply it by the cycle time of 10 I've multiply it by the cycle time of 10 I've multiply it by the cycle time of 10 I've
+chosen to multiply it by 12 chosen to multiply it by 12 chosen to multiply it by 12
+minutes and the finished good stock we minutes and the finished good stock we minutes and the finished good stock we
+have 600 ballots worth of product in have 600 ballots worth of product in have 600 ballots worth of product in
+there because basically we have a couple there because basically we have a couple there because basically we have a couple
+of days worth of product our five day or product our five day or
+7,200 minute supply of finished goods is 7,200 minute supply of finished goods is 7,200 minute supply of finished goods is
+over there so this is the total process over there so this is the total process over there so this is the total process
+time sort of the value added time and time sort of the value added time and time sort of the value added time and
+this here is the total time that it's this here is the total time that it's this here is the total time that it's
+just waiting somewhere now we have a just waiting somewhere now we have a just waiting somewhere now we have a
+measure for that as well which is the measure for that as well which is the measure for that as well which is the
+process cycle effect efficiency now it's process cycle effect efficiency now it's process cycle effect efficiency now it's
+not top divided by bottom it's top not top divided by bottom it's top not top divided by bottom it's top
+divided by everything remember if we divided by everything remember if we divided by everything remember if we
+have a new order and it just flows have a new order and it just flows have a new order and it just flows
+through the whole system it would start through the whole system it would start through the whole system it would start
+here it needs to be mixed then it's here it needs to be mixed then it's here it needs to be mixed then it's
+waiting then it'll be filled then it's waiting then it'll be filled then it's waiting then it'll be filled then it's
+waiting it'll be nicely packaged and waiting it'll be nicely packaged and waiting it'll be nicely packaged and
+then it's waiting until first in first then it's waiting until first in first then it's waiting until first in first
+out it gets to the point where we can out it gets to the point where we can out it gets to the point where we can
+sell it to the customer so if we go for sell it to the customer so if we go for sell it to the customer so if we go for
+process cycle efficiency process cycle efficiency process cycle efficiency
+we want to know the value added which is all of the process added which is all of the process
+times divided by the total lead times divided by the total lead times divided by the total lead
+time and the total lead time is the time and the total lead time is the time and the total lead time is the
+whole whole whole
+thing so in our thing so in our thing so in our
+case adding those together is we have only the top divided by we have only the top divided by
+everything almost 12,000 gets to 3.7% process cycle 3.7% process cycle
+efficiency now that number what can we efficiency now that number what can we efficiency now that number what can we
+do with it I can already tell you there do with it I can already tell you there do with it I can already tell you there
+is no world class standard or a typical is no world class standard or a typical is no world class standard or a typical
+reference value for that I can tell you reference value for that I can tell you reference value for that I can tell you
+that if you want to focus on lead time that if you want to focus on lead time that if you want to focus on lead time
+for for for
+customers uh or the the flow through customers uh or the the flow through customers uh or the the flow through
+your whole process then when you are your whole process then when you are your whole process then when you are
+well below well below well below
+10% and you can really see process cycle 10% and you can really see process cycle 10% and you can really see process cycle
+efficiency that are under 1% even if you efficiency that are under 1% even if you efficiency that are under 1% even if you
+are well below 10% then you know that are well below 10% then you know that are well below 10% then you know that
+focusing on how you manage focusing on how you manage focusing on how you manage
+inventory is going to give you a very inventory is going to give you a very inventory is going to give you a very
+good opportunity of reducing overall good opportunity of reducing overall good opportunity of reducing overall
+lead lead lead
+times because there is a lot to be times because there is a lot to be times because there is a lot to be
+gained there if you are well above gained there if you are well above gained there if you are well above
+10% then almost certainly you should be 10% then almost certainly you should be 10% then almost certainly you should be
+checking just your checking just your checking just your
+processes but can we do something with processes but can we do something with processes but can we do something with
+those process times can we make that those process times can we make that those process times can we make that
+more flexible and quicker so that's how more flexible and quicker so that's how more flexible and quicker so that's how
+you can use it now also and that is the you can use it now also and that is the you can use it now also and that is the
+main use you can use this to then check main use you can use this to then check main use you can use this to then check
+yourself again so it can a Target to get yourself again so it can a Target to get yourself again so it can a Target to get
+this higher than it was to show we're this higher than it was to show we're this higher than it was to show we're
+wasting less time we're putting less wasting less time we're putting less wasting less time we're putting less
+into all kinds of into all kinds of into all kinds of
+inventories that's how you use that inventories that's how you use that inventories that's how you use that
+number these they are all super number these they are all super number these they are all super
+important because when we think about important because when we think about important because when we think about
+what do we now and that is sort of step what do we now and that is sort of step what do we now and that is sort of step
+five uh of making real stre map where five uh of making real stre map where five uh of making real stre map where
+are we going to focus this is a tool for are we going to focus this is a tool for are we going to focus this is a tool for
+focusing this is not a detailed analysis focusing this is not a detailed analysis focusing this is not a detailed analysis
+tool this is in the make used in measure tool this is in the make used in measure tool this is in the make used in measure
+phase right when we want to know about phase right when we want to know about phase right when we want to know about
+the problem when we want to know about the problem when we want to know about the problem when we want to know about
+the process not too much about the the process not too much about the the process not too much about the
+causes yet so what we're going to do is causes yet so what we're going to do is causes yet so what we're going to do is
+we're going to focus on hey let's check we're going to focus on hey let's check we're going to focus on hey let's check
+tuck time versus cycle times this one tuck time versus cycle times this one tuck time versus cycle times this one
+here that's a here that's a here that's a
+thing also large thing also large thing also large
+inventories I am not too worried about inventories I am not too worried about inventories I am not too worried about
+this inventory I am much more worried this inventory I am much more worried this inventory I am much more worried
+about this one it's a lot it probably about this one it's a lot it probably about this one it's a lot it probably
+makes us not flexible makes us not flexible makes us not flexible
+right so this year time is a lot maybe right so this year time is a lot maybe right so this year time is a lot maybe
+that one but as I said be careful with that one but as I said be careful with that one but as I said be careful with
+your finished goods because they might your finished goods because they might your finished goods because they might
+actually when you really start reducing actually when you really start reducing actually when you really start reducing
+here it might happen that you start here it might happen that you start here it might happen that you start
+making a planning buffer for what how making a planning buffer for what how making a planning buffer for what how
+much your customers have to order which much your customers have to order which much your customers have to order which
+is you know not in their best interest is you know not in their best interest is you know not in their best interest
+either and then what we do is we say either and then what we do is we say either and then what we do is we say
+these are the places we will dive into these are the places we will dive into these are the places we will dive into
+and usually instead of it's nice Circle and usually instead of it's nice Circle and usually instead of it's nice Circle
+we make that kaen bursts you can also draw them that kaen bursts you can also draw them
+a little smaller nicely to the side but a little smaller nicely to the side but a little smaller nicely to the side but
+this this this
+indicates these are the places we need indicates these are the places we need indicates these are the places we need
+to investigate or basically it's that to investigate or basically it's that to investigate or basically it's that
+one that one and that one because those one that one and that one because those one that one and that one because those
+are the numbers corresponding to there are the numbers corresponding to there are the numbers corresponding to there
+here because we know that filling can here because we know that filling can here because we know that filling can
+only barely make the tuck time if you only barely make the tuck time if you only barely make the tuck time if you
+have any process that has a cycle time have any process that has a cycle time have any process that has a cycle time
+that is higher than your attack time that is higher than your attack time that is higher than your attack time
+absolutely you need to look into it and absolutely you need to look into it and absolutely you need to look into it and
+the big places especially in front of the big places especially in front of the big places especially in front of
+which you have a lot of inventory for which you have a lot of inventory for which you have a lot of inventory for
+this you're mainly going to be looking this you're mainly going to be looking this you're mainly going to be looking
+at that interaction not too much of at that interaction not too much of at that interaction not too much of
+mixing mixing mixing
+although knowing that this is a mixing although knowing that this is a mixing although knowing that this is a mixing
+process with large batches probably we process with large batches probably we process with large batches probably we
+we all be looking into that one but here we all be looking into that one but here we all be looking into that one but here
+you combine process knowledge with what you combine process knowledge with what you combine process knowledge with what
+the data tells you so that is how you the data tells you so that is how you the data tells you so that is how you
+use a value Stream app with those times use a value Stream app with those times use a value Stream app with those times
+right process time cycle time tuck time right process time cycle time tuck time right process time cycle time tuck time
+total value add all the process times total value add all the process times total value add all the process times
+added together total lead time is all of added together total lead time is all of added together total lead time is all of
+them added together and you divide those them added together and you divide those them added together and you divide those
+on each other and you get the process on each other and you get the process on each other and you get the process
+cycle efficiency so all the process cycle efficiency so all the process cycle efficiency so all the process
+types divided by process and inventory types divided by process and inventory types divided by process and inventory
+types Al together gives you that types Al together gives you that types Al together gives you that
+percentage that is how you get most of percentage that is how you get most of percentage that is how you get most of
+those numbers in a value stream map that those numbers in a value stream map that those numbers in a value stream map that
+are the basis of a lean analysis but are the basis of a lean analysis but are the basis of a lean analysis but
+also the basis of a good first process also the basis of a good first process also the basis of a good first process
+analysis I would really recommend you analysis I would really recommend you analysis I would really recommend you
+make these for most of your improvement make these for most of your improvement make these for most of your improvement
+projects just to know what we're dealing projects just to know what we're dealing projects just to know what we're dealing
+with even better than for an improvement with even better than for an improvement with even better than for an improvement
+project make it for your pre-analysis project make it for your pre-analysis project make it for your pre-analysis
+phase where you do a loss analysis type phase where you do a loss analysis type phase where you do a loss analysis type
+of thing on your main processes because of thing on your main processes because of thing on your main processes because
+this will tell you where you want to this will tell you where you want to this will tell you where you want to
+focus for more material flow which is a focus for more material flow which is a focus for more material flow which is a
+different Focus than a pure cost flow do different Focus than a pure cost flow do different Focus than a pure cost flow do
+both and you get a good balance of what both and you get a good balance of what both and you get a good balance of what
+you want to tackle in your process so I you want to tackle in your process so I you want to tackle in your process so I
+hope even with my slightly under the we hope even with my slightly under the we hope even with my slightly under the we
+but I just wanted to make this video but I just wanted to make this video but I just wanted to make this video
+with my lower energy today that this with my lower energy today that this with my lower energy today that this
+gave you the energy to go and make your gave you the energy to go and make your gave you the energy to go and make your
+own value Stream app get those numbers own value Stream app get those numbers own value Stream app get those numbers
+down as needed good luck with your value down as needed good luck with your value down as needed good luck with your value
+Stream app do hit the like button ask Stream app do hit the like button ask Stream app do hit the like button ask
+some questions in the comments if this some questions in the comments if this some questions in the comments if this
+tricker some questions and for now I tricker some questions and for now I tricker some questions and for now I
+wish you the best of luck making your wish you the best of luck making your wish you the best of luck making your
+own value stream analysis and as always own value stream analysis and as always own value stream analysis and as always
+don't forget to also enjoy the don't forget to also enjoy the don't forget to also enjoy the
+continuous Improvement Journey 

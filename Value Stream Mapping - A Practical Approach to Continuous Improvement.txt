@@ -1,0 +1,544 @@
+foreign foreign
+[Music] [Music] [Music]
+and we are up to I Believe episode 56 on and we are up to I Believe episode 56 on and we are up to I Believe episode 56 on
+our actual shorts wow uh we last came our actual shorts wow uh we last came our actual shorts wow uh we last came
+our last episode was maybe a month ago our last episode was maybe a month ago our last episode was maybe a month ago
+and since then we've had some uh and since then we've had some uh and since then we've had some uh
+recordings or some episodes on safe the recordings or some episodes on safe the recordings or some episodes on safe the
+scale natural framework and X scale scale natural framework and X scale scale natural framework and X scale
+today we're going to be getting back to today we're going to be getting back to today we're going to be getting back to
+our our Azure shorts which is really a our our Azure shorts which is really a our our Azure shorts which is really a
+short discussion about something that we short discussion about something that we short discussion about something that we
+find uh pertinent to uh to hopefully to find uh pertinent to uh to hopefully to find uh pertinent to uh to hopefully to
+you you you
+and so with that last week we uh we were and so with that last week we uh we were and so with that last week we uh we were
+at a client site and we conducted a at a client site and we conducted a at a client site and we conducted a
+value stream mapping session and you value stream mapping session and you value stream mapping session and you
+know I've I've been personally been part know I've I've been personally been part know I've I've been personally been part
+of many value stream mapping sessions of many value stream mapping sessions of many value stream mapping sessions
+but mostly using the safe the scale but mostly using the safe the scale but mostly using the safe the scale
+natural Frameworks model for Value natural Frameworks model for Value natural Frameworks model for Value
+stream mapping and and this one was a stream mapping and and this one was a stream mapping and and this one was a
+little different and it was one that little different and it was one that little different and it was one that
+that uh we the Azure Meridian folks we that uh we the Azure Meridian folks we that uh we the Azure Meridian folks we
+developed and mainly really Mike Mike developed and mainly really Mike Mike developed and mainly really Mike Mike
+jebber who's on the call today and so I jebber who's on the call today and so I jebber who's on the call today and so I
+thought we could kind of delve into that thought we could kind of delve into that thought we could kind of delve into that
+the technique that we used the technique that we used the technique that we used
+um and the results and the outcomes that um and the results and the outcomes that um and the results and the outcomes that
+It produced so I'm going to turn it to It produced so I'm going to turn it to It produced so I'm going to turn it to
+Mike uh Mike tell us a little bit about Mike uh Mike tell us a little bit about Mike uh Mike tell us a little bit about
+what we did at a high level gotcha so uh what we did at a high level gotcha so uh what we did at a high level gotcha so uh
+we do this as part of our accelerator we do this as part of our accelerator we do this as part of our accelerator
+programs as part of our uh the disrupter programs as part of our uh the disrupter programs as part of our uh the disrupter
+method signature model uh it's really method signature model uh it's really method signature model uh it's really
+meant to be a a part of a group of meant to be a a part of a group of meant to be a a part of a group of
+activities or exercises that allows a activities or exercises that allows a activities or exercises that allows a
+company or a group of people in this company or a group of people in this company or a group of people in this
+case to really hone in on current state case to really hone in on current state case to really hone in on current state
+and the reason we're doing that is we're and the reason we're doing that is we're and the reason we're doing that is we're
+trying to get a lot of ahas we talk trying to get a lot of ahas we talk trying to get a lot of ahas we talk
+about in in a lot of these as we did about in in a lot of these as we did about in in a lot of these as we did
+this week we talked about change and this week we talked about change and this week we talked about change and
+what change is like and how different what change is like and how different what change is like and how different
+humans interact differently with change humans interact differently with change humans interact differently with change
+and how do you help folks move forward and how do you help folks move forward and how do you help folks move forward
+with change this is one of those one of with change this is one of those one of with change this is one of those one of
+those pieces of the puzzle that we do to those pieces of the puzzle that we do to those pieces of the puzzle that we do to
+really help a group understand Uh really help a group understand Uh really help a group understand Uh
+current state get the space to empty the current state get the space to empty the current state get the space to empty the
+glass as we talk about in the change glass as we talk about in the change glass as we talk about in the change
+management uh material that we have uh management uh material that we have uh management uh material that we have uh
+and to get some ahas it's also also a and to get some ahas it's also also a and to get some ahas it's also also a
+chance for us to get ahas as well for us chance for us to get ahas as well for us chance for us to get ahas as well for us
+to learn about uh the group that we're to learn about uh the group that we're to learn about uh the group that we're
+with to get an understanding of current with to get an understanding of current with to get an understanding of current
+state and and again we've talked uh for state and and again we've talked uh for state and and again we've talked uh for
+example last week we talked with this example last week we talked with this example last week we talked with this
+group for several weeks prior to our our group for several weeks prior to our our group for several weeks prior to our our
+kickoff session that we had together kickoff session that we had together kickoff session that we had together
+with them but when we get into the with them but when we get into the with them but when we get into the
+activity uh it's really interesting to activity uh it's really interesting to activity uh it's really interesting to
+watch everybody get involved and to to watch everybody get involved and to to watch everybody get involved and to to
+exercise this this activity because this exercise this this activity because this exercise this this activity because this
+isn't something we sit down in the isn't something we sit down in the isn't something we sit down in the
+traditional sense and have someone do traditional sense and have someone do traditional sense and have someone do
+either a value stream map so people will either a value stream map so people will either a value stream map so people will
+recognize it as process mapping looking recognize it as process mapping looking recognize it as process mapping looking
+at an idea or looking at the flow of a at an idea or looking at the flow of a at an idea or looking at the flow of a
+portion of an organization operating portion of an organization operating portion of an organization operating
+model uh from the Inception of an idea model uh from the Inception of an idea model uh from the Inception of an idea
+to the delivery of value somewhere right to the delivery of value somewhere right to the delivery of value somewhere right
+and when you look at those traditional and when you look at those traditional and when you look at those traditional
+models a lot of times it's interviews models a lot of times it's interviews models a lot of times it's interviews
+it's time spent spent talking to it's time spent spent talking to it's time spent spent talking to
+different people while they're going different people while they're going different people while they're going
+through their work on their regular days through their work on their regular days through their work on their regular days
+it's not really dedicated time where it's not really dedicated time where it's not really dedicated time where
+everybody gets to get together and do everybody gets to get together and do everybody gets to get together and do
+this as an activity I think that's one this as an activity I think that's one this as an activity I think that's one
+of the key differences that that I like of the key differences that that I like of the key differences that that I like
+that we do is we have these value stream that we do is we have these value stream that we do is we have these value stream
+Maps Maps Maps
+um this idea of a segment of their um this idea of a segment of their um this idea of a segment of their
+business from idea all the way to Value business from idea all the way to Value business from idea all the way to Value
+delivery gets generated from The Source delivery gets generated from The Source delivery gets generated from The Source
+um from groups of people that have a um from groups of people that have a um from groups of people that have a
+have a very uh broad reach over the have a very uh broad reach over the have a very uh broad reach over the
+organization can see that that segment organization can see that that segment organization can see that that segment
+that we're looking at they all can that we're looking at they all can that we're looking at they all can
+participate in that segment in some way participate in that segment in some way participate in that segment in some way
+so we usually pick a topic or something so we usually pick a topic or something so we usually pick a topic or something
+that they can all uh inject in so that they can all uh inject in so that they can all uh inject in so
+there's not somebody just sitting back there's not somebody just sitting back there's not somebody just sitting back
+and kind of doing this although there is and kind of doing this although there is and kind of doing this although there is
+a lot of learning because a lot of folks a lot of learning because a lot of folks a lot of learning because a lot of folks
+only see in you know organizations that only see in you know organizations that only see in you know organizations that
+are siled they only see their silo or are siled they only see their silo or are siled they only see their silo or
+they only see things to the right or to they only see things to the right or to they only see things to the right or to
+the left of them they don't see the the left of them they don't see the the left of them they don't see the
+whole it's part of that aha a lot of whole it's part of that aha a lot of whole it's part of that aha a lot of
+frustrations come out uh in a lot of frustrations come out uh in a lot of frustrations come out uh in a lot of
+ways about current struggles and ways about current struggles and ways about current struggles and
+impediments and issues and stuff like impediments and issues and stuff like impediments and issues and stuff like
+that but but it's really this group that but but it's really this group that but but it's really this group
+getting together and generating this getting together and generating this getting together and generating this
+information on their own uh and we'll information on their own uh and we'll information on their own uh and we'll
+talk a little bit about some of the talk a little bit about some of the talk a little bit about some of the
+outcomes and things that they get but outcomes and things that they get but outcomes and things that they get but
+that's that's kind of the differences in that's that's kind of the differences in that's that's kind of the differences in
+what it is versus some of the more what it is versus some of the more what it is versus some of the more
+traditional ways to generate a process traditional ways to generate a process traditional ways to generate a process
+map process flow diagram or a value map process flow diagram or a value map process flow diagram or a value
+stream map stream map stream map
+yeah so Chris you weren't there so just yeah so Chris you weren't there so just yeah so Chris you weren't there so just
+to give you a little context and and to give you a little context and and to give you a little context and and
+love to hear your your questions love to hear your your questions love to hear your your questions
+um on this um on this um on this
+um this this was sort of a a little um this this was sort of a a little um this this was sort of a a little
+deeper dive into you know it was more of deeper dive into you know it was more of deeper dive into you know it was more of
+a lean implementation of the value a lean implementation of the value a lean implementation of the value
+stream map rather than an agile stream map rather than an agile stream map rather than an agile
+implementation of the value stream map implementation of the value stream map implementation of the value stream map
+so we were we were looking at not just so we were we were looking at not just so we were we were looking at not just
+the the steps and the flow of value as the the steps and the flow of value as the the steps and the flow of value as
+it traversed across this line of it traversed across this line of it traversed across this line of
+business but also the the uh the blocks business but also the the uh the blocks business but also the the uh the blocks
+or impediments along the way and we Mark or impediments along the way and we Mark or impediments along the way and we Mark
+those along the way and it was it was uh those along the way and it was it was uh those along the way and it was it was uh
+very Illuminating not only for us of very Illuminating not only for us of very Illuminating not only for us of
+course being The Outsiders but but also course being The Outsiders but but also course being The Outsiders but but also
+for them for them for them
+um so having said that and what what um so having said that and what what um so having said that and what what
+comes to mind for you Chris as a comes to mind for you Chris as a comes to mind for you Chris as a
+question you know sort of to get into question you know sort of to get into question you know sort of to get into
+how we did it or how what they got out how we did it or how what they got out how we did it or how what they got out
+of it of it of it
+well who's in the room Mike well who's in the room Mike well who's in the room Mike
+for starts well for this it for this for starts well for this it for this for starts well for this it for this
+particular uh for this particular particular uh for this particular particular uh for this particular
+exercise this is a catalyst team so this exercise this is a catalyst team so this exercise this is a catalyst team so this
+group was brought together at this group was brought together at this group was brought together at this
+accelerator to be a catalyst team for accelerator to be a catalyst team for accelerator to be a catalyst team for
+continuous Improvement within the continuous Improvement within the continuous Improvement within the
+organization organization organization
+so what we did is we selected a segment so what we did is we selected a segment so what we did is we selected a segment
+of one of their value streams that of one of their value streams that of one of their value streams that
+everyone in that room had enough everyone in that room had enough everyone in that room had enough
+experience and knowledge around that experience and knowledge around that experience and knowledge around that
+they could participate in again we're they could participate in again we're they could participate in again we're
+not trying to solve all the problems of not trying to solve all the problems of not trying to solve all the problems of
+an organization in in a day and a half an organization in in a day and a half an organization in in a day and a half
+uh which is how much time we've spent on uh which is how much time we've spent on uh which is how much time we've spent on
+this this this
+but what we're trying to do is to get but what we're trying to do is to get but what we're trying to do is to get
+them into a pattern of activity together them into a pattern of activity together them into a pattern of activity together
+in terms of collaborating bringing up in terms of collaborating bringing up in terms of collaborating bringing up
+ideas and getting big and visual with ideas and getting big and visual with ideas and getting big and visual with
+what they do because we did this all on what they do because we did this all on what they do because we did this all on
+the walls right we did this in a visual the walls right we did this in a visual the walls right we did this in a visual
+big and visual way you can do it remote big and visual way you can do it remote big and visual way you can do it remote
+but it doesn't have the same impact this but it doesn't have the same impact this but it doesn't have the same impact this
+group was kind of a layer I would say group was kind of a layer I would say group was kind of a layer I would say
+middle upper layer of the organization middle upper layer of the organization middle upper layer of the organization
+there were engineers there were line there were engineers there were line there were engineers there were line
+managers there were product owners there managers there were product owners there managers there were product owners there
+were folks that were responsible for were folks that were responsible for were folks that were responsible for
+operations and all of the services for operations and all of the services for operations and all of the services for
+all of these groups there was testing all of these groups there was testing all of these groups there was testing
+and automation there was some senior and automation there was some senior and automation there was some senior
+leadership a couple of folks that report leadership a couple of folks that report leadership a couple of folks that report
+directly to the CTO and another group directly to the CTO and another group directly to the CTO and another group
+another person that reports the COO so another person that reports the COO so another person that reports the COO so
+you had operations and technology in you had operations and technology in you had operations and technology in
+there so it was it was a smattering of there so it was it was a smattering of there so it was it was a smattering of
+folks across the the group who who who folks across the the group who who who folks across the the group who who who
+was is going to be they're they're was is going to be they're they're was is going to be they're they're
+they're going to be that initial they're going to be that initial they're going to be that initial
+Catalyst team for for continuous Catalyst team for for continuous Catalyst team for for continuous
+Improvement for the entire organization Improvement for the entire organization Improvement for the entire organization
+and this is an organization that has and this is an organization that has and this is an organization that has
+multiple products those products grew a multiple products those products grew a multiple products those products grew a
+lot through acquisition so there's a lot lot through acquisition so there's a lot lot through acquisition so there's a lot
+of natural kind of siloing that happens of natural kind of siloing that happens of natural kind of siloing that happens
+when you apply or add companies to other when you apply or add companies to other when you apply or add companies to other
+companies companies companies
+um but it's it it was interesting to see um but it's it it was interesting to see um but it's it it was interesting to see
+because because because
+um they're already there you can see um they're already there you can see um they're already there you can see
+like when we do this you can see the like when we do this you can see the like when we do this you can see the
+type of cultural strengths that an type of cultural strengths that an type of cultural strengths that an
+organization has just in the way that organization has just in the way that organization has just in the way that
+they kind of rally around and actually they kind of rally around and actually they kind of rally around and actually
+operate and in during this activity or operate and in during this activity or operate and in during this activity or
+some of the challenges they may have uh some of the challenges they may have uh some of the challenges they may have uh
+some of the gaps they may have in terms some of the gaps they may have in terms some of the gaps they may have in terms
+of uh their collaboration maturity uh of uh their collaboration maturity uh of uh their collaboration maturity uh
+around their organizational knowledge around their organizational knowledge around their organizational knowledge
+and breadth and depth across their the and breadth and depth across their the and breadth and depth across their the
+entire value stream versus just their entire value stream versus just their entire value stream versus just their
+segments segments segments
+um so it was uh it was it was a good um so it was uh it was it was a good um so it was uh it was it was a good
+group and they jumped right in you know group and they jumped right in you know group and they jumped right in you know
+we were very fortunate with this group we were very fortunate with this group we were very fortunate with this group
+their culture very strong culture very their culture very strong culture very their culture very strong culture very
+collaborative culture collaborative culture collaborative culture
+some folks were as new as a couple of some folks were as new as a couple of some folks were as new as a couple of
+years other folks had been there over 19 years other folks had been there over 19 years other folks had been there over 19
+or 20 years so it was a big smattering or 20 years so it was a big smattering or 20 years so it was a big smattering
+of knowledge and different expertise in of knowledge and different expertise in of knowledge and different expertise in
+the group did they as you were taking the group did they as you were taking the group did they as you were taking
+them through it how resistant to to them through it how resistant to to them through it how resistant to to
+doing the activity were they I don't doing the activity were they I don't doing the activity were they I don't
+think that they were in this case um think that they were in this case um think that they were in this case um
+we've had groups that have gone in we've had groups that have gone in we've had groups that have gone in
+before and they've like we've done this before and they've like we've done this before and they've like we've done this
+before we we've we value stream map we before we we've we value stream map we before we we've we value stream map we
+do process flow Maps here's all of our do process flow Maps here's all of our do process flow Maps here's all of our
+process flow Maps we're like great process flow Maps we're like great process flow Maps we're like great
+that's that's wonderful uh part of this that's that's wonderful uh part of this that's that's wonderful uh part of this
+really isn't intended as an exercise to really isn't intended as an exercise to really isn't intended as an exercise to
+generate a value stream map or a process generate a value stream map or a process generate a value stream map or a process
+flow map to show everybody where we are flow map to show everybody where we are flow map to show everybody where we are
+current state we use that as an activity current state we use that as an activity current state we use that as an activity
+to to generate all these other things to to generate all these other things to to generate all these other things
+one of our intents in doing this and the one of our intents in doing this and the one of our intents in doing this and the
+reason it's structured the way that it reason it's structured the way that it reason it's structured the way that it
+is is we're looking at the end of about is is we're looking at the end of about is is we're looking at the end of about
+a day and a half closer maybe a day and a day and a half closer maybe a day and a day and a half closer maybe a day and
+a half to two days to be able to take a a half to two days to be able to take a a half to two days to be able to take a
+group of people from nothing up on the group of people from nothing up on the group of people from nothing up on the
+wall to all of these early some low wall to all of these early some low wall to all of these early some low
+hanging some very large but early ideas hanging some very large but early ideas hanging some very large but early ideas
+around opportunities for continuous around opportunities for continuous around opportunities for continuous
+Improvement so there's a there's a Improvement so there's a there's a Improvement so there's a there's a
+specific goal to get out of it to find specific goal to get out of it to find specific goal to get out of it to find
+some things that they can work on right some things that they can work on right some things that they can work on right
+away when we look at this in terms of away when we look at this in terms of away when we look at this in terms of
+the accelerators and the signature offer the accelerators and the signature offer the accelerators and the signature offer
+that we do for uh the disrupter method that we do for uh the disrupter method that we do for uh the disrupter method
+you know we're trying to help folks you know we're trying to help folks you know we're trying to help folks
+initially populate some some kanban initially populate some some kanban initially populate some some kanban
+style visibility elements in work that style visibility elements in work that style visibility elements in work that
+we can educate them on how to build a we can educate them on how to build a we can educate them on how to build a
+practice and a capability but we want to practice and a capability but we want to practice and a capability but we want to
+do it on real work we don't want to do do it on real work we don't want to do do it on real work we don't want to do
+it theoretically we want to take their it theoretically we want to take their it theoretically we want to take their
+real issues today or the things they real issues today or the things they real issues today or the things they
+want to work on and start doing that so want to work on and start doing that so want to work on and start doing that so
+we come out of this session in fact this we come out of this session in fact this we come out of this session in fact this
+group had 35 potential Improvement ideas group had 35 potential Improvement ideas group had 35 potential Improvement ideas
+33 potential Improvement ideas which is 33 potential Improvement ideas which is 33 potential Improvement ideas which is
+great you know that's fantastic we've great you know that's fantastic we've great you know that's fantastic we've
+seen anywhere from you know in the in seen anywhere from you know in the in seen anywhere from you know in the in
+the low 20s to over 40 uh in about a day the low 20s to over 40 uh in about a day the low 20s to over 40 uh in about a day
+and a half activity over a portion of and a half activity over a portion of and a half activity over a portion of
+their business and what this does is their business and what this does is their business and what this does is
+gives people a pattern of activity to gives people a pattern of activity to gives people a pattern of activity to
+collaborate with together on to quickly collaborate with together on to quickly collaborate with together on to quickly
+generate and align around current state generate and align around current state generate and align around current state
+and say okay now we have one version and say okay now we have one version and say okay now we have one version
+that all the people in this room agree that all the people in this room agree that all the people in this room agree
+on because what we see when you do the on because what we see when you do the on because what we see when you do the
+exercises is a lot of times everybody in exercises is a lot of times everybody in exercises is a lot of times everybody in
+there doesn't agree that this segment there doesn't agree that this segment there doesn't agree that this segment
+operates this way it doesn't for them operates this way it doesn't for them operates this way it doesn't for them
+they see it differently or it impacts they see it differently or it impacts they see it differently or it impacts
+them differently so there's a lot of them differently so there's a lot of them differently so there's a lot of
+learning that goes on a lot of Mind learning that goes on a lot of Mind learning that goes on a lot of Mind
+share a lot but but we actually have share a lot but but we actually have share a lot but but we actually have
+actionable things that we can go after actionable things that we can go after actionable things that we can go after
+right out of the gate when we finish our right out of the gate when we finish our right out of the gate when we finish our
+kickoffs we can go right into our kickoffs we can go right into our kickoffs we can go right into our
+Cadence our weekly Cadence with this Cadence our weekly Cadence with this Cadence our weekly Cadence with this
+group and we can start working on things group and we can start working on things group and we can start working on things
+we can we can set up a kanban we can we can we can set up a kanban we can we can we can set up a kanban we can
+start showing them how to use the kanban start showing them how to use the kanban start showing them how to use the kanban
+and what good combine etiquette is on and what good combine etiquette is on and what good combine etiquette is on
+real work and real Improvement items real work and real Improvement items real work and real Improvement items
+that they can actually start getting that they can actually start getting that they can actually start getting
+lift on while they're learning the lift on while they're learning the lift on while they're learning the
+techniques early on to to become this techniques early on to to become this techniques early on to to become this
+collaborative Catalyst team for collaborative Catalyst team for collaborative Catalyst team for
+continuous Improvement oh sorry go ahead continuous Improvement oh sorry go ahead continuous Improvement oh sorry go ahead
+Kumar this just real quick I was really Kumar this just real quick I was really Kumar this just real quick I was really
+struck by the um the reverse flows and struck by the um the reverse flows and struck by the um the reverse flows and
+some of the sort of like the uh the uh some of the sort of like the uh the uh some of the sort of like the uh the uh
+we called sinners in the process where we called sinners in the process where we called sinners in the process where
+things got stuck right and the debate things got stuck right and the debate things got stuck right and the debate
+and the conversation that ensued from and the conversation that ensued from and the conversation that ensued from
+that right it's like well that's right that right it's like well that's right that right it's like well that's right
+you know this happens and then this you know this happens and then this you know this happens and then this
+happens and then that happens and this happens and then that happens and this happens and then that happens and this
+wasn't a huge company it was interesting wasn't a huge company it was interesting wasn't a huge company it was interesting
+to me that as companies grow and scale to me that as companies grow and scale to me that as companies grow and scale
+these processes become uh sort of these processes become uh sort of these processes become uh sort of
+obscure and it's hard to know what obscure and it's hard to know what obscure and it's hard to know what
+really happens unless you do something really happens unless you do something really happens unless you do something
+like this and so it uncovered a lot of like this and so it uncovered a lot of like this and so it uncovered a lot of
+ahas for the group uh I think and and uh ahas for the group uh I think and and uh ahas for the group uh I think and and uh
+I know I don't think I I know because I know I don't think I I know because I know I don't think I I know because
+that's that's what they said yeah and I that's that's what they said yeah and I that's that's what they said yeah and I
+think it was really it was a really think it was really it was a really think it was really it was a really
+great exercise it's amazing too you great exercise it's amazing too you great exercise it's amazing too you
+could do it and we do typically three could do it and we do typically three could do it and we do typically three
+passes so we go from a blank slate uh passes so we go from a blank slate uh passes so we go from a blank slate uh
+typical like in this case uh four foot typical like in this case uh four foot typical like in this case uh four foot
+butcher board or butcher paper uh up on butcher board or butcher paper uh up on butcher board or butcher paper uh up on
+the walls right with nothing on it show the walls right with nothing on it show the walls right with nothing on it show
+them the technique which is very very them the technique which is very very them the technique which is very very
+easy just a couple of simple things and easy just a couple of simple things and easy just a couple of simple things and
+um we do a couple of passes by the third um we do a couple of passes by the third um we do a couple of passes by the third
+pass we are pulling actionable data out pass we are pulling actionable data out pass we are pulling actionable data out
+of that uh out of that value stream of that uh out of that value stream of that uh out of that value stream
+across the entire thing we're not highly across the entire thing we're not highly across the entire thing we're not highly
+detailing everything in the beginning detailing everything in the beginning detailing everything in the beginning
+and not getting to the stuff at the end and not getting to the stuff at the end and not getting to the stuff at the end
+everybody gets an opportunity to play everybody gets an opportunity to play everybody gets an opportunity to play
+and there's a lot of opportunity for the and there's a lot of opportunity for the and there's a lot of opportunity for the
+group to pair and group on segments of group to pair and group on segments of group to pair and group on segments of
+that and I I was interested to see uh that and I I was interested to see uh that and I I was interested to see uh
+Kumar you're thinking on when you saw Kumar you're thinking on when you saw Kumar you're thinking on when you saw
+that happening uh we went from everybody that happening uh we went from everybody that happening uh we went from everybody
+kind of working together on the first kind of working together on the first kind of working together on the first
+pass to get kind of alignment around pass to get kind of alignment around pass to get kind of alignment around
+here's our core and then taking each here's our core and then taking each here's our core and then taking each
+section and just jumping in and breaking section and just jumping in and breaking section and just jumping in and breaking
+it out what did you think about that it out what did you think about that it out what did you think about that
+when you saw it yeah I thought it was when you saw it yeah I thought it was when you saw it yeah I thought it was
+really a good opportunity for people to really a good opportunity for people to really a good opportunity for people to
+learn from each other uh and and the learn from each other uh and and the learn from each other uh and and the
+smaller groups the smaller parents smaller groups the smaller parents smaller groups the smaller parents
+allowed more intimate conversation allowed more intimate conversation allowed more intimate conversation
+around that area and in some cases the around that area and in some cases the around that area and in some cases the
+people that were paired together one of people that were paired together one of people that were paired together one of
+them had quite a bit of knowledge in the them had quite a bit of knowledge in the them had quite a bit of knowledge in the
+area and the other didn't right have area and the other didn't right have area and the other didn't right have
+have as much experience and so it was a have as much experience and so it was a have as much experience and so it was a
+good way to share flow that information good way to share flow that information good way to share flow that information
+flow between people that don't typically flow between people that don't typically flow between people that don't typically
+work together all the time you know or work together all the time you know or work together all the time you know or
+maybe have different perspectives around maybe have different perspectives around maybe have different perspectives around
+around how the work around how the work around how the work
+progresses so I thought that was really progresses so I thought that was really progresses so I thought that was really
+good and they brought it up as being you good and they brought it up as being you good and they brought it up as being you
+know a great that they were able to pair know a great that they were able to pair know a great that they were able to pair
+with different people throughout the day with different people throughout the day with different people throughout the day
+and a half or so and even though this and a half or so and even though this and a half or so and even though this
+was a really collaborative group they was a really collaborative group they was a really collaborative group they
+work well together already I think this work well together already I think this work well together already I think this
+Workshop brought them even closer Workshop brought them even closer Workshop brought them even closer
+together not just around the camaraderie together not just around the camaraderie together not just around the camaraderie
+that they built in the session but also that they built in the session but also that they built in the session but also
+just around the work and understanding just around the work and understanding just around the work and understanding
+the work so it was really cool really the work so it was really cool really the work so it was really cool really
+and wow is that it tell me more about and wow is that it tell me more about and wow is that it tell me more about
+that and you know these these Discovery that and you know these these Discovery that and you know these these Discovery
+points at least two dozen Discovery points at least two dozen Discovery points at least two dozen Discovery
+points that that generated more points that that generated more points that that generated more
+conversation as we went through conversation as we went through conversation as we went through
+especially the the second pass when especially the the second pass when especially the the second pass when
+things got a little more detailed which things got a little more detailed which things got a little more detailed which
+then led to some pretty interesting then led to some pretty interesting then led to some pretty interesting
+current state models where they had you current state models where they had you current state models where they had you
+know this is Kumar's section of it and know this is Kumar's section of it and know this is Kumar's section of it and
+then when it hits me this is how it then when it hits me this is how it then when it hits me this is how it
+changes or when it gets to this point changes or when it gets to this point changes or when it gets to this point
+the two of us do come two completely the two of us do come two completely the two of us do come two completely
+different things right yeah it was different things right yeah it was different things right yeah it was
+interesting very very educational for us interesting very very educational for us interesting very very educational for us
+I think he's been waiting I think he's been waiting I think he's been waiting
+fortunately yeah patiently between you fortunately yeah patiently between you fortunately yeah patiently between you
+two yeah so first observation I think is two yeah so first observation I think is two yeah so first observation I think is
+that and I don't I want to point this that and I don't I want to point this that and I don't I want to point this
+out you guys have kind of put it out out you guys have kind of put it out out you guys have kind of put it out
+there and it's kind of buried in what there and it's kind of buried in what there and it's kind of buried in what
+you said but it sounds like that you you you said but it sounds like that you you you said but it sounds like that you you
+got great it was a great opportunity if got great it was a great opportunity if got great it was a great opportunity if
+you didn't get anything out of it it was you didn't get anything out of it it was you didn't get anything out of it it was
+a great opportunity for team building a great opportunity for team building a great opportunity for team building
+right because you have these people that right because you have these people that right because you have these people that
+yeah they collaborate but do they work yeah they collaborate but do they work yeah they collaborate but do they work
+together as a team it sounds like that's together as a team it sounds like that's together as a team it sounds like that's
+what came out it also sounds like that what came out it also sounds like that what came out it also sounds like that
+you honed in on what the company you honed in on what the company you honed in on what the company
+actually does in terms of that actually does in terms of that actually does in terms of that
+particular segment right and then you particular segment right and then you particular segment right and then you
+came you got outcomes out of it right came you got outcomes out of it right came you got outcomes out of it right
+you got your next if you will your your you got your next if you will your your you got your next if you will your your
+continuous Improvement items continuous Improvement items continuous Improvement items
+and I guess my question would be so and I guess my question would be so and I guess my question would be so
+doing all that are you going to take it doing all that are you going to take it doing all that are you going to take it
+and how do you then capture it and and how do you then capture it and and how do you then capture it and
+visualize it going forward because when visualize it going forward because when visualize it going forward because when
+you as you were talking Mike you said you as you were talking Mike you said you as you were talking Mike you said
+you had a person who works with the CIO you had a person who works with the CIO you had a person who works with the CIO
+and a person works with the CTO and and a person works with the CTO and and a person works with the CTO and
+they're going to be other people that they're going to be other people that they're going to be other people that
+are going to hear the Rumblings of this are going to hear the Rumblings of this are going to hear the Rumblings of this
+right I want to see what was done right I want to see what was done right I want to see what was done
+for many of them they haven't they may for many of them they haven't they may for many of them they haven't they may
+not have ever seen this not have ever seen this not have ever seen this
+right it's all kind of tribal knowledge right it's all kind of tribal knowledge right it's all kind of tribal knowledge
+in people's heads what how are you going in people's heads what how are you going in people's heads what how are you going
+to take this and make it a some sort of to take this and make it a some sort of to take this and make it a some sort of
+artifact some sort of living artifact artifact some sort of living artifact artifact some sort of living artifact
+that goes forward well it's actually that goes forward well it's actually that goes forward well it's actually
+interesting because uh we talked at a interesting because uh we talked at a interesting because uh we talked at a
+couple of the stakeholders uh after the couple of the stakeholders uh after the couple of the stakeholders uh after the
+engagement and uh one of the things that engagement and uh one of the things that engagement and uh one of the things that
+they brought up unprompted was actually they brought up unprompted was actually they brought up unprompted was actually
+two a couple of things of how they were two a couple of things of how they were two a couple of things of how they were
+going how they envisioned they could going how they envisioned they could going how they envisioned they could
+utilize this moving forward obviously it utilize this moving forward obviously it utilize this moving forward obviously it
+was a paper version because we're all was a paper version because we're all was a paper version because we're all
+collaborating very simple and easy to to collaborating very simple and easy to to collaborating very simple and easy to to
+move things around they're going to move things around they're going to move things around they're going to
+digitize this and make a digital version digitize this and make a digital version digitize this and make a digital version
+so that it's captured and shareable so that it's captured and shareable so that it's captured and shareable
+across an organization that spans the across an organization that spans the across an organization that spans the
+globe right so they want to be able to globe right so they want to be able to globe right so they want to be able to
+share that make it visible but they were share that make it visible but they were share that make it visible but they were
+very specific in noticing that it's a very specific in noticing that it's a very specific in noticing that it's a
+living document that this will change living document that this will change living document that this will change
+over time so it's not something that's over time so it's not something that's over time so it's not something that's
+just going to get stored away in a just going to get stored away in a just going to get stored away in a
+folder with a bunch of suggestions and folder with a bunch of suggestions and folder with a bunch of suggestions and
+not get not get back to two uh they're not get not get back to two uh they're not get not get back to two uh they're
+gonna have that we're going to pull gonna have that we're going to pull gonna have that we're going to pull
+those items out and leverage them but those items out and leverage them but those items out and leverage them but
+the the actual BSM or the the flow the the actual BSM or the the flow the the actual BSM or the the flow
+diagram itself will not only continue to diagram itself will not only continue to diagram itself will not only continue to
+live on and grow in a digital format live on and grow in a digital format live on and grow in a digital format
+it's going to be made public invisible it's going to be made public invisible it's going to be made public invisible
+to different levels of the organization to different levels of the organization to different levels of the organization
+they plan on having conversations to they plan on having conversations to they plan on having conversations to
+show them here's here's an example of a show them here's here's an example of a show them here's here's an example of a
+slice of our company right now and some slice of our company right now and some slice of our company right now and some
+of the things we're dealing with and of the things we're dealing with and of the things we're dealing with and
+some of the challenges we're dealing some of the challenges we're dealing some of the challenges we're dealing
+with and oh the way we know that exists with and oh the way we know that exists with and oh the way we know that exists
+in these other slices too we just in these other slices too we just in these other slices too we just
+haven't done the actual BSM because we haven't done the actual BSM because we haven't done the actual BSM because we
+had conversations around it they're also had conversations around it they're also had conversations around it they're also
+looking at it from a standpoint of looking at it from a standpoint of looking at it from a standpoint of
+hiring uh Hey when we go to hire new hiring uh Hey when we go to hire new hiring uh Hey when we go to hire new
+people or we onboard new people uh we we people or we onboard new people uh we we people or we onboard new people uh we we
+can show them this is how we operate can show them this is how we operate can show them this is how we operate
+today and by the way this is the today and by the way this is the today and by the way this is the
+improvements we're planning to make to improvements we're planning to make to improvements we're planning to make to
+that and how we're going to operate in that and how we're going to operate in that and how we're going to operate in
+the future they also uh since they're a the future they also uh since they're a the future they also uh since they're a
+company that grows through acquisition company that grows through acquisition company that grows through acquisition
+they plan to use this with their current they plan to use this with their current they plan to use this with their current
+uh their current VCS and and any other uh their current VCS and and any other uh their current VCS and and any other
+funding so sources that they get if funding so sources that they get if funding so sources that they get if
+there's anybody that they're looking to there's anybody that they're looking to there's anybody that they're looking to
+acquire they're going to align this up acquire they're going to align this up acquire they're going to align this up
+with the way that they operate currently with the way that they operate currently with the way that they operate currently
+today to see where those matches of today to see where those matches of today to see where those matches of
+strengths are and where there may be strengths are and where there may be strengths are and where there may be
+potential impediments or or some potential impediments or or some potential impediments or or some
+grinding gears they they came up with grinding gears they they came up with grinding gears they they came up with
+all of this on their own at the end of all of this on their own at the end of all of this on their own at the end of
+the engagement and that was we didn't the engagement and that was we didn't the engagement and that was we didn't
+even suggest these items to they could even suggest these items to they could even suggest these items to they could
+just visit after seeing it like there's just visit after seeing it like there's just visit after seeing it like there's
+so many more uses for this than just us so many more uses for this than just us so many more uses for this than just us
+sitting around the room and sitting around the room and sitting around the room and
+understanding what happens today we can understanding what happens today we can understanding what happens today we can
+see a lot of applications for this and see a lot of applications for this and see a lot of applications for this and
+that that was really encouraging to us that that was really encouraging to us that that was really encouraging to us
+because some groups we work with we have because some groups we work with we have because some groups we work with we have
+to kind of we kind of feed that to them to kind of we kind of feed that to them to kind of we kind of feed that to them
+hey you can use this one you can use it hey you can use this one you can use it hey you can use this one you can use it
+that way they immediately saw that way they immediately saw that way they immediately saw
+three four five different uses for this three four five different uses for this three four five different uses for this
+thing with the idea that it's going to thing with the idea that it's going to thing with the idea that it's going to
+be a living document for them moving be a living document for them moving be a living document for them moving
+forward I I agree I I think this group forward I I agree I I think this group forward I I agree I I think this group
+was just jazzed by the end of our was just jazzed by the end of our was just jazzed by the end of our
+session and granted we just we didn't session and granted we just we didn't session and granted we just we didn't
+just do BSM with them we did a lot of just do BSM with them we did a lot of just do BSM with them we did a lot of
+other things that you mentioned Mike but other things that you mentioned Mike but other things that you mentioned Mike but
+at the end of this session they were at the end of this session they were at the end of this session they were
+really jazzed up with the potential the really jazzed up with the potential the really jazzed up with the potential the
+visibility and not only provided them visibility and not only provided them visibility and not only provided them
+but also can provide will provide their but also can provide will provide their but also can provide will provide their
+leaders right and their counterparts leaders right and their counterparts leaders right and their counterparts
+their peers uh of course not everyone in their peers uh of course not everyone in their peers uh of course not everyone in
+the company was represented and that the company was represented and that the company was represented and that
+that could be a next step for them and that could be a next step for them and that could be a next step for them and
+they mentioned it it would be great to they mentioned it it would be great to they mentioned it it would be great to
+do this with sales and marketing and uh do this with sales and marketing and uh do this with sales and marketing and uh
+with you know other parts of the with you know other parts of the with you know other parts of the
+organization right right Chris do you have any other questions Chris do you have any other questions
+for us I do for us I do for us I do
+so when am I going to be able to take so when am I going to be able to take so when am I going to be able to take
+the class Mike to tell me that well it the class Mike to tell me that well it the class Mike to tell me that well it
+is a part of all of our accelerators is a part of all of our accelerators is a part of all of our accelerators
+that we do that we do that we do
+um so we we go through and do this um so we we go through and do this um so we we go through and do this
+um even if someone has done value stream um even if someone has done value stream um even if someone has done value stream
+mapping in the past mapping in the past mapping in the past
+um again that a lot of times the intent um again that a lot of times the intent um again that a lot of times the intent
+of that was for someone to kind of lay of that was for someone to kind of lay of that was for someone to kind of lay
+out what their prescriptive suggestions out what their prescriptive suggestions out what their prescriptive suggestions
+were going to be and try to use their were going to be and try to use their were going to be and try to use their
+existing map to as a basis we're we're existing map to as a basis we're we're existing map to as a basis we're we're
+coming from the other angle on this so coming from the other angle on this so coming from the other angle on this so
+um I we haven't we haven't done this as um I we haven't we haven't done this as um I we haven't we haven't done this as
+a like a a course or a workshop yet a like a a course or a workshop yet a like a a course or a workshop yet
+um we've certainly done it uh with all um we've certainly done it uh with all um we've certainly done it uh with all
+of our accelerators and our signature of our accelerators and our signature of our accelerators and our signature
+offer when we're going to help offer when we're going to help offer when we're going to help
+organizations transform uh I will say organizations transform uh I will say organizations transform uh I will say
+that it would be wise for us to even that it would be wise for us to even that it would be wise for us to even
+just for us internal coaches that use just for us internal coaches that use just for us internal coaches that use
+this and the partners that we have this and the partners that we have this and the partners that we have
+um that we that will support us in in um that we that will support us in in um that we that will support us in in
+our clients that we create some sort of our clients that we create some sort of our clients that we create some sort of
+a short class or Workshop or something a short class or Workshop or something a short class or Workshop or something
+that shows people how to use these this that shows people how to use these this that shows people how to use these this
+the the art our technique somebody's not the the art our technique somebody's not the the art our technique somebody's not
+it's not so unique uh but it is it's not so unique uh but it is it's not so unique uh but it is
+different from ones I've done in the different from ones I've done in the different from ones I've done in the
+past and so the three passes the colors past and so the three passes the colors past and so the three passes the colors
+that you use for the different uh that you use for the different uh that you use for the different uh
+Post-it notes and things like that just Post-it notes and things like that just Post-it notes and things like that just
+something more specific as to how to run something more specific as to how to run something more specific as to how to run
+a value stream mapping session the way a value stream mapping session the way a value stream mapping session the way
+we do it and I think yeah we're really we do it and I think yeah we're really we do it and I think yeah we're really
+uh we're really bear out the success of uh we're really bear out the success of uh we're really bear out the success of
+the method itself right the method itself right the method itself right
+I'm looking forward to that class all I'm looking forward to that class all I'm looking forward to that class all
+right that's not good absolutely right that's not good absolutely right that's not good absolutely
+well we're treading into longish well we're treading into longish well we're treading into longish
+territory so if there aren't any other territory so if there aren't any other territory so if there aren't any other
+questions we'll include information in questions we'll include information in questions we'll include information in
+the show notes uh as to the disrupter the show notes uh as to the disrupter the show notes uh as to the disrupter
+method and other things that we method and other things that we method and other things that we
+mentioned right so thanks for watching mentioned right so thanks for watching mentioned right so thanks for watching
+everyone and we'll catch you next time everyone and we'll catch you next time everyone and we'll catch you next time
+bye-bye thank you bye bye-bye thank you bye bye-bye thank you bye
+[Music] 

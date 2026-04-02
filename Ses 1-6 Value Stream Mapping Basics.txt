@@ -1,0 +1,753 @@
+the following content is provided under the following content is provided under
+a Creative Commons license your support a Creative Commons license your support a Creative Commons license your support
+will help MIT open courseware continue will help MIT open courseware continue will help MIT open courseware continue
+to offer highquality educational to offer highquality educational to offer highquality educational
+resources for free to make a donation or resources for free to make a donation or resources for free to make a donation or
+to view additional materials from to view additional materials from to view additional materials from
+hundreds of MIT courses visit MIT hundreds of MIT courses visit MIT hundreds of MIT courses visit MIT
+opencourseware at ocw.mit.edu uh first I want onor a ocw.mit.edu uh first I want onor a
+personal note I went through the course personal note I went through the course personal note I went through the course
+this summer and I'm really happy to see this summer and I'm really happy to see this summer and I'm really happy to see
+so many Healthcare uh or so many so many Healthcare uh or so many so many Healthcare uh or so many
+attending from the healthcare sector attending from the healthcare sector attending from the healthcare sector
+because I think in the future it's going because I think in the future it's going because I think in the future it's going
+to be quite impossible to function in to be quite impossible to function in to be quite impossible to function in
+good structures without knowing good structures without knowing good structures without knowing
+something about this process Improvement something about this process Improvement something about this process Improvement
+lean and um and Six Sigma because lean and um and Six Sigma because lean and um and Six Sigma because
+otherwise I don't think that you're otherwise I don't think that you're otherwise I don't think that you're
+going to be able to contribute in a good going to be able to contribute in a good going to be able to contribute in a good
+and productive manner so really and productive manner so really and productive manner so really
+important and very nice to to see you important and very nice to to see you important and very nice to to see you
+all here all right at the end of this all here all right at the end of this all here all right at the end of this
+you'll be able to sketch a basic uh you'll be able to sketch a basic uh you'll be able to sketch a basic uh
+value stream map demonstrate um some value stream map demonstrate um some value stream map demonstrate um some
+basic analysis of those maps and then basic analysis of those maps and then basic analysis of those maps and then
+recognize some steps for process recognize some steps for process recognize some steps for process
+Improvement um using your value stream Improvement um using your value stream Improvement um using your value stream
+map you recognize map you recognize map you recognize
+this back to the uh the hot dog stand this back to the uh the hot dog stand this back to the uh the hot dog stand
+and um it may not look exactly like the and um it may not look exactly like the and um it may not look exactly like the
+ones um you made ones um you made ones um you made
+so starts with taking the order placing so starts with taking the order placing so starts with taking the order placing
+it in the it in the it in the
+inray get the order cook the dogs put inray get the order cook the dogs put inray get the order cook the dogs put
+them in the bun and wrap them at the them in the bun and wrap them at the them in the bun and wrap them at the
+fruit and then it's a question of do fruit and then it's a question of do fruit and then it's a question of do
+they need another hot dog or not if they they need another hot dog or not if they they need another hot dog or not if they
+don't they will go up to the order out don't they will go up to the order out don't they will go up to the order out
+if they do then you go if they do then you go if they do then you go
+over check if the order is okay add the over check if the order is okay add the over check if the order is okay add the
+beverage deliver it to the customer and beverage deliver it to the customer and beverage deliver it to the customer and
+the customer leaves with their hot dogs the customer leaves with their hot dogs the customer leaves with their hot dogs
+so value as as we think about it in in so value as as we think about it in in so value as as we think about it in in
+lean is really value for the lean is really value for the lean is really value for the
+customer right it's not value for us and customer right it's not value for us and customer right it's not value for us and
+in particular in healthcare I don't know in particular in healthcare I don't know in particular in healthcare I don't know
+so much about the engineering side but so much about the engineering side but so much about the engineering side but
+in healthcare we really have a difficult in healthcare we really have a difficult in healthcare we really have a difficult
+time coming to terms with this we time coming to terms with this we time coming to terms with this we
+struggle with it because it is often struggle with it because it is often struggle with it because it is often
+times about how do things work best for times about how do things work best for times about how do things work best for
+us and not so much how do things work us and not so much how do things work us and not so much how do things work
+best for for the patients right if it best for for the patients right if it best for for the patients right if it
+was the other way we probably wouldn't was the other way we probably wouldn't was the other way we probably wouldn't
+have waiting rooms we do have waiting have waiting rooms we do have waiting have waiting rooms we do have waiting
+rooms we have waiting rooms all rooms we have waiting rooms all rooms we have waiting rooms all
+over in fact I work in the emergency over in fact I work in the emergency over in fact I work in the emergency
+department over at bi and we have department over at bi and we have department over at bi and we have
+recently decided that we're going to recently decided that we're going to recently decided that we're going to
+make it a formal process to open our make it a formal process to open our make it a formal process to open our
+waiting room because we don't really waiting room because we don't really waiting room because we don't really
+want it and it's going to be paged out want it and it's going to be paged out want it and it's going to be paged out
+as a formal process as a formal step as a formal process as a formal step as a formal process as a formal step
+that now we decide we open it and we that now we decide we open it and we that now we decide we open it and we
+will not have it open if we have any will not have it open if we have any will not have it open if we have any
+open beds in the department CU it open beds in the department CU it open beds in the department CU it
+doesn't make any sense anyway that would doesn't make any sense anyway that would doesn't make any sense anyway that would
+be value for the um for the customer be value for the um for the customer be value for the um for the customer
+identify the value stream map out the identify the value stream map out the identify the value stream map out the
+endtoend linkages between the the uh the endtoend linkages between the the uh the endtoend linkages between the the uh the
+processes what goes on then we focus on processes what goes on then we focus on processes what goes on then we focus on
+making flow continuous from one end uh making flow continuous from one end uh making flow continuous from one end uh
+to to the other pole that we heard about to to the other pole that we heard about to to the other pole that we heard about
+earlier on let the customer pull the earlier on let the customer pull the earlier on let the customer pull the
+value rather than us producing a whole value rather than us producing a whole value rather than us producing a whole
+bunch of things that then get piled up bunch of things that then get piled up bunch of things that then get piled up
+and some of it gets wasted then um we do and some of it gets wasted then um we do and some of it gets wasted then um we do
+it over and over again because we're it over and over again because we're it over and over again because we're
+never really going to reach Perfection never really going to reach Perfection never really going to reach Perfection
+so but we're going to thrive for the P so but we're going to thrive for the P so but we're going to thrive for the P
+Perfection so value stream mapping it's Perfection so value stream mapping it's Perfection so value stream mapping it's
+a a tool to improve our processes our a a tool to improve our processes our a a tool to improve our processes our
+whole production by identifying steps whole production by identifying steps whole production by identifying steps
+that add value and also by identifying that add value and also by identifying that add value and also by identifying
+waste in our processes we follow the waste in our processes we follow the waste in our processes we follow the
+value creation process we talked about value creation process we talked about value creation process we talked about
+from one end to the other and you need from one end to the other and you need from one end to the other and you need
+to go to gima to get out there and see to go to gima to get out there and see to go to gima to get out there and see
+what happens right you can't sit in an what happens right you can't sit in an what happens right you can't sit in an
+office you can sit in an office and you office you can sit in an office and you office you can sit in an office and you
+can think that you know what is actually can think that you know what is actually can think that you know what is actually
+happening but you in reality you don't I happening but you in reality you don't I happening but you in reality you don't I
+have some examples I'll get to that a have some examples I'll get to that a have some examples I'll get to that a
+little later from our fine little little later from our fine little little later from our fine little
+hospital if we have half the time but hospital if we have half the time but hospital if we have half the time but
+when you go and look at what actually when you go and look at what actually when you go and look at what actually
+takes place you get surprised even in takes place you get surprised even in takes place you get surprised even in
+the environment that you work in the environment that you work in the environment that you work in
+yourself because we all think that we yourself because we all think that we yourself because we all think that we
+have the solutions to the problems that have the solutions to the problems that have the solutions to the problems that
+we encounter and um sometimes we do and we encounter and um sometimes we do and we encounter and um sometimes we do and
+sometimes we actually don't the uh value sometimes we actually don't the uh value sometimes we actually don't the uh value
+stream map is the process maps that stream map is the process maps that stream map is the process maps that
+we've done some of you have already we've done some of you have already we've done some of you have already
+added your data it can be time data it added your data it can be time data it added your data it can be time data it
+can be quality data inventory resources can be quality data inventory resources can be quality data inventory resources
+people things and whatever else but people things and whatever else but people things and whatever else but
+don't don't clot your maps with uh with don't don't clot your maps with uh with don't don't clot your maps with uh with
+things that are not really useful for things that are not really useful for things that are not really useful for
+you so there are some steps to uh you so there are some steps to uh you so there are some steps to uh
+creating these value stream maps and the creating these value stream maps and the creating these value stream maps and the
+first is to Define customer value and first is to Define customer value and first is to Define customer value and
+then the process and we can discuss what then the process and we can discuss what then the process and we can discuss what
+customer value is that is a debate you customer value is that is a debate you customer value is that is a debate you
+can see among yourselves here with the can see among yourselves here with the can see among yourselves here with the
+maps that you've created you did not all maps that you've created you did not all maps that you've created you did not all
+agree on what what adds value what agree on what what adds value what agree on what what adds value what
+customers potentially would be willing customers potentially would be willing customers potentially would be willing
+to pay for an example we've just done to pay for an example we've just done to pay for an example we've just done
+um a lean project with our registration um a lean project with our registration um a lean project with our registration
+people patients need to be registered people patients need to be registered people patients need to be registered
+right and um is that a value added right and um is that a value added right and um is that a value added
+process we weren't quite agreeing on process we weren't quite agreeing on process we weren't quite agreeing on
+that at least not initially because you that at least not initially because you that at least not initially because you
+can say well I mean patients they don't can say well I mean patients they don't can say well I mean patients they don't
+care but in fact in fact if you dig a care but in fact in fact if you dig a care but in fact in fact if you dig a
+Little Deeper they probably do because Little Deeper they probably do because Little Deeper they probably do because
+if you aren't registered your visit is if you aren't registered your visit is if you aren't registered your visit is
+not linked to your record and then it's not linked to your record and then it's not linked to your record and then it's
+not part of your history and then it's not part of your history and then it's not part of your history and then it's
+it's hard to tie everything together so it's hard to tie everything together so it's hard to tie everything together so
+identify the value added and the waste identify the value added and the waste identify the value added and the waste
+steps it's the next one and then in steps it's the next one and then in steps it's the next one and then in
+order to change things for the better in order to change things for the better in order to change things for the better in
+the future you need to understand what the future you need to understand what the future you need to understand what
+you're currently doing so you do a map you're currently doing so you do a map you're currently doing so you do a map
+of the current state where are we now of the current state where are we now of the current state where are we now
+right and then you Analyze That map and right and then you Analyze That map and right and then you Analyze That map and
+you find opportunities for improving you find opportunities for improving you find opportunities for improving
+things you can look at bottlenecks you things you can look at bottlenecks you things you can look at bottlenecks you
+can look at um at workload balancing and can look at um at workload balancing and can look at um at workload balancing and
+you can have that as an open discussion you can have that as an open discussion you can have that as an open discussion
+of what can you make better and now you of what can you make better and now you of what can you make better and now you
+just heard the uh the module on uh on just heard the uh the module on uh on just heard the uh the module on uh on
+people and that's actually interesting people and that's actually interesting people and that's actually interesting
+if you use if you involve everybody in if you use if you involve everybody in if you use if you involve everybody in
+this process you can get a lot of good this process you can get a lot of good this process you can get a lot of good
+Synergy in it and by involving some of Synergy in it and by involving some of Synergy in it and by involving some of
+the Skeptics you can actually win them the Skeptics you can actually win them the Skeptics you can actually win them
+over sometimes we've done that too over sometimes we've done that too over sometimes we've done that too
+surprisingly enough but uh it is surprisingly enough but uh it is surprisingly enough but uh it is
+possible then you use that to create possible then you use that to create possible then you use that to create
+your future state map and then you make your future state map and then you make your future state map and then you make
+an action plan for how you're going to an action plan for how you're going to an action plan for how you're going to
+get there and I think we'll get to that get there and I think we'll get to that get there and I think we'll get to that
+on day three in the uh in the A3 on day three in the uh in the A3 on day three in the uh in the A3
+thinking all thinking all thinking all
+right we're back to this one it follows right we're back to this one it follows right we're back to this one it follows
+the uh value creation process and you the uh value creation process and you the uh value creation process and you
+have in your groups assess the values have in your groups assess the values have in your groups assess the values
+and the Wast for each of the and the Wast for each of the and the Wast for each of the
+processes and now it's time to add some processes and now it's time to add some processes and now it's time to add some
+data and I think that will data and I think that will data and I think that will
+just go with the map that you had handed just go with the map that you had handed just go with the map that you had handed
+out all the data should be on it times out all the data should be on it times out all the data should be on it times
+and seconds and there's some quality and seconds and there's some quality and seconds and there's some quality
+measurements as well because the measurements as well because the measurements as well because the
+processes they weren't perfect the whole processes they weren't perfect the whole processes they weren't perfect the whole
+way through right it wasn't 100% every way through right it wasn't 100% every way through right it wasn't 100% every
+time we know our demand our current time we know our demand our current time we know our demand our current
+demand at least demand at least demand at least
+for the 50 for the 50 for the 50
+customers and we know how long we're customers and we know how long we're customers and we know how long we're
+open so we know how long time we have to open so we know how long time we have to open so we know how long time we have to
+uh to fulfill the orders as they are the uh to fulfill the orders as they are the uh to fulfill the orders as they are the
+TAC time is our available times it's 4 TAC time is our available times it's 4 TAC time is our available times it's 4
+hours time 60 Minutes that should be 240 hours time 60 Minutes that should be 240 hours time 60 Minutes that should be 240
+minutes and the demand is 50 customers minutes and the demand is 50 customers minutes and the demand is 50 customers
+so we have 4.8 or 288 seconds per so we have 4.8 or 288 seconds per so we have 4.8 or 288 seconds per
+customer we also know that the cycle customer we also know that the cycle customer we also know that the cycle
+time from what we added up is actually time from what we added up is actually time from what we added up is actually
+446 446 446
+seconds so we can all understand that seconds so we can all understand that seconds so we can all understand that
+they're pretty stressed right because they're pretty stressed right because they're pretty stressed right because
+they're spending more time than they they're spending more time than they they're spending more time than they
+really have and then there's the really have and then there's the really have and then there's the
+alternative calculation where you've uh alternative calculation where you've uh alternative calculation where you've uh
+taken the set out and the taken the set out and the taken the set out and the
+cleanout uh time out um some of you cleanout uh time out um some of you cleanout uh time out um some of you
+might have been thinking about that and might have been thinking about that and might have been thinking about that and
+done that when things are slow and that done that when things are slow and that done that when things are slow and that
+gives you a little uh shorter TCT time gives you a little uh shorter TCT time gives you a little uh shorter TCT time
+but there there's still an imbalance but there there's still an imbalance but there there's still an imbalance
+between the attack time and the cycle between the attack time and the cycle between the attack time and the cycle
+time so you're still um you're still in time so you're still um you're still in time so you're still um you're still in
+the negative but you have two workers so the negative but you have two workers so the negative but you have two workers so
+the question is can you meet their the question is can you meet their the question is can you meet their
+demands all right if you take the second demands all right if you take the second demands all right if you take the second
+handout that you got uh with the handout that you got uh with the handout that you got uh with the
+different processes different processes different processes
+on write down in your groups you have 10 on write down in your groups you have 10 on write down in your groups you have 10
+minutes you'll get a warning after 7 minutes you'll get a warning after 7 minutes you'll get a warning after 7
+write down who is doing what how much write down who is doing what how much write down who is doing what how much
+time they're time they're time they're
+spending and then as well whether it's spending and then as well whether it's spending and then as well whether it's
+value added or nonv value value added or nonv value value added or nonv value
+added ask all right all right we're added ask all right all right we're added ask all right all right we're
+going to start up here because I you going to start up here because I you going to start up here because I you
+look very ready you're starting to look very ready you're starting to look very ready you're starting to
+search for Solutions here Sasha how much search for Solutions here Sasha how much search for Solutions here Sasha how much
+is he working or is he working or is he working or
+she 159 okay she 159 okay she 159 okay
+Andy to Andy to Andy to
+24 okay now weight and neither should be 24 okay now weight and neither should be 24 okay now weight and neither should be
+the same so let's look at value add non the same so let's look at value add non the same so let's look at value add non
+value value value
+added 209 209
+174 63 weight all right that seems 174 63 weight all right that seems 174 63 weight all right that seems
+reasonable let's see let's see if other reasonable let's see let's see if other reasonable let's see let's see if other
+folks agree and again we don't just like folks agree and again we don't just like folks agree and again we don't just like
+last time these things are kind of open last time these things are kind of open last time these things are kind of open
+to interpretation hopefully actually the to interpretation hopefully actually the to interpretation hopefully actually the
+this mix is pretty prescribed but this this mix is pretty prescribed but this this mix is pretty prescribed but this
+is up to your judgment right so we're is up to your judgment right so we're is up to your judgment right so we're
+expecting some different answers here so this time we've got basically because so this time we've got basically because
+we con strained the problem down these we con strained the problem down these we con strained the problem down these
+answers tend to agree these are still answers tend to agree these are still answers tend to agree these are still
+you know you people have different you know you people have different you know you people have different
+opinions about different things and so opinions about different things and so opinions about different things and so
+we have a fair range there but it does we have a fair range there but it does we have a fair range there but it does
+look like as an overall that um this look like as an overall that um this look like as an overall that um this
+isn't a bad process it's more value ad isn't a bad process it's more value ad isn't a bad process it's more value ad
+than nonv value ad so that's that's than nonv value ad so that's that's than nonv value ad so that's that's
+pretty good actually so these people are pretty good actually so these people are pretty good actually so these people are
+not wasting their time but but there is not wasting their time but but there is not wasting their time but but there is
+a substantial fraction of nonv Val added a substantial fraction of nonv Val added a substantial fraction of nonv Val added
+and and weit time in the process and and and weit time in the process and and and weit time in the process and
+what can we say about Sash and Andy what can we say about Sash and Andy what can we say about Sash and Andy
+balance balance balance
+process uhuh no that that may process uhuh no that that may process uhuh no that that may
+be an opportunity to do better and gets be an opportunity to do better and gets be an opportunity to do better and gets
+right at this issue of well our cycle right at this issue of well our cycle right at this issue of well our cycle
+time our attack time the time that each time our attack time the time that each time our attack time the time that each
+individual person is individual person is individual person is
+working don't match up right now so back working don't match up right now so back working don't match up right now so back
+to Bow and we'll uh we'll see where we to Bow and we'll uh we'll see where we to Bow and we'll uh we'll see where we
+can go from here and you could also say can go from here and you could also say can go from here and you could also say
+with the uh with the differences on the with the uh with the differences on the with the uh with the differences on the
+value added and the non-value added time value added and the non-value added time value added and the non-value added time
+what would you do to understand that what would you do to understand that what would you do to understand that
+better now we're sitting and doing it on better now we're sitting and doing it on better now we're sitting and doing it on
+paper here paper here paper here
+right I can't answer that right I can't answer that right I can't answer that
+question I have another question I have another question I have another
+comments okay you'd watch the process comments okay you'd watch the process comments okay you'd watch the process
+yeah you could go and watch the process yeah you could go and watch the process yeah you could go and watch the process
+go and watch the process and how about go and watch the process and how about go and watch the process and how about
+talking to the people there right the talking to the people there right the talking to the people there right the
+customers okay your comment I guess that customers okay your comment I guess that customers okay your comment I guess that
+brings me to brings me to brings me to
+that um like in cqi you give it I can't that um like in cqi you give it I can't that um like in cqi you give it I can't
+actually remember now it's been a while actually remember now it's been a while actually remember now it's been a while
+since I've implemented these but you since I've implemented these but you since I've implemented these but you
+would give it a number so that not every would give it a number so that not every would give it a number so that not every
+time not every unit of Andy and Sasha time not every unit of Andy and Sasha time not every unit of Andy and Sasha
+would equal one um and I think maybe we would equal one um and I think maybe we would equal one um and I think maybe we
+would value maybe some of her chitchat would value maybe some of her chitchat would value maybe some of her chitchat
+as personal relations that actually as personal relations that actually as personal relations that actually
+maybe people may be coming back to get maybe people may be coming back to get maybe people may be coming back to get
+the hot dogs not because hot dogs are the hot dogs not because hot dogs are the hot dogs not because hot dogs are
+great to eat and they love these hot great to eat and they love these hot great to eat and they love these hot
+dogs but they she brings them back so dogs but they she brings them back so dogs but they she brings them back so
+her time spent chatting although taking her time spent chatting although taking her time spent chatting although taking
+up time may be given more like one or up time may be given more like one or up time may be given more like one or
+his less than one so they may be doing his less than one so they may be doing his less than one so they may be doing
+balance balance balance
+work if you look at it at a deeper level work if you look at it at a deeper level work if you look at it at a deeper level
+at least that's an assumption until at least that's an assumption until at least that's an assumption until
+you've clarified with the customers you've clarified with the customers you've clarified with the customers
+whether this is really something that whether this is really something that whether this is really something that
+they value the other I mean don't that's they value the other I mean don't that's they value the other I mean don't that's
+actually a a a comment with with that actually a a a comment with with that actually a a a comment with with that
+can be taken in a couple different can be taken in a couple different can be taken in a couple different
+directions right right now this is this directions right right now this is this directions right right now this is this
+is absolute time spent doing everything is absolute time spent doing everything is absolute time spent doing everything
+so should should based on this should so should should based on this should so should should based on this should
+Sasha chitchat more or less Sasha chitchat more or less Sasha chitchat more or less
+does it do any good if she does does it do any good if she does does it do any good if she does
+less no it actually solves nothing um less no it actually solves nothing um less no it actually solves nothing um
+and makes the customers annoyed so maybe and makes the customers annoyed so maybe and makes the customers annoyed so maybe
+maybe more is the answer there that's maybe more is the answer there that's maybe more is the answer there that's
+right um yeah now this is just the time right um yeah now this is just the time right um yeah now this is just the time
+right we're also you're also getting right we're also you're also getting right we're also you're also getting
+into sort of a value judgment of like into sort of a value judgment of like into sort of a value judgment of like
+who is doing more for the company and who is doing more for the company and who is doing more for the company and
+that's that's dangerous so we won't go that's that's dangerous so we won't go that's that's dangerous so we won't go
+there very far but but certainly it's there very far but but certainly it's there very far but but certainly it's
+not hurting anything for her to be doing not hurting anything for her to be doing not hurting anything for her to be doing
+that right right now because she's that right right now because she's that right right now because she's
+actually underutilized compar compared actually underutilized compar compared actually underutilized compar compared
+to an okay so that's we're actually to an okay so that's we're actually to an okay so that's we're actually
+going to do some numbers on that thought going to do some numbers on that thought going to do some numbers on that thought
+yeah um and we are going to do let's see yeah um and we are going to do let's see yeah um and we are going to do let's see
+here click there we go if we look sash's here click there we go if we look sash's here click there we go if we look sash's
+tasks we all got the tasks we all got the tasks we all got the
+159 50 orders so she is working 133 159 50 orders so she is working 133 159 50 orders so she is working 133
+minutes out of the 240 minutes available minutes out of the 240 minutes available minutes out of the 240 minutes available
+all right that's at least and Andy was all right that's at least and Andy was all right that's at least and Andy was
+22 22 22
+4 uh seconds per 4 uh seconds per 4 uh seconds per
+order so working effectively 187 minutes order so working effectively 187 minutes order so working effectively 187 minutes
+out of the 240 minutes available and um out of the 240 minutes available and um out of the 240 minutes available and um
+so their their work time or their so their their work time or their so their their work time or their
+workload Sasha is working 55% of the workload Sasha is working 55% of the workload Sasha is working 55% of the
+available time and Andy is available time and Andy is available time and Andy is
+78 of the available 78 of the available 78 of the available
+time and um their capacity if you let me time and um their capacity if you let me time and um their capacity if you let me
+see here the touch time per order if you see here the touch time per order if you see here the touch time per order if you
+take the waiting time out should be 200 take the waiting time out should be 200 take the waiting time out should be 200
+and 24 seconds which is defined by the and 24 seconds which is defined by the and 24 seconds which is defined by the
+one that's the slowest which is one that's the slowest which is one that's the slowest which is
+Andy Andy Andy
+okay so if you say that's 224 so they okay so if you say that's 224 so they okay so if you say that's 224 so they
+should be able to serve 64 should be able to serve 64 should be able to serve 64
+customers that's if that's if Andy Max customers that's if that's if Andy Max customers that's if that's if Andy Max
+is out yeah yeah working 100% of the is out yeah yeah working 100% of the is out yeah yeah working 100% of the
+available time that's not always a good available time that's not always a good available time that's not always a good
+idea it's hard at least um so we're not idea it's hard at least um so we're not idea it's hard at least um so we're not
+going to talk about the variations right going to talk about the variations right going to talk about the variations right
+now we're going to do that later we got now we're going to do that later we got now we're going to do that later we got
+a question yeah so just looking at this a question yeah so just looking at this a question yeah so just looking at this
+data would our if we were analyzing this data would our if we were analyzing this data would our if we were analyzing this
+company saying okay what can we do to company saying okay what can we do to company saying okay what can we do to
+create a lead process would our initial create a lead process would our initial create a lead process would our initial
+thought be okay what are the tasks that thought be okay what are the tasks that thought be okay what are the tasks that
+aren't needed and how do we remove them aren't needed and how do we remove them aren't needed and how do we remove them
+from the process or would we say okay from the process or would we say okay from the process or would we say okay
+what are the tasks that Andy's currently what are the tasks that Andy's currently what are the tasks that Andy's currently
+doing that we could perhaps uh doing that we could perhaps uh doing that we could perhaps uh
+reallocate to Sasha such that we have a reallocate to Sasha such that we have a reallocate to Sasha such that we have a
+more continuous grow process that is more continuous grow process that is more continuous grow process that is
+what you're going to be discussing in what you're going to be discussing in what you're going to be discussing in
+the next exercise that is coming up here the next exercise that is coming up here the next exercise that is coming up here
+in a minute or two and then you can in a minute or two and then you can in a minute or two and then you can
+determine what you find more feasible determine what you find more feasible determine what you find more feasible
+right although although you have a good right although although you have a good right although although you have a good
+point there because the thing you said point there because the thing you said point there because the thing you said
+second is the one that's in the exercise second is the one that's in the exercise second is the one that's in the exercise
+the thing you said first gets at that the thing you said first gets at that the thing you said first gets at that
+issue of well let's make Sasha more issue of well let's make Sasha more issue of well let's make Sasha more
+efficient or not because as we get a efficient or not because as we get a efficient or not because as we get a
+little deeper into the analysis we find little deeper into the analysis we find little deeper into the analysis we find
+that that that's not actually going to that that that's not actually going to that that that's not actually going to
+help us first order so hold hold the help us first order so hold hold the help us first order so hold hold the
+rest of that rest of that rest of that
+thought but the best first step is to do thought but the best first step is to do thought but the best first step is to do
+what you've done now and analyze what's what you've done now and analyze what's what you've done now and analyze what's
+actually going actually going actually going
+on we saw that our current production on we saw that our current production on we saw that our current production
+the 50 customers is actually a little uh the 50 customers is actually a little uh the 50 customers is actually a little uh
+less that they can uh than they can less that they can uh than they can less that they can uh than they can
+produce the way they're doing uh um or produce the way they're doing uh um or produce the way they're doing uh um or
+the way they could be doing things if the way they could be doing things if the way they could be doing things if
+they were working 100% so um they need they were working 100% so um they need they were working 100% so um they need
+to improve their processes in order to to improve their processes in order to to improve their processes in order to
+meet their growing demand their popular meet their growing demand their popular meet their growing demand their popular
+stand whether it's the talking the stand whether it's the talking the stand whether it's the talking the
+chitchatting or the quality of the hot chitchatting or the quality of the hot chitchatting or the quality of the hot
+dogs we don't know at this point but um dogs we don't know at this point but um dogs we don't know at this point but um
+we can see that they're underutilized 55 we can see that they're underutilized 55 we can see that they're underutilized 55
+to to to
+78% and their work is not balanced 78% and their work is not balanced 78% and their work is not balanced
+either and their cycle time per customer either and their cycle time per customer either and their cycle time per customer
+is too long regardless of how you is too long regardless of how you is too long regardless of how you
+calculate it um so we should be able to calculate it um so we should be able to calculate it um so we should be able to
+you should be able to shorten that by you should be able to shorten that by you should be able to shorten that by
+looking at it okay and that is your next looking at it okay and that is your next looking at it okay and that is your next
+job help them figure out what they can job help them figure out what they can job help them figure out what they can
+improve how can they improve their improve how can they improve their improve how can they improve their
+utilization how can they reduce their utilization how can they reduce their utilization how can they reduce their
+cycle times so now you can change the cycle times so now you can change the cycle times so now you can change the
+order that they do things in and um find order that they do things in and um find order that they do things in and um find
+out what they need to do in order to out what they need to do in order to out what they need to do in order to
+serve 75 customers serve 75 customers serve 75 customers
+and 100 and 100 and 100
+customers so this is 10 minutes okay so customers so this is 10 minutes okay so customers so this is 10 minutes okay so
+this a brainstorm that that that's this a brainstorm that that that's this a brainstorm that that that's
+actually sort of a technical term right actually sort of a technical term right actually sort of a technical term right
+what's what have people gone through what's what have people gone through what's what have people gone through
+brainstorming exercises brainstorming exercises brainstorming exercises
+before yeah so it's interesting the before yeah so it's interesting the before yeah so it's interesting the
+medical people are saying yeah Engineers medical people are saying yeah Engineers medical people are saying yeah Engineers
+yeah okay so you're throwing ideas out yeah okay so you're throwing ideas out yeah okay so you're throwing ideas out
+there no idea is rejected at this point there no idea is rejected at this point there no idea is rejected at this point
+let's just collect let's just collect let's just collect
+thoughts let's start by back up and uh thoughts let's start by back up and uh thoughts let's start by back up and uh
+here if you have some uh some suggestion here if you have some uh some suggestion here if you have some uh some suggestion
+for changes Improvement go ahead uh so we started to Improvement go ahead uh so we started to
+look at the process uh of just taking look at the process uh of just taking look at the process uh of just taking
+the orders because it seemed like that the orders because it seemed like that the orders because it seemed like that
+was where a lot of kind of the was where a lot of kind of the was where a lot of kind of the
+inefficiencies were disseminating from inefficiencies were disseminating from inefficiencies were disseminating from
+or rather like a lot of the uh holdups or rather like a lot of the uh holdups or rather like a lot of the uh holdups
+from our chart were coming from so we from our chart were coming from so we from our chart were coming from so we
+thought that it it might actually be a thought that it it might actually be a thought that it it might actually be a
+better idea if there were um pre-created better idea if there were um pre-created better idea if there were um pre-created
+tickets where um a customer could write tickets where um a customer could write tickets where um a customer could write
+in their name write in what they want in their name write in what they want in their name write in what they want
+and then give it to Sasha and then and then give it to Sasha and then and then give it to Sasha and then
+well while Sasha was um filling their well while Sasha was um filling their well while Sasha was um filling their
+order they could pay her and that would order they could pay her and that would order they could pay her and that would
+uh get rid of kind of her adding the uh get rid of kind of her adding the uh get rid of kind of her adding the
+beverage later on for rechecking the beverage later on for rechecking the beverage later on for rechecking the
+order um and some of those order um and some of those order um and some of those
+insufficiencies okay and the other bird insufficiencies okay and the other bird insufficiencies okay and the other bird
+that it kills is that U while wait time that it kills is that U while wait time that it kills is that U while wait time
+actual weit time might not change actual weit time might not change actual weit time might not change
+initially the perceive way time would initially the perceive way time would initially the perceive way time would
+change for the customer because if you change for the customer because if you change for the customer because if you
+hand them the drink ahead of time then hand them the drink ahead of time then hand them the drink ahead of time then
+you know they have the perception that you know they have the perception that you know they have the perception that
+hey you hey you hey you
+know yeah they always bring your wine know yeah they always bring your wine know yeah they always bring your wine
+first get your drink first so they can first get your drink first so they can first get your drink first so they can
+sell you an extra glass you that's right sell you an extra glass you that's right sell you an extra glass you that's right
+it's already gone by the time dinner it's already gone by the time dinner it's already gone by the time dinner
+comes any other comes any other comes any other
+uh any other suggestions going to go uh any other suggestions going to go uh any other suggestions going to go
+with back table Yeah so we thought um with back table Yeah so we thought um with back table Yeah so we thought um
+for steps number 10 and 11 with some um for steps number 10 and 11 with some um for steps number 10 and 11 with some um
+different preparation work such as different preparation work such as different preparation work such as
+keeping double the amount of stocked keeping double the amount of stocked keeping double the amount of stocked
+items and double the amount of trash items and double the amount of trash items and double the amount of trash
+bins Etc condiments they could cut that bins Etc condiments they could cut that bins Etc condiments they could cut that
+time in half and only do that work every time in half and only do that work every time in half and only do that work every
+two hours right two hours right two hours right
+okay and also set up since Sasha is not okay and also set up since Sasha is not okay and also set up since Sasha is not
+the one direct taking the orders since the one direct taking the orders since the one direct taking the orders since
+the the people will just sping order the the people will just sping order the the people will just sping order
+tickets she will actually help Andy out tickets she will actually help Andy out tickets she will actually help Andy out
+in the kitchen by being the one to do in the kitchen by being the one to do in the kitchen by being the one to do
+part of steps four part of steps four part of steps four
+and and and
+uh five yeah if if Andy puts the dog in uh five yeah if if Andy puts the dog in uh five yeah if if Andy puts the dog in
+the bin and wraps it in foils she can the bin and wraps it in foils she can the bin and wraps it in foils she can
+just um add the fruit of choice and put just um add the fruit of choice and put just um add the fruit of choice and put
+in a seven container that way she in a seven container that way she in a seven container that way she
+doesn't have to recheck in Step seven doesn't have to recheck in Step seven doesn't have to recheck in Step seven
+because she's one doing it right so when because she's one doing it right so when because she's one doing it right so when
+we recalculate the numbers for that we recalculate the numbers for that we recalculate the numbers for that
+originally right now it's 50 a value at originally right now it's 50 a value at originally right now it's 50 a value at
+a time 36 of non from 4 to 8 is 36 of a time 36 of non from 4 to 8 is 36 of a time 36 of non from 4 to 8 is 36 of
+nonv value time and 33 of weit time when nonv value time and 33 of weit time when nonv value time and 33 of weit time when
+we change their what they're doing in we change their what they're doing in we change their what they're doing in
+each part of that so that he's just each part of that so that he's just each part of that so that he's just
+doing the dogs and she's doing doing the dogs and she's doing doing the dogs and she's doing
+everything else and we take out that everything else and we take out that everything else and we take out that
+sitting on the counter wait time it's sitting on the counter wait time it's sitting on the counter wait time it's
+all becomes 80 of value added time so we all becomes 80 of value added time so we all becomes 80 of value added time so we
+have no nonv value added time anymore have no nonv value added time anymore have no nonv value added time anymore
+and no weight time so we've eliminated and no weight time so we've eliminated and no weight time so we've eliminated
+all that and we have 80 of value versus all that and we have 80 of value versus all that and we have 80 of value versus
+the 50 that's originally there okay does the 50 that's originally there okay does the 50 that's originally there okay does
+it change any of the times in between it change any of the times in between it change any of the times in between
+the two of them yeah I I I um more Sasha is going them yeah I I I um more Sasha is going
+to work more little bit s will be work to work more little bit s will be work to work more little bit s will be work
+20 seconds right she was originally I 20 seconds right she was originally I 20 seconds right she was originally I
+think for 4 to S like 21 and now she's think for 4 to S like 21 and now she's think for 4 to S like 21 and now she's
+40 40 40
+okay so and those are seconds that is okay so and those are seconds that is okay so and those are seconds that is
+going from Andy from Andy from going from Andy from Andy from going from Andy from Andy from
+Andy we kind of had a similar suggestion Andy we kind of had a similar suggestion Andy we kind of had a similar suggestion
+where Sasha would do some of the work of where Sasha would do some of the work of where Sasha would do some of the work of
+filling the container but we kind of filling the container but we kind of filling the container but we kind of
+envisioned it as like a flow or a can B envisioned it as like a flow or a can B envisioned it as like a flow or a can B
+and that she would fill containers and and that she would fill containers and and that she would fill containers and
+then and you could just look down see then and you could just look down see then and you could just look down see
+how many contain see how many containers how many contain see how many containers how many contain see how many containers
+just waiting for him and then he could just waiting for him and then he could just waiting for him and then he could
+just put the hot dogs in wrap them up just put the hot dogs in wrap them up just put the hot dogs in wrap them up
+and then give them back where they they and then give them back where they they and then give them back where they they
+would already have the fruit like she would already have the fruit like she would already have the fruit like she
+could put the the bun kind of in the could put the the bun kind of in the could put the the bun kind of in the
+foil foil foil
+ready good idea like that very ready good idea like that very ready good idea like that very
+nice nice nice
+others we had the customers getting others we had the customers getting others we had the customers getting
+their own beverage and putting their own their own beverage and putting their own their own beverage and putting their own
+toppings on toppings on toppings on
+um because that time and it also reduces um because that time and it also reduces um because that time and it also reduces
+the err you're only a hot you can't the err you're only a hot you can't the err you're only a hot you can't
+screw it up and then like the customer screw it up and then like the customer screw it up and then like the customer
+like knows what they want and it would like knows what they want and it would like knows what they want and it would
+also give them more control over like also give them more control over like also give them more control over like
+catch and catch and catch and
+wee if there some way to make sure they suggestions all right so what what You' suggestions all right so what what You'
+have done here is you have rearranged have done here is you have rearranged have done here is you have rearranged
+some of your processes right you have some of your processes right you have some of your processes right you have
+changed the the workload in changed the the workload in changed the the workload in
+between uh the between uh the between uh the
+two um in the business here as well so two um in the business here as well so two um in the business here as well so
+that they're working more even or have a that they're working more even or have a that they're working more even or have a
+more even more even more even
+workload and you're involving the workload and you're involving the workload and you're involving the
+customer saying customer can do some customer saying customer can do some customer saying customer can do some
+stuff themselves they can pick up their stuff themselves they can pick up their stuff themselves they can pick up their
+food they can pick up the drink uh don't food they can pick up the drink uh don't food they can pick up the drink uh don't
+need to have someone doing that for them need to have someone doing that for them need to have someone doing that for them
+right or and some of you focused on right or and some of you focused on right or and some of you focused on
+reducing the or involving the customers reducing the or involving the customers reducing the or involving the customers
+to make the weight time go down as well to make the weight time go down as well to make the weight time go down as well
+I like that what else do I like that what else do I like that what else do
+we so did anybody go to Fresco we so did anybody go to Fresco we so did anybody go to Fresco
+today at lunch Place Little Deli caddy today at lunch Place Little Deli caddy today at lunch Place Little Deli caddy
+corner I guess not now corner I guess not now corner I guess not now
+yeah they they have they have a great yeah they they have they have a great yeah they they have they have a great
+system there which is which is Apocrypha system there which is which is Apocrypha system there which is which is Apocrypha
+I'm not sure if the story is true but I'm not sure if the story is true but I'm not sure if the story is true but
+but I know one of the one of the but I know one of the one of the but I know one of the one of the
+Saturday live people actually lived in Saturday live people actually lived in Saturday live people actually lived in
+Cambridge for a long time um it's it's Cambridge for a long time um it's it's Cambridge for a long time um it's it's
+it's alleged to be the the cheeseburger it's alleged to be the the cheeseburger it's alleged to be the the cheeseburger
+cheeseburger cheeseburger cheeseburger
+inspiration you say what you want and inspiration you say what you want and inspiration you say what you want and
+they yell right there's no ticket they yell right there's no ticket they yell right there's no ticket
+there's no you there's no you there's no you
+know all right so and then they yell know all right so and then they yell know all right so and then they yell
+back to make sure they understood the back to make sure they understood the back to make sure they understood the
+order right so it's well that's good be order right so it's well that's good be order right so it's well that's good be
+small fries BLT small fries yeah takes small fries BLT small fries yeah takes small fries BLT small fries yeah takes
+one second to say low error rate high one second to say low error rate high one second to say low error rate high
+training that guy's got to keep it in training that guy's got to keep it in training that guy's got to keep it in
+his head his head his head
+right so uh but right so uh but right so uh but
+uh yeah uh yeah uh yeah
+so but most of the other possibilities so but most of the other possibilities so but most of the other possibilities
+are are definitely up here some good are are definitely up here some good are are definitely up here some good
+ideas and and this part by the way is is ideas and and this part by the way is is ideas and and this part by the way is is
+also pretty realistic in the sense that also pretty realistic in the sense that also pretty realistic in the sense that
+this is Art right you don't know the this is Art right you don't know the this is Art right you don't know the
+answers the none of these techniques answers the none of these techniques answers the none of these techniques
+tell you answer what they do is frame tell you answer what they do is frame tell you answer what they do is frame
+the problem and help you understand what the problem and help you understand what the problem and help you understand what
+you're trying to what you're what you're trying to what you're what you're trying to what you're what
+problems you're trying to solve you're problems you're trying to solve you're problems you're trying to solve you're
+not trying to make Sasha stop chatting not trying to make Sasha stop chatting not trying to make Sasha stop chatting
+you're trying to improve the overall you're trying to improve the overall you're trying to improve the overall
+performance of the uh of the performance of the uh of the performance of the uh of the
+system have been looking at this is that system have been looking at this is that system have been looking at this is that
+not all of the time is allocated and not all of the time is allocated and not all of the time is allocated and
+it's unclear exactly why the we times it's unclear exactly why the we times it's unclear exactly why the we times
+are the way that they are the way that they are the way that they
+are the question of like the flow of are the question of like the flow of are the question of like the flow of
+borders and so maybe from 11: to 1 they borders and so maybe from 11: to 1 they borders and so maybe from 11: to 1 they
+are at capacity and then there's just no are at capacity and then there's just no are at capacity and then there's just no
+demand from 10 to 11 once two so there demand from 10 to 11 once two so there demand from 10 to 11 once two so there
+might not even be the opportunity to to might not even be the opportunity to to might not even be the opportunity to to
+increase capacity without hre another increase capacity without hre another increase capacity without hre another
+person or doing something different that person or doing something different that person or doing something different that
+and that's the kind of thing you would and that's the kind of thing you would and that's the kind of thing you would
+find out by actually going and observing find out by actually going and observing find out by actually going and observing
+the process rather than us sitting in a the process rather than us sitting in a the process rather than us sitting in a
+classroom here and and saying this is classroom here and and saying this is classroom here and and saying this is
+the way it is I think that's right um on the way it is I think that's right um on the way it is I think that's right um on
+the other hand there are things there the other hand there are things there the other hand there are things there
+are things that always help even even if are things that always help even even if are things that always help even even if
+there is that issue of maybe some of the there is that issue of maybe some of the there is that issue of maybe some of the
+time they're slammed you know balancing time they're slammed you know balancing time they're slammed you know balancing
+always helps oh yeah right eliminating always helps oh yeah right eliminating always helps oh yeah right eliminating
+non-value added steps always helps so non-value added steps always helps so non-value added steps always helps so
+there are some things you can do there are some things you can do there are some things you can do
+confidently there are other things that confidently there are other things that confidently there are other things that
+you may have to actually go and see does you may have to actually go and see does you may have to actually go and see does
+this make sense will this work and this make sense will this work and this make sense will this work and
+possibly even experiment with try it see possibly even experiment with try it see possibly even experiment with try it see
+see how it goes the next couple days you see how it goes the next couple days you see how it goes the next couple days you
+know so all right know so all right know so all right
+so a few things that we thought about so a few things that we thought about so a few things that we thought about
+the in order where it's sitting what is the in order where it's sitting what is the in order where it's sitting what is
+it 30 seconds here in step two and the it 30 seconds here in step two and the it 30 seconds here in step two and the
+out out out
+order take those away the away the
+inspection we heard earlier you that inspection we heard earlier you that inspection we heard earlier you that
+inspection doesn't add much I really inspection doesn't add much I really inspection doesn't add much I really
+like this I don't think I've heard that like this I don't think I've heard that like this I don't think I've heard that
+one before the thought of of one before the thought of of one before the thought of of
+consolidating Sasha's work and the consolidating Sasha's work and the consolidating Sasha's work and the
+inspection into one step right so then inspection into one step right so then inspection into one step right so then
+you get the quality but there's no extra you get the quality but there's no extra you get the quality but there's no extra
+step so it's a good solution to to not step so it's a good solution to to not step so it's a good solution to to not
+our priority eliminate inspection which our priority eliminate inspection which our priority eliminate inspection which
+might lead to quality issues and balance might lead to quality issues and balance might lead to quality issues and balance
+the work you've already done as the work you've already done as the work you've already done as
+well now we're down here to create a well now we're down here to create a well now we're down here to create a
+future state map to visualize how we future state map to visualize how we future state map to visualize how we
+want this to look in the future and then want this to look in the future and then want this to look in the future and then
+create the action plan for how you're create the action plan for how you're create the action plan for how you're
+going to achieve your going to achieve your going to achieve your
+change because talk alone won't do it so change because talk alone won't do it so change because talk alone won't do it so
+make the map create a plan set some make the map create a plan set some make the map create a plan set some
+deadlines and uh and assign some deadlines and uh and assign some deadlines and uh and assign some
+responsibilities for who's going to do responsibilities for who's going to do responsibilities for who's going to do
+what to uh to change things so the uh what to uh to change things so the uh what to uh to change things so the uh
+value stream map is useful to visualize value stream map is useful to visualize value stream map is useful to visualize
+what is going on the interactions and what is going on the interactions and what is going on the interactions and
+the flows and uh gives you the linkages the flows and uh gives you the linkages the flows and uh gives you the linkages
+linkages between your um your linkages between your um your linkages between your um your
+information and your product information and your product information and your product
+flows gives you a language that you can flows gives you a language that you can flows gives you a language that you can
+talk about with the ones who are in the talk about with the ones who are in the talk about with the ones who are in the
+group and you can identify your group and you can identify your group and you can identify your
+constraints and capacities and constraints and capacities and constraints and capacities and
+wastes well you have a question oh I wastes well you have a question oh I wastes well you have a question oh I
+just have a question about the process just have a question about the process just have a question about the process
+maybe I'm having difficulty visualizing maybe I'm having difficulty visualizing maybe I'm having difficulty visualizing
+it but it seems like it's the hot like it but it seems like it's the hot like it but it seems like it's the hot like
+we're following the hot dog in a in a we're following the hot dog in a in a we're following the hot dog in a in a
+linear way whereas it seems like some of linear way whereas it seems like some of linear way whereas it seems like some of
+this stuff happen simultaneously so I'm this stuff happen simultaneously so I'm this stuff happen simultaneously so I'm
+not sure like some of the seconds not sure like some of the seconds not sure like some of the seconds
+overlap it's not like Sasha's seconds overlap it's not like Sasha's seconds overlap it's not like Sasha's seconds
+happen only after Andy's seconds happen happen only after Andy's seconds happen happen only after Andy's seconds happen
+so that's a little bit hard for me to so that's a little bit hard for me to so that's a little bit hard for me to
+understand in this flow model and that understand in this flow model and that understand in this flow model and that
+as I it that can sometimes be a problem as I it that can sometimes be a problem as I it that can sometimes be a problem
+to to look at it like that in a process to to look at it like that in a process to to look at it like that in a process
+map and there have a slide a little bit map and there have a slide a little bit map and there have a slide a little bit
+later where you can look at swim Lanes later where you can look at swim Lanes later where you can look at swim Lanes
+as well because it can depend on who is as well because it can depend on who is as well because it can depend on who is
+doing what and that can happen at the doing what and that can happen at the doing what and that can happen at the
+same time as well right so that you're same time as well right so that you're same time as well right so that you're
+absolutely right things they do happen absolutely right things they do happen absolutely right things they do happen
+simultaneously that the the classic simultaneously that the the classic simultaneously that the the classic
+issue which which you're which you're issue which which you're which you're issue which which you're which you're
+keying on I think is like in a real hot keying on I think is like in a real hot keying on I think is like in a real hot
+dog stand there'd be a bunch of hot dogs dog stand there'd be a bunch of hot dogs dog stand there'd be a bunch of hot dogs
+on the grill that would be cooking at on the grill that would be cooking at on the grill that would be cooking at
+the the same time that all this other the the same time that all this other the the same time that all this other
+stuff is going on right so there are stuff is going on right so there are stuff is going on right so there are
+some processes that are maybe out of some processes that are maybe out of some processes that are maybe out of
+phase and that that's true that's a real phase and that that's true that's a real phase and that that's true that's a real
+that's a real issue the map doesn't that's a real issue the map doesn't that's a real issue the map doesn't
+catch that very well right that issue of catch that very well right that issue of catch that very well right that issue of
+of some of some things happening kind of of some of some things happening kind of of some of some things happening kind of
+out of phase of other things um but it's out of phase of other things um but it's out of phase of other things um but it's
+a it's a tool it's not a perfect tool it a it's a tool it's not a perfect tool it a it's a tool it's not a perfect tool it
+doesn't solve all of your problems all doesn't solve all of your problems all doesn't solve all of your problems all
+right so tips for creating it involve right so tips for creating it involve right so tips for creating it involve
+the entire team everybody who's involved the entire team everybody who's involved the entire team everybody who's involved
+in these processes in these processes in these processes
+need to be involved it can't only be a need to be involved it can't only be a need to be involved it can't only be a
+few people that maybe have management few people that maybe have management few people that maybe have management
+positions you need to have the people positions you need to have the people positions you need to have the people
+doing the work come and be involved in doing the work come and be involved in doing the work come and be involved in
+this because they're the ones who this because they're the ones who this because they're the ones who
+understand work the best and can come up understand work the best and can come up understand work the best and can come up
+with the best suggestions for how to with the best suggestions for how to with the best suggestions for how to
+change it right and you need to actually change it right and you need to actually change it right and you need to actually
+go to gima go and see use the posted go to gima go and see use the posted go to gima go and see use the posted
+notes like you've done now on your map notes like you've done now on your map notes like you've done now on your map
+put that on and then you can use your put that on and then you can use your put that on and then you can use your
+symbols you can use symbols you can use symbols you can use
+whatever you pretty much like there are whatever you pretty much like there are whatever you pretty much like there are
+some that are more used than others but some that are more used than others but some that are more used than others but
+but that's however you want to however but that's however you want to however but that's however you want to however
+you want to do it as long as you make you want to do it as long as you make you want to do it as long as you make
+sure you have a Common Language here's a sure you have a Common Language here's a sure you have a Common Language here's a
+little bit about the swim lanes because little bit about the swim lanes because little bit about the swim lanes because
+you can have different providers or you can have different providers or you can have different providers or
+different processes at the same time in different processes at the same time in different processes at the same time in
+an organization and and you can try to an organization and and you can try to an organization and and you can try to
+map it out like this right so things map it out like this right so things map it out like this right so things
+that take place at the same time or you that take place at the same time or you that take place at the same time or you
+can have the castle wall with with uh can have the castle wall with with uh can have the castle wall with with uh
+production times and weit production times and weit production times and weit
+times right added up in the end have times right added up in the end have times right added up in the end have
+your weit times and your your production your weit times and your your production your weit times and your your production
+or your your productive times so there or your your productive times so there or your your productive times so there
+are many ways and uh there are some are many ways and uh there are some are many ways and uh there are some
+resources where you can learn a whole resources where you can learn a whole resources where you can learn a whole
+lot more about this lot more about this lot more about this
+okay say one more thing when you do a okay say one more thing when you do a okay say one more thing when you do a
+Val map make sure that you bring it to Val map make sure that you bring it to Val map make sure that you bring it to
+the people doing the work to get their the people doing the work to get their the people doing the work to get their
+validation say did I leave anything out validation say did I leave anything out validation say did I leave anything out
+that I forget anything because often that I forget anything because often that I forget anything because often
+times you miss something and they can times you miss something and they can times you miss something and they can
+say oh but you forgot that we do this say oh but you forgot that we do this say oh but you forgot that we do this
+and I think that's really important and I think that's really important and I think that's really important
+because then it gets them to buy into because then it gets them to buy into because then it gets them to buy into
+what you're doing as well and even more what you're doing as well and even more what you're doing as well and even more
+stronger you should have those people stronger you should have those people stronger you should have those people
+participating participating participating
+ination that's actually what what we do ination that's actually what what we do ination that's actually what what we do
+at bi the ones doing the processes and at bi the ones doing the processes and at bi the ones doing the processes and
+it's often from different provider it's often from different provider it's often from different provider
+groups we involve them we we invite them groups we involve them we we invite them groups we involve them we we invite them
+and we we help them come up with this and we we help them come up with this and we we help them come up with this
+and then post them on the floors or the and then post them on the floors or the and then post them on the floors or the
+W so they can see them and make comments W so they can see them and make comments W so they can see them and make comments
+good technique for all of these things good technique for all of these things good technique for all of these things
+that you do is take pictures of these that you do is take pictures of these that you do is take pictures of these
+things and you can post them or you can things and you can post them or you can things and you can post them or you can
+email them out to people and say this is email them out to people and say this is email them out to people and say this is
+this is what we found please give us if this is what we found please give us if this is what we found please give us if
+you have any comments or there's also you have any comments or there's also you have any comments or there's also
+this is also a really good link between this is also a really good link between this is also a really good link between
+Administration and Frontline workers Administration and Frontline workers Administration and Frontline workers
+because I know in most hospitals the because I know in most hospitals the because I know in most hospitals the
+administrators take turns walking around administrators take turns walking around administrators take turns walking around
+to visit the floors and a lot of them to visit the floors and a lot of them to visit the floors and a lot of them
+are not clinical it might be the CFO or are not clinical it might be the CFO or are not clinical it might be the CFO or
+something they come around they go how something they come around they go how something they come around they go how
+you doing today do you need anything how you doing today do you need anything how you doing today do you need anything how
+you doing today do you need anything but you doing today do you need anything but you doing today do you need anything but
+if you have a Bing Map posted they can if you have a Bing Map posted they can if you have a Bing Map posted they can
+go to that map and you can discuss what go to that map and you can discuss what go to that map and you can discuss what
+you're working on together and it just you're working on together and it just you're working on together and it just
+brings it to a different level we call brings it to a different level we call brings it to a different level we call
+it it it
+boardwalks give them something to look boardwalks give them something to look boardwalks give them something to look
+at and the same is true in an at and the same is true in an at and the same is true in an
+engineering environment it's not just a engineering environment it's not just a engineering environment it's not just a
+healthare absolutely healthare absolutely healthare absolutely
+yeah for yeah for yeah for
+healthcare if if you healthcare if if you healthcare if if you
+dare go and find a patient who's dare go and find a patient who's dare go and find a patient who's
+arriving to your emergency Department to arriving to your emergency Department to arriving to your emergency Department to
+your area of work wherever that may be your area of work wherever that may be your area of work wherever that may be
+follow that patient if you're a follow that patient if you're a follow that patient if you're a
+FLOTUS go find a patient registering for FLOTUS go find a patient registering for FLOTUS go find a patient registering for
+their blood draw follow them the whole their blood draw follow them the whole their blood draw follow them the whole
+way through way through way through
+okay take a chill pill before you do it okay take a chill pill before you do it okay take a chill pill before you do it
+because at least in my field in the because at least in my field in the because at least in my field in the
+emergency department I've tried and I emergency department I've tried and I emergency department I've tried and I
+think ihi calls it the Walk of Shame and think ihi calls it the Walk of Shame and think ihi calls it the Walk of Shame and
+and it really is but it is important and it really is but it is important and it really is but it is important
+because otherwise you will not because otherwise you will not because otherwise you will not
+understand most of us I mean we have understand most of us I mean we have understand most of us I mean we have
+different ways into the healthare system different ways into the healthare system different ways into the healthare system
+again I'm that is my perspective again I'm that is my perspective again I'm that is my perspective
+so let's be honest my wait time in my so let's be honest my wait time in my so let's be honest my wait time in my
+own emergency department is probably not own emergency department is probably not own emergency department is probably not
+going to be the same as somebody else's going to be the same as somebody else's going to be the same as somebody else's
+and another thing is I don't have the and another thing is I don't have the and another thing is I don't have the
+same need to frequent my an emergency same need to frequent my an emergency same need to frequent my an emergency
+department right the things I can just department right the things I can just department right the things I can just
+fix myself but go find a patient ask fix myself but go find a patient ask fix myself but go find a patient ask
+them politely if you can follow them for them politely if you can follow them for them politely if you can follow them for
+their journey and then stick with their journey and then stick with their journey and then stick with
+it take notes bring your stop watch all it take notes bring your stop watch all it take notes bring your stop watch all
+right here you 

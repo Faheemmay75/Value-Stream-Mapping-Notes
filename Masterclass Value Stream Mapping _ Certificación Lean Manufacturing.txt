@@ -1,0 +1,1306 @@
+﻿Masterclass Value Stream Mapping / Certificación Lean Manufacturing
+https://www.youtube.com/watch?v=HHujSj9rVE8&list=WL&index=12
+
+
+
+
+
+
+0:00
+So, welcome to the masterclass or webinar on how to
+0:05
+An introduction to what value state mapping is is part of the certification of
+0:11
+immunofactory manufacturing that we will start God willing the two
+0:17
+weekends plus this one. Well, I hope most of them
+0:23
+So you can join us. Then, as I mentioned, we're going to
+0:29
+Let's talk a little about value stream mapping; it's not a complete exercise involving several streams because, well, we ran out of time.
+0:35
+Now we have approximately one hour for the certification exercise in the course; it takes us
+0:43
+at least one full session, this is quite intense of teamwork right now
+0:50
+What we're going to try to do is give a taste of how the tool works, what its merits are, and
+0:57
+Okay, what requirements does it have to be effective?
+1:09
+Your server has over 25 years of experience in manufacturing and project management in various
+1:16
+industries, especially in the automotive sector, more focused on plastics and
+1:22
+mainly what these circumstances are that they call points of
+1:28
+inflection point in the life of a plant and makes the start or when an intervention has to be made and align or give it the
+1:35
+I've been financially turning this around, working for American companies in general.
+1:42
+The majority are also some Nordic and Chinese, and now Mexican as well.
+1:48
+Mexico and the United States, and what I mainly do is try to help optimize costs, quality, and processes.
+1:56
+Align the organization's performance with what is needed and the needs
+2:02
+from the client and generally once we finish that stage, well, then
+2:08
+What happened next is that
+2:14
+Okay, let's start with a quote from Deming. Deming, for those who aren't familiar, is the father of...
+2:21
+Statistics applied to manufacturing, more or less. In the middle of the last century, he originally had to be ignored.
+2:29
+Much of what was in the United States went to Japan and that's where his fame grew.
+2:35
+His methods and ideas are the origin of the PDCA planning method.
+2:41
+plan du check and well again one of the parents of
+2:47
+immunofaction in the predecessors, so what we're going to talk about today, quickly as I was saying, is
+2:54
+Unfortunately, it has to be very superficial due to time constraints, but we'll try to cover the...
+3:00
+Key points: It's about the neighborhood, which is a value stream or a mapping of
+3:05
+good value chain First of all, in many of the terms, the same Factory in the same
+3:11
+In the field of manufacturing, we often use English or Anglo-Saxon names or terminology for convenience.
+3:19
+Also because it's what those who are going to implement this in their work and in their
+3:28
+in their daily lives, especially in manufacturing in general and maquiladoras in particular
+3:33
+Mapping, in its most basic definition, is a
+3:41
+flowchart that includes the flow of information and the flow of materials
+3:47
+Within a value chain, we're going to see what a value chain is about; it can be a plant, it can be a
+3:54
+product line according to the level of complexity we have. So as you can see, this is a... this is a
+4:02
+diagram or main components there is a quantity
+4:08
+significant of different symbols that represent different things on the floor as people acquire more
+4:18
+More habit and experience in using tools are valuable, as they gradually use more complex tools, just like with
+4:25
+any other human activity and well from the top is the flow of
+4:30
+We have information on the right, the client, which is where we start to define. Usually in the middle we have our
+4:37
+Planning department, purchase orders and so on. The 's' on the left refers to the supplier and what we have.
+4:45
+In the middle is the control system, the rp system of the plant or of the
+4:51
+company and well below we already have what are the different processes, the triangles
+4:58
+The yellow items with the letter "i" indicate that they are inventories we have between different processes.
+5:03
+And at the bottom, another thing that distinguishes it from a normal flowchart, at the bottom we can see what it is
+5:11
+The Elite item is the time it takes us between receiving an order
+5:17
+The customer's purchase requirement and we fulfill that requirement.
+5:23
+Manufacturing is usually a purchase order, and how long it takes me to deliver the product is a one-time thing.
+5:29
+Those of us who are more familiar with plants that constantly produce products, that's when you're already in
+5:35
+Mass production isn't when you're developing and so on; it's once you're running the production line.
+5:42
+Normal, and well, what it allows us to do, or one of the main advantages, is that it allows us to do it.
+5:48
+The line below shows which activities add value, which we'll go into a little more about right now.
+5:53
+But mainly, the item tells us the time it will take me to convert the customer order.
+6:00
+in the product or service that he is requiring
+6:05
+Where does all this come from? It's often said that it's part of the
+6:10
+Toyota's production system and so on, in reality Toyota itself uses very little
+6:16
+If it uses something and doesn't use it completely, as we're seeing here, Toyota has one that they called the...
+6:25
+map or plan or flow diagram of materials and information
+6:33
+and mainly the original form was from the part of Toyota that is dedicated
+6:40
+consulting with suppliers to implement TPS not within Pro Toyota itself, then it was given
+6:47
+The topic, or rather the term "value stream," is discussed in Walmaki Jones's book on iteking, which is one of the books.
+6:54
+From the base from which the terms of the Factory anthem began, they coined the term of the pattern anthem
+7:00
+as a way of giving a generic name to what was mainly what Toyota had and came from
+7:06
+before and in the way we are going to talk now which is the most normal or the
+7:12
+The most common and widespread is from the book "Learning" in the last slide I am showing you.
+7:19
+including a link where the author of the Yes, practically reviews the entire book in a video, I think it lasts
+7:26
+Approximately one hour, one hour and fifteen minutes, but if you're interested in the topic, I think it's quite a lot.
+7:33
+Well, familiarize yourself with that video, and well, as I mentioned, flow problems of
+7:40
+materials and information flow
+7:45
+necessarily the value stream map, which is concentrated in one part, those that
+7:52
+They are more familiar with the lamented Toyota house or the INE's.
+7:57
+We have two columns; the left-hand column, which is flow, is about building things when they are required.
+8:03
+only what is required and the column on the right side which is jidoca which is the one
+8:08
+He says we have to do things well the first time, with quality. So the
+8:14
+Value Stream Apps focuses heavily on the left-hand column again, material and information flow.
+8:22
+That's what we're going to focus on; it focuses on, or rather touches on, quality issues, because...
+8:27
+We can break free from quality issues when we realize that the quality problem is what is preventing us from achieving it.
+8:33
+flow now, indeed, by rebound. It is not necessarily a no, it is not a
+8:40
+A tool that is not very useful for evaluating or solving quality problems is just a tool once again.
+8:46
+The flow of materials and information are both important.
+8:51
+And well, we were talking about activities that generate value and those that do not; we see value more in the course...
+8:59
+It's a detailed and comprehensive topic, but basically, values ​​are what the client pays, what the client is willing to pay.
+9:05
+Paying for what the customer doesn't want to pay for is not added value. For example, if I want to deliver
+9:13
+The customer will pay me for a hamburger, for the quality of the meat, for whether it's organic or not.
+9:22
+Organic, if it's responsible, if it's not responsible, the packaging, the delivery time, the freshness, all of that, I pay for it.
+9:29
+The customer should value that, but the customer won't care if I need a freezer of, I don't know, a certain size.
+9:37
+of a room that I'm going to have half empty and it's going to cost me three times as much, he doesn't care and he doesn't have to pay for it, so again, value is what
+9:45
+The value the customer is willing to pay for is not what the customer cares about or doesn't value.
+9:51
+In other words, value what touches or transforms the product into something that the
+9:57
+The customer needs, wants, or specifies, and the added value is everything else extra.
+10:04
+What do we do to address our inefficiencies or as a form of waste in the course? We see something more...
+10:12
+It details what the different types of waste are and gives us a better idea of ​​where we can start.
+10:18
+Focus when doing the exercise. So what is the process or the steps?
+10:26
+To create a value stream map, there are four very simple steps.
+10:33
+clear five. Counting the last one, the first thing is to prepare, you have to make one
+10:38
+Preparation: we need to get together, we need to get it in shape, we need to get information, then the analysis is done
+10:45
+of the current state, which is basically how things are right now
+10:50
+or the process we are seeing then the future state analysis which is a
+10:55
+through kaizen the lightning or explosions actually
+11:01
+This refers to what we will see later: the ideas for improvement that we will identify.
+11:09
+of the process to improve the flow of information and materials then
+11:15
+This is the future state; it's how we want it to look, or how we...
+11:20
+We imagine that it will be seen once we implement improvements. And finally, that
+11:25
+We're not going to touch on it in this talk, but we'll discuss it in the course. We have the action plan, which, like everyone else, we all have.
+11:35
+Action plans must be clear regarding the action itself, the person responsible, the date, and the execution.
+11:42
+of said plan, which are the follow-up meetings we will have, these
+11:48
+the training we need to have and other action plans, like them
+11:53
+He said we're not going to look at it in detail right now, but one very important thing is that we can't fill ourselves with actions for the same reason we can't fill ourselves with...
+11:59
+Kaisenberg, we have that there is a stage where we will see that we do many things, but then we have to prioritize them.
+12:06
+Filtering, consolidating, and so on. It's usually about an exercise
+12:11
+This type of task is usually completed on the same day. It is typically completed in a morning or afternoon, perhaps a
+12:17
+Saturday morning this and the resulting actions must
+12:23
+The trick is to do one after another after another; it's better to keep moving forward.
+12:29
+The spirit of Kaizen is that it's better to make small, steady progress than to keep making leaps and bounds.
+12:35
+Monumental events every two or three months is much better than having an initiative where we have them every ten days or every two weeks.
+12:41
+another event and we have another event and we improve a little bit and we improve a little bit we take breaks it is celebrated it is done it
+12:47
+Celebrate and move on to the next thing. And move on to something that follows instead of dragging things out for months.
+12:54
+And well, phase one, which is preparing, is how we start a value stream exercise
+13:01
+First, create or select a family if one is not already created.
+13:07
+created but a product family that is a product family. The example of a small table are processes or products that
+13:14
+They share similar process steps, for example in the case of the small table.
+13:21
+For example, we have grouped our four main processes in that plant, which are:
+13:27
+We inject paint, brain and assemble, and then we put our numbers on.
+13:33
+different parts and we group them based on those processes. So, for example, we
+13:39
+Let's concentrate on our first kaizen, but our first value stream exercise
+13:44
+Let's start, for example, perhaps with the easiest one, which is what the...
+13:50
+Six, the one from the yellow value stream, or maybe we decided to start with the most complicated one because it's the one we're...
+13:56
+causing more headaches than the green one, or maybe we want to start in the middle, depending on the processes it has
+14:02
+For example, the cyd parts do not have the assembly series; the green parts have everything.
+14:08
+and it is assigned in the organizational structure; ideally, one is assigned
+14:14
+A value chain manager or business unit manager is sometimes not possible; sometimes the plant is small.
+14:21
+This has different characteristics and different circumstances, the joke
+14:27
+This is where there needs to be an end-to-end process owner who cuts through the threads, meaning
+14:33
+Yes, I am the owner of the green value stream; I have owned it since...
+14:39
+We buy the resin, which enters through the paint door, and the consumables, passing through...
+14:47
+injection molding, laser painting, assembly, shipping, and until it's with the
+14:52
+The client owns the entire chain, that's why the value stream, the value chain.
+14:59
+The owner of the chain is necessarily another gateway to
+15:05
+Let's talk about some typical mistakes when trying to...
+15:10
+Doing this exercise generally applies to almost all Kaizen exercises, but this one is more relevant.
+15:16
+molded or made to measure of the various the first is not to use a team
+15:22
+multidisciplinary, this type of tool in general, the tools and exercises of kaizen
+15:28
+They can't, they can't, or they don't work the same if the engineer does them.
+15:35
+The rooster slept, he didn't know how to get out and stayed at his desk until ten o'clock at night doing all the value streaming.
+15:40
+He or she has to be a multidisciplinary team; the people involved in some cases...
+15:47
+They recommend, or for certain types of problems or processes, that you even bring in people, for example, from
+15:53
+finance or human resources people or people from other areas who might have something to contribute, one from
+15:59
+A very different perspective; normally what you want is for at least the people who are worth it to be involved.
+16:05
+The redundancy that is directly involved with your value chain, especially the people on the floor.
+16:13
+It sounds really corny, but there's a lot of wisdom in the people on that floor.
+16:19
+Every day, they touch your product five hundred times a day, and they're the ones in charge of manufacturing it. There's a lot to...
+16:25
+Learn there the second one, don't calculate Time, calculate delivery times, omit
+16:31
+Kaizenborgs in improvement initiatives: what's the point of evaluating a process if we're not going to improve it? We'd be better off doing other things; we have other...
+16:38
+pending, not considering all the flow here is a balancing act you can't
+16:45
+Don't go into too much detail because you'll get lost in the details and never finish, but you also can't skip ahead.
+16:51
+steps if you are evaluating, for example, the green chain, you cannot skip and say no
+16:57
+I'll see about paint later. Paint remover or laser remover, you have to include the whole chain; you can't exclude it.
+17:04
+The information section: how the client's requests come in, how often, how the planning is working, how often
+17:11
+When does the production program go down? Is it good? Is it not good? When we start doing the
+17:17
+Improvements. Hey, maybe in many cases it's happened to me that planning...
+17:24
+It saves a significant amount of waste from poorly made flows of what
+17:30
+that it's just planning differently, reviewing the planning sequence for example, and being the last to use indicators
+17:37
+If you're not going to use an indicator and you're not going to hit a plant or business indicator
+17:43
+And why even start? Mainly because you're not hitting any indicators, no matter how much you
+17:50
+The plant manager tells you that he is fully convinced that your initiative is the coolest thing in the world.
+17:55
+It won't allocate resources to you at the time you have three or four engineers or five operators in a room
+18:03
+I mean, there's quite a lot of money sitting there, the plant manager is going to say, "Hey, well..."
+18:08
+If you don't hit any indicators, we go back to working on hitting the indicators. So it's very important to tie the
+18:15
+things to indicators the example we are going to use This I am going to
+18:21
+I'll mention each step and we'll jump back to the example again. Unfortunately, I can't go into too much detail.
+18:28
+proper exercise because there's usually no time, we just go to a very small part and then we see another one
+18:35
+Once we familiarize ourselves with the tool, the example is the company called Filtro Mex, a company that makes filters.
+18:42
+Air for medical applications for cleanrooms, the scope is the Med 1983 filter, that is, here it doesn't matter for the
+18:50
+exercise, but it is important in general to be very clear about the scope of the exercise we are doing in order to
+18:57
+Avoid what they call in programming management this is grip, which means
+19:03
+That's when your shotgun or scope starts to inflate and you end up
+19:10
+doing things that are completely irrelevant; the company's processes are mesh cutting, frame assembly, and assembly
+19:16
+Finally, the main client, Unión Médica, is demanding ten thousand pieces.
+19:22
+Each month has a twenty-day program, works five days a week, an eight-hour shift, and then that's it.
+19:29
+I'll mention it now; shipments are done weekly.
+19:35
+Based on a shipping schedule that we work on ourselves at the plant, and it's a process, the shipping is in
+19:41
+A task that takes one hour takes six people one hour to complete.
+19:46
+So we begin the current state, the current state as I was saying earlier is how
+19:52
+You can see the real process today. We're going to start the project. How does it look right now? Right now I'm not going to do homework.
+20:01
+Hey, I don't know, in the warehouse we should have for the line or...
+20:08
+Attached to the cell we should have three hundred pieces but we always have five hundred there they pile them up. Oh well I'll go
+20:15
+To put three hundred? No sir, you put what's normal for the process. How is it?
+20:21
+Today Real and the other is important for the methodology is to start walking the
+20:28
+physically process two or three of the team or the whole team but you start from
+20:33
+shipments from where it leaves the plant backwards and you go following the steps
+20:39
+in reverse because at the end of the day what you want to do and we're going to see how
+20:45
+It's about giving the customer what the customer needs, then from there back there
+20:51
+This is where waste, overproduction, and excess inventory become most obvious if the customer wants
+20:57
+500 pieces daily and you have them on the floor at any given time.
+21:03
+You'll have a thousand pieces scattered around, two thousand pieces at each station. Well, you have extra inventory if you start forwards, backwards, and
+21:10
+You start from the point where you receive the receipt, so you're going to adapt or you're going to start justifying your process to yourself.
+21:16
+ordering or your warehouse staff or what the supplier wants to do with that
+21:21
+He can do whatever he wants with you, and all performance is measured by your inventory.
+21:27
+cycle the three components of the change of model how much people
+21:33
+Inventory is available; check the parts, verify everything I tell you, don't assume.
+21:39
+Ask people about everything and count it yourself. Inventories are converted to days; how they are converted to days depends on whether the
+21:45
+How many pieces should I have in a day? Five hundred. How many do I have? A thousand. I have two days' worth of inventory.
+21:52
+How much can I do with dollars? How many sales do I have per month? How many? How much?
+21:58
+The inventory I have here on the floor is worth two thousand dollars. What does that mean? I have two days' worth of inventory, that's not it.
+22:04
+It has more science involved again in the course; we see more detail and discuss it in more detail, but basically that's it.
+22:10
+Then everything is converted to pieces or ten, whichever is more convenient. Days are
+22:16
+Normally the goal is why? Because I can tell you I have a million dollars' worth of inventory and you don't know if
+22:22
+Is that a lot or a little? A million pieces. Hey, I sell two million. Oh, okay, you have
+22:29
+15 days but hey, I'm selling half a million, buddy, you have two months, so again it's the issue that no
+22:38
+It's very relevant right now, but it would be important when it comes to truly making something valuable
+22:45
+And well, we're starting to identify which steps add value and which don't, what is the relationship between the game of
+22:51
+Information and the flow of materials: sometimes we will realize, many times we will realize that we are doing things to the materials, that is to say
+22:57
+The information that was not the case is extra reports extra this
+23:03
+extra inspections extra programs
+23:08
+And well, how does the Mex filter look? This would be a lay, this estimated one.
+23:14
+In terms of distribution, we have three areas, as we mentioned earlier: mesh cutting, frame assembly, and final assembly.
+23:21
+Well, we went to the floor and took all our cycle times for each of the model changes that are in
+23:28
+minutes mentioned the three components of the e for those who are not familiar with it, the oe is the indicator
+23:34
+overall equipent the fischency is the production indicator has three
+23:40
+quality components, which is Gil, which is how many good pieces you made out of all the ones you made, efficiency, which is
+23:47
+How many did you get per hour compared to what you saw from having good and bad availability, which is how many hours of
+23:55
+The ones you had scheduled to run, not the ones you have available, not the ones you actually have scheduled to run.
+24:01
+You could run, what were you missing? People? Material? The power went out. It was like it was coming off the threads you had.
+24:07
+defects are another ticket. How many operators do you have? And finally, the
+24:12
+inventory at each step and below is the warehouse inventory that we have steel equivalent to 14,000 pieces and warehouse of
+24:20
+finished product with inventory ready for customer pickup
+24:28
+Well, this is the first step to do
+24:33
+How is this done, given the diagram as it is right now?
+24:38
+There are many ways, usually one starts with Postix, then stick Postix and
+24:47
+To start drawing on the wall, papers are obviously stuck on it, or on the blackboard, and the map is assembled.
+24:56
+However, we have new tools that allow us to do this.
+25:03
+A more efficient way is to have a good screen so people can see what you're doing, rather than having it on a computer again.
+25:09
+With an engineer sitting there doing everything, we have something like this.
+25:15
+So what is this particular tool, Minitab?
+25:22
+This Word Place workspace, sorry and
+25:28
+It's specialized for creating flowcharts and more; it has the value stream up function which helps us to
+25:35
+Performing the calculations directly for almost everyone saves us a lot of work.
+25:42
+So, to call it "on foot," we begin, as I mentioned earlier.
+25:48
+We started with how many hours per shift we have. What was the demand?
+25:53
+He said it was ten thousand per month, and as we can see, it even calculates
+26:00
+Tac Time Here is in minutes, but we can usually calculate it in minutes or seconds, as in this type of
+26:07
+These cycle times will be in seconds, so let's go to seconds and there it is, we save ourselves a
+26:15
+To do all this calculation by hand, we put here: How many hours we're going to work, How many days a week, what
+26:21
+We were just talking, almost everything is filled in now, and then the...
+26:28
+different boxes, freight and everything else, this is how you see it, that's how it is for me
+26:34
+This military delivery words. Then you just start filling in and copying boxes. How do you copy boxes?
+26:43
+For example, you have [Music]
+27:00
+each of these boxes that has
+27:08
+Or each of these boxes has a name; in this case, it's the final assembly, and here we capture the cycle time in
+27:15
+seconds if we have we can even combine operations in this case to
+27:20
+I'm not simplifying, but we have the change times and what else we capture.
+27:27
+Right now in the table we were looking at: How many operators? What is our level of quality, deficiency, and availability?
+27:34
+The system only captures what we see in the course, and we'll learn a little more about how they are calculated.
+27:40
+The details and other aspects of how formulas are captured, let me just look at
+27:45
+Oh, excuse me, excuse me. Thank you. Please forgive me.
+27:52
+Don't worry, thank you. Let's see, now we'll see.
+27:59
+Okay, yes, I apologize. As I was saying, this is how he introduced me to him.
+28:08
+I tell the military I want to do a multi-stream of four workstations with four processing steps like this
+28:14
+I presented it to him here. What I did was, I went here and put the ten thousand pieces.
+28:19
+per month that the client wants. Here it was pre-loaded, it's the standard, but I
+28:25
+Can I modify how many hours I work according to my shifts, how much break I have, or if I'm going to deduct the
+28:32
+For lunchtime and other things, you can go into quite a fine detail and calculate only the
+28:38
+Tag Time, as I mentioned, since our cycle times will be in seconds, the easiest way is also to calculate it in
+28:44
+The system calculates the seconds automatically, then I mentioned we'll go to the steps
+28:53
+We started filling out the forms in several steps. We have our client, Unión Médica, here's how they send us the...
+29:01
+requirements per week this the arrow that looks like this Lightning
+29:08
+It means information flow, the arrows in electronics. Sorry, the
+29:13
+Straight or solid arrows mean standard information flow.
+29:20
+In this case, we will assume that the programmer goes down to the floor and hands over his weekly production schedule to each
+29:25
+One of the three areas and its shipping program to the shipping people and as I mentioned it is door to door
+29:32
+We have included our main supplier who makes Termex, and we have our main client, Y.
+29:38
+How are we going to ship them? It's weekly, they, the supplier, us.
+29:43
+We ship it weekly; that's also for the purposes of this exercise, to simplify things.
+29:48
+Normally, the steel supplier might ship you once a month, or they might want to
+29:54
+embarking once a month, you have to negotiate with him and so on, that's another issue, but normally, above all
+30:01
+For example, in the automotive sector, which isn't the case here, but in the automotive sector deliveries are weekly.
+30:07
+So each of the steps in the process, that is, we start putting our
+30:13
+As you can see, there is the finished goods inventory and the finished goods inventory.
+30:20
+He told us during the preparation that we have eight thousand seven hundred pieces.
+30:26
+fifty again can be broken down, can be crumbled in many different ways
+30:32
+You can have your waffle iron attached and everything else here. I'm trying to make it as simple as possible again.
+30:39
+There are time restrictions, but as you can see, we can include supermarkets and other things in a station here.
+30:44
+hybrid inventory and what the steps of the process are
+30:51
+In this case, for example, you have to capture the system.
+30:57
+We use oe a lot for linking, I in particular am a fan of deloe
+31:03
+In terms of operations, you can add and remove parameters as you wish; in this case, I
+31:09
+I added quality, efficiency, availability, and aloe, and I gave it a formula—the formula, if you'll pardon the redundancy.
+31:17
+The military calculates only against the formula; these are the data we extracted from the table; these are data that in a
+31:23
+In a normal exercise we would have gone to the floor to measure, or in the case of certification what we are going to end up doing is seeing
+31:29
+a video as if we were there and that's where we're going to get the information we need to get, so each one
+31:36
+As you can see, each one brings the most information.
+31:44
+Each step of the process brings all the complete information. The cycle time, the mold change, all of this is also included.
+31:51
+Can you generate the term in Spanish and put it
+31:57
+The definition and you load it as you want here again to use it like that
+32:02
+As the military version comes, I left the terms in English except for the three components.
+32:08
+We have the information we were gathering for each step.
+32:14
+We went to take the monkeys out of the floor, every step of the way. Those are the operators, this one there
+32:21
+Some people put it inside the box, some people put it outside, some people make really nice boards, this one has the
+32:27
+The advantage of everything you're loading here is that here's what is value added and what is not.
+32:34
+If I don't set percentages or fractions of the total time, how does the system work?
+32:40
+Added value and non-added value, what it does is send it assuming that if
+32:46
+If it's a process step, it adds value, and if it's a non-value-added inventory step, then the system will then give us
+32:55
+As I mentioned earlier, we would normally have to do this calculation by hand.
+33:02
+It's not funny again, but hey, this saves you the trouble and what we have...
+33:10
+What we have here, sometimes they put it up, sometimes they put it down, normally it goes down, sorry
+33:16
+The time at the bottom is value-added time; the time at the top is non-value-added time and sums
+33:24
+As you can see, the inventory days. So what happens in the end? Do you calculate
+33:30
+The item in your process. What does it mean that I receive a purchase order from
+33:35
+My client says that I can deliver the material; it spends 60 days in the plant.
+33:42
+What does the first piece mean? Obviously I have pieces in the system and
+33:47
+I'm going to grab the pieces and ship what I made yesterday or the day before yesterday or two days ago, but the first piece, yes.
+33:54
+I would start from the very beginning with Termec Steel. It would take me a while.
+34:00
+It took almost two months to deliver the first piece to the customer once they placed the purchase order.
+34:06
+So two months, which means all that material, I have two months of
+34:13
+material in my plant. Yes, let's assume those two months if I sell a million.
+34:20
+dollars a month means I have two million dollars in inventory sitting on the floor of my plant I had
+34:28
+rather than asking the bank or financing myself with suppliers or making a capital contribution for those two
+34:35
+millions to go and park them on the floor and apart from that the client asks me for a
+34:41
+A new exchange or a new product that I deliver will take two months; my client is coming. Sorry, my
+34:47
+competitor and he's going to climb the floor with me, but well, right now what I know
+34:53
+So it was about loading it as is.
+34:58
+It's redundant as it is right now.
+35:09
+It's the same one we were just looking at, this image. What's happening or what's next? Are the...
+35:16
+Kaizenberg is simply a fancy way of saying "generate ideas."
+35:22
+ideas are at the time I'm already drawing it, I have to already be this my
+35:27
+squirrel working looking for what the opportunities will be, in fact I've never had to do one
+35:35
+Several streams where, at the time you're doing it, we don't all start to realize that now it's worth it.
+35:41
+Words like silly things we do, or even worse, and we don't even realize it.
+35:47
+We've always done it this way, it's covered up, we don't see it, we're doing fine, the floor is fine, seeing the problem and all that, no
+35:53
+We see the whole picture. So what do we do? Do we start putting these stars or explosions in?
+36:02
+The areas on the map where we believe there is an improvement. What does "where" mean? Which?
+36:10
+First, I need to know the control speed. I think I already have that, fine, no problem later.
+36:16
+When I encounter bottlenecks where the material is getting stuck, this example is very simple but...
+36:22
+Sometimes you can have two chains feeding one or two sub-chains
+36:27
+feeding one or one that splits into two or a part number that you're going to use
+36:33
+on several lines at once, and you have to balance the production requirements; all those complications, you have to consider all of that if it's
+36:40
+Your supply chain again, your value chain. Sorry, you have to keep it as simple as possible in order to be able to
+36:47
+tackle the problems more directly and don't spend days and hours trying to figure out how to do it.
+36:53
+You're going to represent the spaghetti you have on the floor. Where is the bottleneck? Where can I
+37:00
+Improve. How many people do I really need? Now that you were on the floor watching... Hey, well, there's one
+37:06
+The lady who's just leaning over there, this guy on his cell phone, and the other three
+37:11
+They're really in. I need four. It's unbalanced. What do I have to see? I'm going to put supermarkets instead.
+37:18
+From warehouses to supermarkets, you can see even more detail again.
+37:23
+We learn how to calculate the certification, but basically it's what we all see on the front of the...
+37:29
+McDonald's cashier served us very well, we placed our order and ordered. We went with the family and ordered no.
+37:36
+I know three hamburgers, three orders of fries, and three sodas. He turns around and
+37:41
+There are vaccines that need to be called something else, but we'll call the supermarket where they're already prepared.
+37:47
+Ready-to-eat hamburgers in different varieties
+37:52
+different menus with different ingredients, the kid turns it over, grabs it, and takes it from the
+37:59
+supermarket and what happens? The ones above slide and create a gap above. Then the person who is in
+38:05
+The kitchen already knows it has to put another hamburger on and fill that column
+38:11
+He's not going to put double hamburgers in the row, he's not going to put these...
+38:18
+New log art, that's not the row of these and it's marked there
+38:23
+Clearly, how many does it have to do with it, and there's one more, they're going to be filling it up, the gringos call it replenishment, that's how it works.
+38:30
+So what happens in a supermarket? You have strictly what you need.
+38:35
+You need to define the quantity and then just use that quantity. What happens if I
+38:41
+I make an extra patty, a hamburger, I can't put it on. So what happens, do I stop the...
+38:47
+I'm not going to cook anymore because I already have, I don't know, 6, 7, 10.
+38:52
+They should be in that column, and I can vary it according to the client's needs at the time of the
+38:58
+I lower my food intake at midnight. There are many things one can do, the point is not to overproduce.
+39:05
+According to Toyota's Canon, the biggest flaw is that Toyota is an automaker and so on.
+39:12
+There are differences, but oh well. That's the case, don't overproduce, what else?
+39:17
+As I mentioned earlier, the more experience you develop, the more skilled you are, just like if you're a mechanic.
+39:23
+If you're a sculptor, just like if you're a painter, you develop tools and
+39:29
+You even make your own tools, so based on your experience you'll start to see which ones.
+39:35
+These are the ones you should apply. Here we discuss the most basic ones.
+39:41
+The courses will teach you the most basic things, but it's very important that you never stop.
+39:47
+I even had a teacher who said that I could learn neurolinguistic programming and painless childbirth.
+39:54
+They were tools of the incis in those associated in a certain way and well to
+39:59
+Finally, we will prioritize which areas need the most improvement.
+40:04
+Where will we have more punch? Where will those changes and improvements have the greatest impact? Why? Because
+40:12
+We want to have a greater impact, but we must also never lose sight of the fact that someone else is paying for all of this.
+40:19
+We're using resources borrowed from someone else, so the more impact your improvements have, the more they'll benefit you.
+40:27
+Releasing resources for your initiatives; resources aren't just money, they're time, they're people, they're the same, I mean, personnel.
+40:35
+I will help you again according to the indicators, starting with the
+40:40
+financial, but also others
+40:48
+Well, the next step, then, we Kaisenbergs said
+40:54
+We have our normal map.
+41:01
+Does anyone have any ideas for things we could use?
+41:08
+Okay, what things can we improve? Or flaws do you see, couples? If you'd like to raise your hand...
+41:15
+We're a bit pressed for time, so I'm going to push it a little, but please, do you have any ideas?
+41:22
+Now is the time to raise your hand
+41:30
+Alain: Yes, well, I observe that we'll see if it is
+41:37
+That's correct, and I have an inventory increase of 1962 pieces in the assembly process.
+41:44
+Those that enter that process exit and for the next final assembly process it rises to 4,750
+41:53
+and the oe falls, falls drastically
+42:01
+There, this could be many things, right? But what it's telling you is already...
+42:07
+Having seen those circumstances before, it's the Marco ensemble's passage. Or rather, the
+42:13
+The final assembly is asking Marco to do everything he needs to do; most likely, Marco is staying extra time so he can
+42:20
+Why do those four thousand seven hundred and fifty? Because they don't know how they're going to run. So they overdo it.
+42:27
+They would invent something to cover that up. So you have several opportunities; here's one opportunity with the efficiency that...
+42:34
+You bring in 37%, your availability is very sad too at 48
+42:39
+Aside from inventory levels, what are you doing to get things done? If you had
+42:45
+Here at the supermarket, you can cut it beforehand and have only the amount you need for the next one.
+42:51
+But obviously in those cases what you're going to have to do is first improve your frame assembly process
+42:57
+Before you cut the final inventory, because otherwise you'll stop and let the customer down.
+43:04
+Okay José Miguel
+43:13
+Yes, good afternoon. Yes, this is more to clarify. I want to understand that
+43:19
+This is the inventory that is generated, right? Between processes, for example, 1962.
+43:27
+But if I had, for example, a process where it is continuous and in
+43:34
+the one where there are almost no inventories prior to a process This
+43:41
+How could I apply it there, because I saw in some examples that they also used it
+43:47
+as instead of occupying a quantity of units, they also occupied the
+43:54
+time indicator, so that was my question. Look at the inventory, everything at the time of
+44:02
+Talking about inventories, discussing inventories, or looking at the profitability of your inventories, you turn it all into...
+44:09
+In general, days are sometimes also called inventory turns, which doesn't necessarily mean how many turns you give it.
+44:15
+inventory at year's end: at year's close you have this one hundred pesos of inventory
+44:21
+Sorry for the sales and you have 10 in inventory, ten fits, that's ten turns
+44:26
+But hey, if it's manufacturing, you'll always have some inventory at the beginning.
+44:31
+Or in the end, there are four steps here, but you could have one or two.
+44:39
+It doesn't make much sense if you only have one step or process to try to
+44:45
+To break it down or analyze it this way because there you can skip the mapping step. Maybe see it as the map
+44:54
+Or focus if you think there's a problem on the document generation side, or on the information side
+45:00
+Sorry, how do you transfer the request?
+45:05
+customer How do you transfer it to your suppliers and below you'll finish in one step you'll have a
+45:11
+The ending inventory is what you're going to ship to your customer, and the beginning inventory is what the supplier delivered to you to process.
+45:17
+But it doesn't have the other intermediate steps; the premises still apply. Maybe in
+45:23
+In that case, it's better for you to go more directly to evaluating the individual process.
+45:28
+proper
+45:36
+Okay, thank you very much. I don't know if I answered your question. Sorry. Yes, of course.
+45:42
+Yes, yes, that cleared up my doubt, thank you. So here it is.
+45:49
+When we did the exercise, it was in the certification; several things were identified.
+45:56
+Just to quickly review them, sorry we're pressed for time but
+46:02
+For example, shipments. What happens if I do daily shipments instead of weekly ones? What does "instead of" mean?
+46:09
+If I consume five tons of steel per week
+46:16
+I'm going to have one ton of steel instead of five in the warehouse. What that means is less space.
+46:24
+It costs less and it's money I have in my bank account to use on things I want.
+46:30
+I need it for the business, or to invest, or even to return it to the owners instead of having it parked there. How?
+46:37
+I do it and let my supplier handle the steel; obviously, this implies
+46:42
+Negotiation with supplier. Maybe there will be a price change and they'll raise it.
+46:47
+the normal
+46:56
+Did you want to say something, Julio? Sorry.
+47:02
+Well, it's okay, we were just mentioning bells and supermarkets between each step
+47:08
+Why? Because if I need 500 pieces, why do I have 1900, 4700, and 8700 there?
+47:15
+Most likely, people don't accumulate inventory for free; often it's with
+47:21
+Most of the time it's for security; they call it Just Time inventory and Just Case inventory, meaning in
+47:28
+This case, for example, mentioned that Marco's assembly is very unreliable; it runs half the time, which is the efficiency.
+47:35
+37% means I'm working all three shifts to get what I need.
+47:40
+I should do it in one shift, so I'm most likely wasting overtime or using extra people or staff. I mean...
+47:47
+There are a number of other things we would have to consider to justify the need to make an investment. But anyway, in the framework assembly we have
+47:55
+There's also a problem with changing the tool; the Chenchover takes 105 minutes when the rest of
+48:02
+operations take five to ten minutes. What does that mean? We have a problem there. We're trying to do an SMED exercise.
+48:09
+An exercise for those unfamiliar with it. It's a key linking tool; what it does is ensure you don't lose the
+48:16
+Time is involved in model changes; most lines have them, or most factories have them.
+48:22
+In this model, the machines are not dedicated to a single product if the machine is what we call married.
+48:29
+What does it mean to run a single mold, a single print, or whatever, for its entire life? Well then, changing the model? No, no.
+48:36
+It's going to affect it, or maybe it's just a simple start-up and shutdown process. But oh well.
+48:42
+I have to delve into that; the efficiency is appalling at 37%, as I mentioned, which means we are...
+48:47
+Running three shifts to get it out of one shift, availability is at half
+48:52
+Because it could very likely be a factor in the change, but also what else is there?
+48:58
+What machine is causing this with just half availability?
+49:04
+We're going to take two turns to do what we need to do in one turn.
+49:09
+With efficiency rating 3, that station is most likely not completing its tasks.
+49:14
+Reaching that inventory level of 4750 involves working weekends all day, paying overtime, and putting in
+49:22
+People who aren't qualified will bring you an extra series from an extra package
+49:27
+The final assembly problems were very, very poor; the efficiency was at 46
+49:32
+Which means the same thing, meaning we'll have to run two turns to get it out of one turn if the
+49:39
+The line is balanced, so canvases are not suitable for us.
+49:44
+In principle, that would mean re-evaluating daily shipments; we still need the client to accept it, and we still need to see the costs.
+49:50
+My client is in my Industrial Park, or for example, in some cases my people are nearby, so I can
+49:57
+Having daily shipments, even shipments by shift. But if my client is... I'm in Monterrey and my client...
+50:03
+Is he in Chattanooga, Tennessee, or is he in China, or is he in Europe? Well then, no.
+50:10
+Will it be possible to board daily, or will daily boarding not be convenient for those familiar with
+50:16
+Automotive, for example, Metalza Metal is one of the main chassis manufacturers, but
+50:22
+The largest in the world is a company originally from Monterrey; the main plant is in Apodaca.
+50:27
+They have plants all over the world; those plants are shipped several times a day.
+50:32
+Trailers are leaving all the time and they're in a line to supply all their customers.
+50:38
+customers without maintaining inventories there
+50:45
+So, what's the next step for Elite? What happened with...
+50:53
+With these initiatives we were able to lower the item, as we did
+51:03
+We now move on to the future state; we have identified all our improvement waves, all our occurrences, and
+51:09
+We've already prioritized the rest; in this case, we're going to implement almost all of them in many
+51:16
+In most cases, if you don't have a brainstorming session, there will be many ideas that are repeated, and so on. That's where the...
+51:22
+You connect the sticky notes with the ones that are the same or the same idea repeated several times, and it goes
+51:29
+To be good, the idea is that you have three to five.
+51:36
+actions per team member if you have more you're playing theologian you're not going to
+51:43
+They're going to do it. Remember that all this is separate from the normal work of your engineers, your technicians, and so on.
+51:49
+The only one dedicated to that is continuous improvement, and you don't want to be in continuous improvement if you're in continuous improvement.
+51:55
+You'll end up doing everyone else's work because you won't be able to keep up. And instead of implementing things
+52:00
+New and better ones, you'll be doing the engineers' work then, and you lose the equipment. So the state
+52:08
+What future are we going to create? How will it look when we implement all of our plans?
+52:14
+Our improvement initiatives, such as where I put continuous flow, where I put the, how I'm programming the
+52:21
+Why do I have to schedule this ideal production in a plant managed with
+52:28
+In Kanban, for example, planning is minimal; there are even people who work
+52:34
+I benefit a lot from the Toyota system that tells you that having centralized planning means that
+52:40
+You're not doing your flow well; your flow has areas for improvement.
+52:45
+This time it's about being practical, but the point is to review each step, that's why
+52:51
+I was saying it's important to follow all the steps so that the chains are complete.
+52:57
+Supply chains, sorry, the value chains in information and materials
+53:04
+And normally this is done, and the two states are put on the wall and we give it
+53:09
+Three laps and we're going to a break. We'll come back and while we have our coffee, soda, and everything else, we're watching...
+53:17
+The two of us are already seeing how we can consolidate what more we can do, we continue working and we continue to see how things can improve.
+53:24
+We seek to level the production mix, we seek to level the demand, to merge processes, what we were just mentioning.
+53:31
+The best thing is I don't need three steps. I need two. Maybe if they are very close or very similar, for example in this one we have
+53:40
+cycle times of around 40 seconds, what happens in the steps that are
+53:46
+Sequential. Obviously, if in Marco's assembly I can lower the cycle time to 45 seconds and slightly increase the
+53:55
+mesh cutting for the same forty-five seconds and balancing the rest of
+54:00
+the indicators or the rest of the parameters that mean I can cut the mesh and assemble the frame in the
+54:06
+Same cell saves space, saves people, and completely eliminates inventory
+54:12
+Between the steps, between both steps, I put them in a single cell, which right now I have all three separated, so for
+54:19
+That's being evaluated; there are many things that can be done; there are many of these ideas.
+54:24
+one thing, just a comment, this brainstorming, this brainstorming
+54:31
+Ideas are good when you have a group of skilled, trained, and experienced people. If you're going to bring the
+54:38
+The lady from the taco stand outside, asking for her ideas, is a waste of time, she won't contribute anything, and you're...
+54:45
+By doing this, you are wasting resources and preventing people who could contribute from contributing. And finally, the process marks
+54:53
+Steps What is the process? Mark steps is the most expensive process, the bottleneck
+55:00
+One of the constraint rules is that your bottleneck must be the
+55:05
+an operation that costs you more because you have an operation, for example, in a
+55:10
+At our plant, we made hoses for air conditioning, hoses for fuel systems, and we have a station for
+55:16
+three-quarters of the way through the process cost three-quarters of a million
+55:21
+dollars So what happens? That's what determined our rhythm and that's what we
+55:27
+That determined the capacity; that was our bottle code. All the others were relatively cheap for us to make.
+55:34
+They ran at her speed, so that's my process, it sets the pace, the one that defines what speed I can run at.
+55:41
+line based on the client's requirement that defined El Tac for me
+55:47
+And well, that's how we thought at that moment that the process would look in the future, as you can see
+55:53
+We eliminated the planning program; we eliminated the planning of individual processes. Why? Because
+56:00
+are they being governed or are they shooting or are they this
+56:06
+regulating by the process that follows the process that follows takes what is done
+56:13
+It's called reorder points; it doesn't mean that you take out a piece and you're going to put in a piece, maybe your reorder point
+56:18
+Fifty means that since you took 50, the previous process is activated and you don't have to program what you want.
+56:25
+It works if you tell each person they have to take out 500 pieces daily; everyone knows they have to take out 500 pesos daily.
+56:31
+Then you start to see how you tie them up, how they make a single unit
+56:37
+It's a continuous process, but at the same time it's also for analyzing how you separate it and how you improve each step.
+56:44
+Individual ones. Which ones can you eliminate and so on? Then we say here we put a bell at the beginning, canvases among the
+56:51
+processes and in the end we even indulged ourselves by including that symbol which is a closed box, it's safety stock
+56:59
+We put in a full week's worth of safety inventory. Why? Because
+57:04
+It turns out the client isn't in town. So it works out for us.
+57:09
+In case something fails, the trailer is lost, the trailer crashes, what is done, a tire goes flat, have
+57:15
+Inventory is the first step to avoid letting the customer down; then you start working with the customer.
+57:22
+500 feet is better. Sorry, you keep 1,000 of those 2,500 pieces and send them.
+57:27
+You put a thousand of them in his plant, you generate a canvas, and instead of him sending weekly requests, you
+57:33
+You're filling the kanban on the factory floor with people, that's very typical of hardware suppliers.
+57:39
+They have an inventory of screws, clips, and that kind of thing, and they have a kanban system inside the customer's plant.
+57:45
+And there's a person who monitors when the reorder point drops, goes and gets another box and puts it in.
+57:51
+So everyone wins because the customer doesn't have that inventory and
+57:57
+The supplier of iron tools doesn't have it either, and adapts its business model accordingly.
+58:04
+Sorry, so all these changes we made eliminated this inventory.
+58:10
+We primarily eliminated the programming of each of
+58:15
+We leave each step of the individual process exclusively to the shipments because those flow differently based on what is requested
+58:21
+For the customer, we slightly improved the quality and availability of those that were
+58:27
+In the case of the frame, for example, we didn't raise it much; we raised it by 75. 75 is a number.
+58:33
+A very conservative plant that functions normally is a number, a plant that more or less
+58:40
+Armando's is less, it doesn't go below 75. If it's below that, you have a problem, you're losing money. You start with
+58:47
+Quality problems and you start with missed deliveries, then 75 is now the minimum acceptable to say OK
+58:55
+You can continue to be my supplier as a first pass
+59:00
+Yes, what's up? The Ita in the final went down, we raised it, like I was saying earlier.
+59:07
+75 Then the components, the same OE goes up, we still bring the frame quite a bit
+59:15
+53% sad, but that's much better than 18%.
+59:21
+If the line were balanced, we'd be running two turns instead of one instead of three. Sorry, but the
+59:27
+mainly of the 60 days that we bring it, we bring it now at thirteen o'clock in the day, that is, three hours
+59:35
+This means that the first piece, from the moment the customer places my purchase order, is ready as I am already in production.
+59:40
+I can deliver the series in three hours, whereas before it took me two months if they were two independent companies.
+59:48
+You are the customer you are going to ask for it from. Now, the fact that you have less inventory means we lowered it from 60 to 14.
+59:55
+including 10 days of security and the fact that you have a quarter of the
+1:00:01
+Inventory. What does it mean that there is an engineering change? If I am the client and I make an engineering change, I will charge you. They will charge the
+1:00:07
+They're going to charge me 14 instead of 60 for inventory. Sorry if there's a quality defect. I have two months' worth of inventory.
+1:00:15
+material I have to correct, work, navigate, throw away whatever, instead of two weeks
+1:00:22
+Then it's very easy, or relatively simple, to see the changes.
+1:00:30
+And as you can see, we didn't do much. All this sounds very nice, that's why...
+1:00:36
+The future state is not the state of tomorrow. What does it mean? We're going to go to the apartment, and you can even sometimes...
+1:00:42
+Do it in parallel if you don't trust it; you start doing it in parallel, but your priority right now is to get those up and running.
+1:00:48
+Today's numbers of quality and availability deficiency raise them to a reasonable number and then you move to remove them
+1:00:56
+inventories you take off the safety net you don't jump off the trapeze if
+1:01:01
+You don't have the safety net below, and our time becomes seconds and minutes instead of days and hours.
+1:01:10
+It's an apology again because it's very rushed, but it's a very important topic.
+1:01:15
+As I said, the exercise is quite extensive and usually takes us no less than a full session, and sometimes even more.
+1:01:22
+During the certification process, the exercise is only done twice.
+1:01:28
+It ties together a series of tools and things that make us see much more clearly what we may have only seen before.
+1:01:34
+Very briefly, what is the objective? We mentioned the possible areas of opportunity of the
+1:01:39
+This process fosters teamwork; we understand each other better, we know which one
+1:01:46
+It's about what's hurting the other person and how what we do affects them.
+1:01:52
+We manage because value chains, which means again, team, team, team
+1:01:57
+And we found improvement projects that directly impact our indicators already
+1:02:03
+Our performance. So if we do this every 10 days, every two weeks, every three weeks, one
+1:02:10
+once a month, then immediately at the end of the month, results are already being seen that management will...
+1:02:16
+They're going to keep liking us, they're just going to keep lending us these resources, they're going to keep lending the machine hours to people
+1:02:22
+lending the cells and obviously that will give us, that is, a virtuous circle is created where our initiatives go
+1:02:30
+Having more success, I mention again without a complete list of projects or actions
+1:02:36
+What good was it? Well, let's all congratulate ourselves because we are very, very... This
+1:02:42
+Very good and very cool, we did a very cool exercise: if there are no actions and those actions are not being closed
+1:02:47
+Those immune reactions, the exercise is incomplete and he won't learn, in quotes, he won't grasp it
+1:02:55
+And well, I don't know if there are any questions or doubts, but this is it again.
+1:03:02
+As I mentioned, I'll just quickly review the topic, very superficially.
+1:03:08
+But I hope you've been left wanting to learn more about value investing
+1:03:15
+Stream Tell me José Miguel Yes, thank you very much Yes, that's true
+1:03:21
+What you told us was very, very thorough. I just have one question, Engineer, about causality. Will there be any kind of
+1:03:28
+software or some type of application to generate those types of BCM tools
+1:03:35
+This one I just showed you is one you can do, and in fact, I do it a lot.
+1:03:42
+I handled it for a long time and preferred to handle it that way with post-it notes and a marker.
+1:03:48
+and a large whiteboard, but this particular one is about the tools I have
+1:03:53
+I've tried them many times and they're kind of clumsy, or like they're designed by people who have nothing to do with manufacturing.
+1:03:59
+Military Worldspace isn't cheap, but it does save you money.
+1:04:04
+A long, long time. I don't know, easy. I think 30-40 percent of the time.
+1:04:11
+that you would invest if you did it manually
+1:04:20
+Okay. And as I was mentioning the learning book, the hard books, if you look for them exactly like that.
+1:04:28
+They're not the best, especially if they're not cheap, but they are if you look for them where
+1:04:36
+You normally look for them, the PDF is free online and here they are
+1:04:43
+I added the link to this video; the author is this gentleman.
+1:04:51
+He basically explains the whole book to you in a video that's about an hour long.
+1:04:56
+I think it lasts ten minutes, it's worth it. Don't try to read it in one sitting because it's long, but it's worth checking out on LinkedIn.
+1:05:05
+This is one of the fundamental ones; I like this one better than the original. It's called
+1:05:10
+The machine that changed the world... this one seems a little more... this one already
+1:05:15
+It's more polished. The ideology and the system, the goal. It's about theory.
+1:05:21
+This novel has restrictions; those who haven't read it should also read it.
+1:05:27
+A book if they are about continuous improvement and you can buy this book there in English
+1:05:32
+There are other languages ​​available in Spanish, but the online PDF version is also available in Spanish. The Pocket Book is basically...
+1:05:40
+tools and how to apply them. How to use formats and so on. That helps them.
+1:05:46
+Quite a bit when it comes to doing their Kaizensenbergs when converting them into actions, here are the tools that
+1:05:51
+They're going to need quite a few other books
+1:05:56
+Or are you just mentioning them? I'm showing them, they're not these four. Oh, okay. Like.
+1:06:05
+I mentioned others, thank you. Yes, this is the one on the far right, the Six Sigma Pocket Book.
+1:06:12
+You'll find that one too; in fact, you can find them all in free PDF format online. This one in particular will help you.
+1:06:19
+Quite a bit in El Paso to take the actions and which tool to use.
+1:06:26
+It explains very briefly, very clearly, very to the point, any tool this goes for.
+1:06:33
+Most of the tools that are normally used in Lima, let's say 90% of the tools. So if you are
+1:06:39
+whether you're just starting out or even if you already have some experience but want to see if there's a better tool for
+1:06:46
+Sometimes it's the equivalent of saying, "Hey, I have a Phillips screwdriver, but this is the fine-tipped Phillips. This one is worth the..."
+1:06:54
+It's also worth adding that book to the Arsenal toolbox, and there's a Sun online library they have.
+1:07:03
+There are quite a few books in PDF format too; I don't remember if this one is included there, to be honest, I didn't have a chance to check right now.
+1:07:09
+But learning to see that video and again I read it then yes yes I know it's in
+1:07:15
+free PDF online
+1:07:21
+Well, I hope you found this video useful. It's uploaded to the following pages:
+1:07:29
+On the Solma pages, I'm also going to include it in my LinkedIn profile; there's a Solma Master page.
+1:07:37
+Where all the videos are located; once you have a course, you have access to all the resources. It's quite...
+1:07:42
+Dad, you learn a lot even after you've already done this several times around the block.
+1:07:51
+There are many videos of engineer César Carrión on TikTok, quite a few.
+1:07:57
+Good, it gives you the pi like pills, the loose topics and well
+1:08:04
+If this particular one isn't there, it should be uploaded to Solma's social media; if not, I'll...
+1:08:10
+I'm talking to César so that the soluble one is ready. Come on, there it is, says Braulio, he's going to share it with us.
+1:08:16
+Alain, do you have any questions? Yes, a very quick question about the mini Tab.
+1:08:25
+You can use it for free to generate the BCM, or if you have to pay, you will need to.
+1:08:31
+license because if I remember correctly, he used it a few years ago for the...
+1:08:38
+This measuring and analyzing the Black Dell part is nothing more than this query
+1:08:46
+You have two different packages: the normal mini Tab and the statistical one you use.
+1:08:51
+For example, Six Sigma is different; this is called a military workspace.
+1:08:57
+Guardia Excel Son are packages from the same company but they are separate, they give you
+1:09:03
+a license for, I don't remember, maybe 30 or 60 days free, and then they charge you.
+1:09:09
+How can I put this? We get in trouble.
+1:09:16
+We cannot provide ways to obtain the package.
+1:09:22
+Obviously, but I know there are ways to get the package.
+1:09:30
+Ah, okay. I already read what Braulio wrote, and well, then this is for...
+1:09:36
+I will definitely follow up on this course because I think I'm going to include...
+1:09:41
+I'm not sure if this is very complete for two people on my team, even though it was done in a short time.
+1:09:48
+The explanation and everything was quite good. Thank you very much. This, as I say,
+1:09:56
+To be honest, it was very, very superficial during the course; we tried to delve a little deeper, even sometimes...
+1:10:04
+Well, time is getting the better of us, especially when there's a greater chance of
+1:10:10
+Participate, and the great thing about when we all participate is that we all learn.
+1:10:15
+It sticks to all of us.

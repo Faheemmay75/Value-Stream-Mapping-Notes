@@ -1,0 +1,258 @@
+﻿Value Stream Map - What is it? How do we use it?
+https://www.youtube.com/watch?v=MVbZkRjNO4Q
+
+
+
+
+0:00
+a value stream map is a great business
+0:04
+tool it's a great way to isolate
+0:06
+communicate and quantify what you're
+0:09
+doing that adds value versus what you're
+0:11
+doing that is waste value stream mapping
+0:14
+came out of lean manufacturing but it's
+0:16
+incredibly useful it's commonly used in
+0:18
+a lot of industries it's especially
+0:20
+useful in healthcare and surprisingly
+0:22
+financial services so let's walk through
+0:24
+a simple example the value stream map
+0:27
+from a manufacturing facility let's say
+0:30
+you work for a motorcycle company but
+0:32
+the company's not making enough money
+0:34
+something is screwing up your profits
+0:35
+let's figure out what's going on in your
+0:38
+assembly plant as it turns out you've
+0:41
+only got two percent value at a time the
+0:44
+rest is all waste well how does that
+0:46
+happen where could that be let's
+0:48
+identify it let's say that you make 10
+0:51
+motorcycles per day the time it takes
+0:54
+from the time the parts roll off the
+0:56
+truck until they go out the door as a
+0:58
+finished product it's a finished
+0:59
+motorcycle is 10 days and let's say it
+1:02
+cost $20,000 per bike all right
+1:04
+pretty simple cost here let's make the
+1:07
+map we start with a customer this little
+1:09
+bar looking Simpsons symbol over here
+1:11
+now in this case the customer is the
+1:14
+dealership what value do you provide to
+1:17
+the dealership moving parts around the
+1:20
+factory or around the assembly plant has
+1:23
+zero value the value you add is
+1:26
+assembling the part so that's it
+1:28
+everything else is waste so let's get
+1:31
+back to the map we have identified our
+1:33
+customer a note goes to the office and
+1:36
+then you say to your suppliers we need
+1:39
+parts in a value stream map remember
+1:41
+information right to left process left
+1:45
+to right first thing that happens stuff
+1:48
+comes in on a truck or that's a truck
+1:49
+it's pretty common symbol and then it
+1:51
+comes to your warehouse it sits in the
+1:53
+warehouse because you want to have
+1:55
+enough inventory so you don't have to
+1:57
+shut down you want to have some safety
+1:58
+stock and you have five days worth so
+2:01
+that's a million dollars now the next
+2:04
+big processing step is a pre assembly
+2:06
+where you went put the components
+2:08
+together and you're pretty good at this
+2:10
+and it takes about two hours and
+2:12
+then you have a big and you have a whole
+2:13
+lot of work in progress waiting for the
+2:15
+next step let's say you have a hundred
+2:16
+thousand dollars worth of pre assemblies
+2:18
+ready to go the next big step you must
+2:22
+all the engines and the drive trains so
+2:24
+you're pretty good here you get a bunch
+2:25
+of these done and then you have a whole
+2:28
+lot of these ready to go these partially
+2:29
+assembled bikes and let's say you have
+2:32
+$500,000 worth of this stuff ready to go
+2:34
+the next big step you add the finishing
+2:37
+touches the wiring harnesses the decals
+2:40
+the logos all the cool stuff that brakes
+2:42
+kind of important and let's say you have
+2:45
+four hundred thousand dollars worth of
+2:48
+finished bikes you got 20 bikes done
+2:50
+ready to go in this triangle here so
+2:53
+where is the value versus where is the
+2:55
+waste let's look at a timeline stuff
+2:58
+comes in off the truck by the time it
+3:00
+leaves it takes ten days where is your
+3:03
+value look at the spikes in the Sawtooth
+3:06
+two hours for the pre assembly one hour
+3:09
+for the engine and then two hours for
+3:11
+the wiring harnesses in the electrical
+3:13
+five hours of value-added time divided
+3:17
+by 240 hours that you've had this stuff
+3:20
+and what do you get two percent value at
+3:23
+a time the rest it's all waste now you
+3:27
+have a value stream map that shows you
+3:30
+where you're adding value where your
+3:32
+waste is now we can talk about where
+3:34
+your money's going now that we can see
+3:36
+this we have two million dollars in
+3:39
+inventory well that's a lot so look at
+3:42
+all this work in progress we have an
+3:43
+inventory work in progress and finished
+3:45
+goods two million dollars sitting there
+3:47
+tied up in inventory what could you do
+3:49
+if you freed up that capital and that
+3:51
+inventory costs you a lot of money let's
+3:55
+start about fun let's start with
+3:56
+financing suppose your cost of capital
+3:58
+is 10%
+3:59
+all right let's cost you 200 grand a
+4:01
+year just to own this inventory and
+4:03
+work-in-progress
+4:04
+floor space in your factory in your
+4:07
+warehouse that ain't cheap moving it
+4:09
+around costs a lot of money to every
+4:11
+four truck cost you $100,000 per year
+4:14
+now if we look here if we look at this
+4:17
+inventory we can say we have two million
+4:19
+dollars tied up but it's costing us five
+4:21
+hundred grand a year just to have this
+4:24
+stuff well there's all your profit
+4:26
+five hundred five hundred thousand
+4:28
+dollars I mean that's still a lot of
+4:30
+money with a value stream map you can
+4:32
+see where all these all your profits are
+4:35
+going while you're not making money so
+4:37
+if you like this value stream map it's a
+4:40
+great tool give us a call we'll show you
+4:42
+some of the best practices we'll show
+4:44
+you how you can use a value stream map
+4:46
+to isolate the value added versus a
+4:48
+waste at your company we'll walk you
+4:50
+through the entire process we will help
+4:52
+you get your cost down and your profits
+4:54
+up
